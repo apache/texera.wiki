@@ -1,7 +1,7 @@
-**Authors:** Chen Li
+**Authors:** Chen Li (chenli AT gmail DOT com)
 
 **Features:**
-* Storage of text documents:
+* Disk-based storage of text documents
 * Indexing (inverted index for keywords and grams, trie, and B+ tree)
 * Keyword search
 * Index-based regex evaluation
