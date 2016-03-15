@@ -10,7 +10,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 **Course schedule:**
 * Meet weekly with talks and project discussions;
 * Form teams to work together;
-* Evaluate existing packages such as [AsterixDB](http://asterixdb.ics.uci.edu) (UCI), [Flamingo](http://flamingo.ics.uci.edu) (UCI), [http://alias-i.com/lingpipe/] (Lingpipe), [https://lucene.apache.org/] Lucene/Solr/Elastic, [http://nlp.stanford.edu/] (Stanford NLP), [http://researcher.watson.ibm.com/researcher/view_group.php?id=1264] (SystemT) (IBM), etc. 
+* Evaluate existing packages such as [AsterixDB](http://asterixdb.ics.uci.edu) (UCI), [Flamingo](http://flamingo.ics.uci.edu) (UCI), [Lingpipe](http://alias-i.com/lingpipe/), [Lucene/Solr/Elastic](https://lucene.apache.org/), [Stanford NLP](http://nlp.stanford.edu/), and [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) (IBM). 
 * Design and implement a text-centric data-management system for text processing.
 
 **Prerequisites:**
