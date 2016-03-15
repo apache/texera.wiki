@@ -1,4 +1,4 @@
-**Authors:** Chen Li (chenli AT gmail DOT com)
+**Author(s):** Chen Li (chenli AT gmail DOT com)
 
 **Features:**
 * Disk-based storage of text documents
