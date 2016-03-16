@@ -10,8 +10,8 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 **Course schedule:**
 * Meet weekly with talks and project discussions;
 * Form teams to work together;
-* Evaluate existing packages such as [AsterixDB](http://asterixdb.ics.uci.edu) (UCI), [Flamingo](http://flamingo.ics.uci.edu) (UCI), [Lingpipe](http://alias-i.com/lingpipe/), [Lucene/Solr/Elastic](https://lucene.apache.org/), [Stanford NLP](http://nlp.stanford.edu/), and [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) (IBM);
-* Design and implement a text-centric data-management system for text processing.
+* Evaluate existing packages such as [AsterixDB](http://asterixdb.ics.uci.edu) (UCI), [Flamingo](http://flamingo.ics.uci.edu) (UCI), [Lingpipe](http://alias-i.com/lingpipe/), [Lucene](https://lucene.apache.org/), [Stanford NLP](http://nlp.stanford.edu/), and [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) (IBM);
+* Design and implement a text-centric data-management system.
 
 **Prerequisites:**
 * Hands-on system-building experiences;
@@ -40,11 +40,22 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 **Tasks**:
 
-| Number | Task        | Rough Time Estimation (Weeks)      | Person  |
-|-------| ------------- |-------------| -----|
-| 1 |  Page-Oriented File System (PFS)   | 2 weeks |  |
-| 2 |  Document Manager (PFS)   | 4 weeks |  |
-| 3 |  Query Processor   | Quarter |  |
+| Number | Task        | Rough Time Estimation     | Person  | Related Project
+|------- | ------------------ |-------------| -----| --------- |
+|  |  Page-Oriented File System (PFS)   | 2 weeks |  | [CS222, Project 1](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project1) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |
+| |  Document Manager (DM)   | 4 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |
+| |  Metadata Manager (MM)  | 5 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |
+| |  Analyzer Manager (TM)   | 6 weeks |  | [Lucene](https://lucene.apache.org/) (Java) |
+| |  Inverted Index (IX_II)   | 6 weeks |  | [Lucene](https://lucene.apache.org/) (Java) |
+| |  Fuzzy Index (IX_Fuzzy)   | 1 Quarter |  | [Flamingo](http://flamingo.ics.uci.edu) (C++) |
+| |  Trie Index (IX_Trie)   | 1 Quarter |  | [SRCH2](https://github.com/SRCH2/srch2-ngn) (C++) |
+| |  Regex Index (IX_RG)   | 1 Quarter |  | [RE2](https://github.com/google/re2) (C++) |
+| |  Query Engine (QE)  | 1 Quarter |  | [CS222, Project 4](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project4) (C++) |
+| |  Query Parser (QP) | 1 Quarter |  | |
+| |  Testing Framework (TESTING) | 4 weeks |  | |
+| |  Setup Jenkins   | 2 weeks |  | |
+| |  Evaluate Lingpipe | 4 weeks |  | [Lingpipe](http://alias-i.com/lingpipe/) (Java) |
+| |  SystemT Parser (SP) | 1 Quarter |  | |
 
 
 **Project Protocol**:
