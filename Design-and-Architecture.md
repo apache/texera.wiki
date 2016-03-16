@@ -6,6 +6,7 @@
 * Indexing (inverted index for keywords and grams, trie, and B+ tree)
 * Keyword search
 * Text tokenization
+* Stemming
 * Index-based regex evaluation
 * Index-based dictionary lookups
 * Support of insertions and deletions
