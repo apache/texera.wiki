@@ -27,3 +27,11 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | Name        | Email           | Group  |
 | ------------- |:-------------:| -----:|
 | A      | B | C |
+
+**Project Protocol**:
+
+* Do not add large files to git.  Check [github guidance](https://help.github.com/articles/what-is-my-disk-quota/) for details.
+* Write high-quality code.
+* Do high-quality peer reviews.
+* Write good documentations using github wiki. Each wiki page has authors and reviewers with email address.
+* Drawing diagrams: Use Google Drawing. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "chenli AT Gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/textdb/wiki/Design-and-Architecture).
