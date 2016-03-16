@@ -28,6 +28,13 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | ------------- |:-------------:| -----:|
 | A      | B | C |
 
+
+**Tasks**:
+
+* Foo
+
+
+
 **Project Protocol**:
 
 * Do not add large files to git.  Check [github guidance](https://help.github.com/articles/what-is-my-disk-quota/) for details.
@@ -35,3 +42,5 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Do high-quality peer reviews.
 * Write good documentations using github wiki. Each wiki page has authors and reviewers with email address.
 * Drawing diagrams: Use Google Drawings. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "chenli AT Gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/textdb/wiki/Design-and-Architecture).
+* Use the "sandbox/" folder on git for your only experiments.  Use the format of "[firstname]-[lastname]" (all lower case) for the name of your folder under "sandbox/".
+* Use [Github Issues](https://github.com/chenlica/textdb/issues) to manage tasks and bugs.
