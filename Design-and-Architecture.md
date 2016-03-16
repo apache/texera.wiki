@@ -9,3 +9,5 @@
 * Index-based regex evaluation
 * Index-based dictionary lookups
 * Support of insertions and deletions
+* Query processor
+* Library or declarative language
