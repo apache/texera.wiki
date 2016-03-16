@@ -29,10 +29,22 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | A      | B | C |
 
 
+**Software Tools**:
+
+* Java
+* Maven
+* Git
+* Wiki
+* Issue tracking
+* Jenkins 
+
 **Tasks**:
 
-* Foo
-
+| Number | Task        | Rough Time Estimation (Weeks)      | Person  |
+|-------| ------------- |-------------| -----|
+| 1 |  Page-Oriented File System (PFS)   | 2 weeks |  |
+| 2 |  Document Manager (PFS)   | 4 weeks |  |
+| 3 |  Query Processor   | Quarter |  |
 
 
 **Project Protocol**:
@@ -41,6 +53,6 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Write high-quality code.
 * Do high-quality peer reviews.
 * Write good documentations using github wiki. Each wiki page has authors and reviewers with email address.
-* Drawing diagrams: Use Google Drawings. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "chenli AT Gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/textdb/wiki/Design-and-Architecture).
+* Drawing diagrams: Use Google Drawings. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "textdbproject AT gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/textdb/wiki/Design-and-Architecture).
 * Use the "sandbox/" folder on git for your only experiments.  Use the format of "[firstname]-[lastname]" (all lower case) for the name of your folder under "sandbox/".
 * Use [Github Issues](https://github.com/chenlica/textdb/issues) to manage tasks and bugs.
