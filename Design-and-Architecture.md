@@ -1,4 +1,4 @@
-**Author(s):** Chen Li (chenli AT gmail DOT com)
+**Author(s):** [Chen Li](http://www.ics.uci.edu/~chenli/) (chenli AT gmail DOT com)  
 **Reviewer(s):**
 
 **Features:**
