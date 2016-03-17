@@ -29,7 +29,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | A      | B | C |
 
 
-[Design and Architecture](https://github.com/chenlica/textdb/wiki/CS290-Spring-2016)
+[Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)
 
 **Software Tools**:
 
