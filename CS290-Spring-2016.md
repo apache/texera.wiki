@@ -29,6 +29,8 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | A      | B | C |
 
 
+[Design and Architecture](https://github.com/chenlica/textdb/wiki/CS290-Spring-2016)
+
 **Software Tools**:
 
 * Java
