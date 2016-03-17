@@ -1,5 +1,3 @@
-# SystemT Query Parser
-
 **Authors:**
 
 **Reviewers:**
