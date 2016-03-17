@@ -40,8 +40,8 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 **Tasks**:
 
-| Number | Task        | Time Estimation     | Person  | Related Project | Wiki Page | 
-|------- | ------------------ |-------------| -----| --------- | ------- |
+| Number | Task        | Time Estimation     | Person  | Related Project(s) | Wiki Page | 
+|------- | --------------------------- |-------------| -----| ---------------- | ------- |
 |  |  Page-Oriented File System (PFS)   | 2 weeks |  | [CS222, Project 1](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project1) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
 | |  Document Manager (DM)   | 4 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
 | |  Metadata Manager (MM)  | 5 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
@@ -54,7 +54,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | |  Query Parser (QP) | 10 weeks |  | |  |
 | |  Testing Framework (TESTING) | 4 weeks |  | |  |
 | |  Setup Jenkins   | 2 weeks |  | |  |
-| |  SystemT Parser (SP) | 10 weeks |  | [SystemT (IBM)](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) |  |
+| |  SystemT Parser (SP) | 10 weeks |  | [SystemT (IBM)](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) | [wiki](https://github.com/chenlica/textdb/wiki/CS290-Task:-SystemT-Parser) |
 | |  Evaluate Lingpipe | 5 weeks |  | [Lingpipe](http://alias-i.com/lingpipe/) (Java) |  |
 | |  Evaluate Stanford NLP | 5 weeks |  | [Stanford NLP](http://nlp.stanford.edu/) (Java) |  |
 
