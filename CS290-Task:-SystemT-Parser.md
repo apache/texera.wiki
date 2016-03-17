@@ -13,3 +13,5 @@ The purpose of this task is to write a parser for the SystemT language so that w
 * The full specification of AQL can be found at [http://www.ibm.com/support/knowledgecenter/SSPT3X_4.0.0/com.ibm.swg.im.infosphere.biginsights.aqlref.doc/doc/aql-overview.html](http://www.ibm.com/support/knowledgecenter/SSPT3X_4.0.0/com.ibm.swg.im.infosphere.biginsights.aqlref.doc/doc/aql-overview.html).
 
 * For students who are interested in building extractors via UI, via BlueMix as instructed here: http://researcher.watson.ibm.com/researcher/view_group_subpage.php?id=6335
+
+* SystemT is a proprietary product of IBM.  With the kind support from our IBM colleagues, we can access it for education purposes. If you want to access the package, please contact the instructor (Prof. Chen Li).
