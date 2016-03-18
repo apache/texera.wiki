@@ -1,4 +1,4 @@
-**Authors:**
+**Authors:** Chen Li (chenli AT gmail DOT com)
 
 **Reviewers:**
 
