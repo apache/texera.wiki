@@ -42,7 +42,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 
 
-**Tasks**:
+**Tasks (Welcome to propose your own)**:
 * Support dictionary-based search on documents (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Build gram-based inverted index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Support fuzzy search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
@@ -51,7 +51,6 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Write a parser and translator from a SystemT query to a TextDB query
 * (Optional) Design a declarative query language TextSQL and write a parser
 * (Optional) Include an embedded DB ([Derby](https://db.apache.org/derby/)) and store query results
-* You are welcome to propose your own tasks in this project!
 
 **Related Projects**:
 * [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene) on keyword search (Java)
