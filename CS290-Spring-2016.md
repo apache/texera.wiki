@@ -5,7 +5,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 **Goal**: 
 * Gain hands-on experiences to build a system to manage large amounts of text information
 * Study research challenges related to text and data management
-* Do a group project to learn tools and skills to manage a software project.
+* Form teams to do a group project together to learn tools and skills to manage a software project.
 
 **Course schedule:**
 * Meet weekly with talks and project discussions;
@@ -15,7 +15,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 **Prerequisites:**
 * Hands-on system-building experiences;
-* Familiar with Java;
+* Familiar with Java and C/C++;
 * Desire to learn, read existing software, and build systems;
 * Eager to solve open problems;
 * (Optional but a big plus) Have taken [CS222](http://www.ics.uci.edu/~cs222) or [CS221](http://www.ics.uci.edu/~lopes/teaching/cs221W12/).
@@ -49,19 +49,19 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Support fuzzy search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Support regex search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Develop a query processor
-* Write a translator from a SystemT query to a TextDB query
+* Write a parser and translator from a SystemT query to a TextDB query
 * (Optional) Design a declarative query language TextSQL and write a parser
 * (Optional) Include an embedded DB ([Derby](https://db.apache.org/derby/)) and store query results
 
 **Related Projects**:
-* [RE2](https://github.com/google/re2) on index-based regex (C++)
-* [Flamingo](http://flamingo.ics.uci.edu) on fuzzy search (C++)
 * [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene) on keyword search (Java)
+* [Flamingo (UCI)](http://flamingo.ics.uci.edu) on fuzzy search (C++)
+* [RE2](https://github.com/google/re2) on index-based regex (C++)
 * [SystemT (IBM)](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) on information extraction (Java)
 * [Stanford NLP](http://nlp.stanford.edu/) on natural language processing (Java) 
 
 **Project Management**:
-* For teams to do tasks. Each team has 1 or 2 members;
+* Form teams to do tasks. Each team has 1 or 2 members;
 * Write test cases first;
 * If possible, use a simplest solution (even if it's scan-based), then develop a more advanced solution;
 * Be prepared to make adjustments during the course of the project.
