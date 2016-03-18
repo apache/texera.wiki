@@ -6,6 +6,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Gain hands-on experiences to build a system to manage large amounts of text information
 * Study research challenges related to text and data management
 * Form teams to do a group project together to learn tools and skills to manage a software project.
+* Here is the system [Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)
 
 **Course schedule:**
 * Meet weekly with talks and project discussions;
@@ -27,9 +28,6 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 | Name        | Email           | Group  |
 | ------------- |:-------------:| -----:|
 |       |  |  |
-
-
-[Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)
 
 **Software Tools**:
 
