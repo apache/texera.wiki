@@ -15,8 +15,8 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 **Prerequisites:**
 * Hands-on system-building experiences;
-* Familiar with Java and C/C++;
-* Desire to learn and build systems;
+* Familiar with Java;
+* Desire to learn, read existing software, and build systems;
 * Eager to solve open problems;
 * (Optional but a big plus) Have taken [CS222](http://www.ics.uci.edu/~cs222) or [CS221](http://www.ics.uci.edu/~lopes/teaching/cs221W12/).
 
@@ -26,7 +26,7 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 
 | Name        | Email           | Group  |
 | ------------- |:-------------:| -----:|
-| A      | B | C |
+|       |  |  |
 
 
 [Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)
@@ -40,25 +40,32 @@ Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
 * Issue tracking
 * Jenkins 
 
-**Tasks**:
 
-| Number | Task        | Time Estimation     | Person  | Related Project(s) | Wiki Page | 
-|------- | --------------------------- |-------------| -----| ---------------- | ------- |
-|  |  Page-Oriented File System (PFS)   | 2 weeks |  | [CS222, Project 1](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project1) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
-| |  Document Manager (DM)   | 4 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
-| |  Metadata Manager (MM)  | 5 weeks |  | [CS222, Project 2](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project2) (C++), [AsterixDB](http://asterixdb.ics.uci.edu) (Java) |  |
-| |  Analyzer Manager (TM)   | 6 weeks |  | [Lucene](https://lucene.apache.org/) (Java) |  |
-| |  Inverted Index (IX_II)   | 6 weeks |  | [Lucene](https://lucene.apache.org/) (Java) |  |
-| |  Fuzzy Index (IX_Fuzzy)   | 10 weeks |  | [Flamingo](http://flamingo.ics.uci.edu) (C++) |  |
-| |  Trie Index (IX_Trie)   | 10 weeks |  | [SRCH2](https://github.com/SRCH2/srch2-ngn) (C++) |  |
-| |  Regex Index (IX_RG)   | 10 weeks |  | [RE2](https://github.com/google/re2) (C++) |  |
-| |  Query Engine (QE)  | 10 weeks |  | [CS222, Project 4](https://grape.ics.uci.edu/wiki/public/wiki/cs222-2015-fall-project4) (C++) |  |
-| |  Query Parser (QP) | 10 weeks |  | |  |
-| |  Testing Framework (TESTING) | 4 weeks |  | |  |
-| |  Setup Jenkins   | 2 weeks |  | |  |
-| |  SystemT Parser (SP) | 10 weeks |  | [SystemT (IBM)](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) | [wiki](https://github.com/chenlica/textdb/wiki/CS290-Task:-SystemT-Parser) |
-| |  Evaluate Lingpipe | 5 weeks |  | [Lingpipe](http://alias-i.com/lingpipe/) (Java) |  |
-| |  Evaluate Stanford NLP | 5 weeks |  | [Stanford NLP](http://nlp.stanford.edu/) (Java) |  |
+
+
+**Tasks**:
+* Support dictionary-based search on documents (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
+* Build gram-based inverted index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
+* Support fuzzy search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
+* Support regex search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
+* Develop a query processor
+* Write a translator from a SystemT query to a TextDB query
+* (Optional) Design a declarative query language TextSQL and write a parser
+* (Optional) Include an embedded DB ([Derby](https://db.apache.org/derby/)) and store query results
+
+**Related Projects**:
+* [RE2](https://github.com/google/re2) on index-based regex (C++)
+* [Flamingo](http://flamingo.ics.uci.edu) on fuzzy search (C++)
+* [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene) on keyword search (Java)
+* [SystemT (IBM)](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) on information extraction (Java)
+* [Stanford NLP](http://nlp.stanford.edu/) on natural language processing (Java) 
+
+**Project Management**:
+* For teams to do tasks. Each team has 1 or 2 members;
+* Write test cases first;
+* If possible, use a simplest solution (even if it's scan-based), then develop a more advanced solution;
+* Be prepared to make adjustments during the course of the project.
+
 
 **Project Protocol**:
 
