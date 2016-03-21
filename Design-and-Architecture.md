@@ -12,7 +12,7 @@
 * Use Lucene for document storage, indexing, and query processing
 
 **Optional Features:**
-* Declarative query language "TextSQL"
+* Declarative query language "TextQL"
 * Results persistent in a DB for future queries
 * Use an embedded DB ([Derby](https://db.apache.org/derby/)) to store query results
 
