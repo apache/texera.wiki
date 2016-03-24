@@ -25,12 +25,6 @@ Mondays 5-6:30 pm, DBH 4011
 
 **Commitment**: 10 hours per week, 2 units
 
-**Members**:
-
-| Name        | Email           | Group  |
-| ------------- |:-------------:| -----:|
-|       |  |  |
-
 **Software Tools**:
 
 * Java
