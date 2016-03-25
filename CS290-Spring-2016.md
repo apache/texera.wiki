@@ -15,7 +15,7 @@ Schedule
 
 |    No.    | Date           | Topics  |
 | ------------- |:-------------:| -----:|
-| 01      | 03/28/2016 | Introduction, SystemT Overview |
+| 01      | 03/28/2016 | Introduction, [SystemT Overview](https://docs.google.com/presentation/d/15XUtm-NBCDyx_Oy9eVDYYcnyYNKGJlWyYOAJ6IyshPo/edit?usp=sharing)
 
 **Course schedule:**
 * Meet weekly with talks and project discussions;
