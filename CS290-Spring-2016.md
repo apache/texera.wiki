@@ -10,6 +10,13 @@ Mondays 5-6:30 pm, DBH 3011
 
 **[System Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)**
 
+
+Schedule
+
+|    No.    | Date           | Topics  |
+| ------------- |:-------------:| -----:|
+| 01      | 03/28/2016 | Introduction, SystemT Overview |
+
 **Course schedule:**
 * Meet weekly with talks and project discussions;
 * Form teams to work together;
