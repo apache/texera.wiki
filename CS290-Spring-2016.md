@@ -1,7 +1,7 @@
 # CS290: Text Analytics in the Big Data Era  
 Spring 2016, Department of Computer Science, UC Irvine  
 Instructor: [Prof. Chen Li](http://www.ics.uci.edu/~chenli/)
-Mondays 5-6:30 pm, DBH 3011
+Mondays 4-5:30 pm, DBH 3011
 
 **Goal**: 
 * Gain hands-on experiences to build a system to manage large amounts of text information
