@@ -18,8 +18,9 @@ Spring 2016, Department of Computer Science, UC Irvine
 Schedule
 
 |    No.    | Date           | Topics  |
-| ------------- |:-------------:| -----:|
-| 01      | 03/28/2016 | Introduction, [SystemT Overview](https://docs.google.com/presentation/d/15XUtm-NBCDyx_Oy9eVDYYcnyYNKGJlWyYOAJ6IyshPo/edit?usp=sharing)
+| ------------- |:-------------:| :-----|
+| 01      | 03/28/2016 | Introduction, [SystemT Overview](https://docs.google.com/presentation/d/15XUtm-NBCDyx_Oy9eVDYYcnyYNKGJlWyYOAJ6IyshPo/edit?usp=sharing) (by Instructor and Zuozhi)
+| 02      | 04/04/2016 | Task assignments, Development environment, Lucene Overview (by team 1)
 
 **Course schedule:**
 * Meet weekly with talks and project discussions;
