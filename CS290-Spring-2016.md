@@ -8,6 +8,8 @@ Mondays 4-5:30 pm, DBH 3011
 * Study research challenges related to text and data management
 * Form teams to do a group project; learn tools and skills to manage a software project.
 
+**[Email list (Google Groups)](https://groups.google.com/d/forum/textdbproject)**
+
 **[System Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)**
 
 
