@@ -12,6 +12,8 @@ Spring 2016, Department of Computer Science, UC Irvine
 
 **[Email list (Google Groups)](https://groups.google.com/d/forum/textdbproject)**
 
+**[Management Sheet](https://docs.google.com/spreadsheets/d/1RFv_GUtOuvncSz7Zvcc_OyI2TH6LQwREHBPuS6Lnj6E/edit#gid=1924715222)**
+
 **[System Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)**
 
 
