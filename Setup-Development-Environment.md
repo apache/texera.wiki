@@ -1,5 +1,5 @@
 
-Authors(s): [Kishore Narendran](github.com/kishore-narendran) (kishore.narendran09 AT gmail DOT com)
+Authors(s): [Kishore Narendran](http://www.github.com/kishore-narendran) (kishore.narendran09 AT gmail DOT com)
 
 Reviewer(s): 
 
