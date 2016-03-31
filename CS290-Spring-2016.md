@@ -3,7 +3,7 @@ Spring 2016, Department of Computer Science, UC Irvine
 
 * Instructor: [Prof. Chen Li](http://chenli.ics.uci.edu/)
 * Lecture time: Mondays 4-5:30 pm, DBH 4011
-* Office Hours: Mondays 3-4 pm, DBH 2092 (Email the instructor to confirm you are coming)
+* Office Hours: Mondays 3-4 pm, DBH 2092 (Email confirmation needed)
 
 **Goal**: 
 * Gain hands-on experiences to build a system to manage large amounts of text information
