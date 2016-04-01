@@ -1,5 +1,5 @@
 
-Authors(s): Zuozhi Wang (zuozhi AT uci DOT com)
+Authors(s): Zuozhi Wang (zuozhiw AT uci DOT edu)
 
 Reviewer(s): Chen Li (chenli AT gmail DOT com)
 # SystemT Project Report
