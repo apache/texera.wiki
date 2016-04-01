@@ -90,16 +90,19 @@ Code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** folder
 
 Tests are run on my laptop (2013 Macbook Air) with a single thread.  
 SystemT's running time on extracting small dictionary of 400 entries  
+
 | # of docs | SystemT execution time (secs) |
-| :---: | :---: |
+|:---:|:---:|
 | 10K | 9.54 |
 | 50K | 35.84 |
 | 100K | 97.16 |
 | 250K | 255.29 |
 | 400K | 397.13 |
+
 SystemT's running time on extracting datetime regexes  
+
 | # of docs | SystemT execution time (secs) |
-| :---: | :---: |
+|:---:|:---:|
 | 10K | 0.97 |
 | 20K | 1.17 |
 | 50K | 2.70|
