@@ -13,6 +13,7 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 
 # Installing IntelliJ
 [IntelliJ IDEA](https://www.jetbrains.com/idea/) and all other JetBrains IDEs are free to use for students. You can sign up for the student account/licenses by following the instructions [here](https://www.jetbrains.com/student/). Please ensure to sign up using a `.edu` email ID. 
+[NOTE: IntelliJ comes with its own native Java setup. The Java compiler and JVM used while compiling or running a program from IntelliJ might be different from the setup used from a different environment, say the terminal shell]
 
 ## Mac OSX
 1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC).
