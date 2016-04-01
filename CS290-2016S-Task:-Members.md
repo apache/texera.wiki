@@ -1,6 +1,6 @@
 
 **Members**:
 
-| Name        | Email           | Role/Group  |
-| ------------- |:-------------:| -----:|
-| Chen Li      | chenli AT Gmail DOT COM | Instructor |
+| Picure | Name        | Email           | Role/Group  |
+| ------ | ------------- |:-------------:| -----:|
+| Picture here |Chen Li      | chenli AT Gmail DOT COM | Instructor |
