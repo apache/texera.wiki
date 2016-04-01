@@ -1,6 +1,5 @@
 
-Authors(s): [Kishore Narendran](http://www.github.com/kishore-narendran) (kishore.narendran09 AT gmail DOT com)
-            [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.sen256 AT gmail DOT com)
+Authors(s): [Kishore Narendran](http://www.github.com/kishore-narendran) (kishore.narendran09 AT gmail DOT com), [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.sen256 AT gmail DOT com)
 
 Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.sen256 AT gmail DOT com)
 
