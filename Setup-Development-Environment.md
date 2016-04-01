@@ -18,7 +18,7 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC).
 
 2. Open the `ideaIU-2016.1.dmg` or the `ideaIC-2016.1.dmg` depending on which option you downloaded in step 1. Mount the `.dmg` file by double clicking on it.
-![](https://drive.google.com/open?id=1hB2dB6Tp-xkGc9B-b0rAt54fc0idyI_N--lpLGwhgxU)
+![Download img](https://drive.google.com/open?id=1hB2dB6Tp-xkGc9B-b0rAt54fc0idyI_N--lpLGwhgxU)
 3. Drag and drop IntelliJ into the Applications folder of your Mac.
 
 4. Open IntelliJ from Launcher or Spotlight Search. You might have to give a one-time permission to allow your Mac to open the software.
