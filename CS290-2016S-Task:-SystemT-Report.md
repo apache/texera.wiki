@@ -90,4 +90,4 @@ Code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** folder
 
 #### SystemT Performance Evaluation
 SystemT's running time on extracting small dictionary of 400 entries can be found [here](https://docs.google.com/spreadsheets/d/12Lan4foZwIf02EIUOBTqiCXXsbrD2Bs7lfd2ngkngHw/edit?usp=sharing)  
-SystemT's running time on extracting datetime regexes can be found [here](https://docs.google.com/spreadsheets/d/1Le2AcUi1HU-GimdDkdAwLD0JJvsrV3hsnmSWqOc6uyw/edit?usp=sharing)****
+SystemT's running time on extracting datetime regexes can be found [here](https://docs.google.com/spreadsheets/d/1Le2AcUi1HU-GimdDkdAwLD0JJvsrV3hsnmSWqOc6uyw/edit?usp=sharing)
