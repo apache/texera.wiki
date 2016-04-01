@@ -24,6 +24,6 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 3. Open IntelliJ from Launcher or Spotlight Search. You might have to give a one-time permission to allow your Mac to open the software.
 
 4. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.
-![](https://docs.google.com/drawings/d/1zOuBH0gAhP-Z3HG59-pzTb96GpwYTlzaVlMNqsMTK30/edit)
+![](https://drive.google.com/drive/u/1/folders/0B_b7l2bhyZTuNzN1UlM2WjRiZlE)
 
 5. IntelliJ is now ready to use on your Mac.
