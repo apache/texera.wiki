@@ -1,7 +1,8 @@
 
 Authors(s): [Kishore Narendran](http://www.github.com/kishore-narendran) (kishore.narendran09 AT gmail DOT com)
+            [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.sen256 AT gmail DOT com)
 
-Reviewer(s): 
+Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.sen256 AT gmail DOT com)
 
 # Installing Java
 ## Mac OSX
@@ -16,5 +17,11 @@ Reviewer(s):
 
 ## Mac OSX
 1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC).
+
 2. Open the `ideaIU-2016.1.dmg` or the `ideaIC-2016.1.dmg` depending on which option you downloaded in step 1. Mount the `.dmg` file by double clicking on it, and then drag and drop IntelliJ into the Applications folder of your Mac.
-3. IntelliJ is now ready to use on your Mac.
+
+3. Open IntelliJ from Launcher or Spotlight Search. You might have to give a one-time permission to allow your Mac to open the software.
+
+4. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.
+
+5. IntelliJ is now ready to use on your Mac.
