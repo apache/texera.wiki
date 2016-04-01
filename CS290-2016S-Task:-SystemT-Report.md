@@ -87,8 +87,27 @@ In the **MedExtraction/textAnalytics/src** folder, there are some AQL scripts th
 Code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** folder are not directly related to SystemT. If you are interested see **Experiments in preprocessing dictionary and regex queries** section
 
 #### SystemT Performance Evaluation
-SystemT's running time on extracting small dictionary of 400 entries can be found [here](https://docs.google.com/spreadsheets/d/12Lan4foZwIf02EIUOBTqiCXXsbrD2Bs7lfd2ngkngHw/edit?usp=sharing)  
-SystemT's running time on extracting datetime regexes can be found [here](https://docs.google.com/spreadsheets/d/1Le2AcUi1HU-GimdDkdAwLD0JJvsrV3hsnmSWqOc6uyw/edit?usp=sharing)
+
+Tests are run on my laptop (2013 Macbook Air) with a single thread.  
+SystemT's running time on extracting small dictionary of 400 entries  
+| # of docs | SystemT execution time (secs) |
+| :---: | :---: |
+| 10K | 9.54 |
+| 50K | 35.84 |
+| 100K | 97.16 |
+| 250K | 255.29 |
+| 400K | 397.13 |
+SystemT's running time on extracting datetime regexes  
+| # of docs | SystemT execution time (secs) |
+| :---: | :---: |
+| 10K | 0.97 |
+| 20K | 1.17 |
+| 50K | 2.70|
+| 100K | 5.30 |
+| 200K | 10.41 |
+| 300K | 15.90 |
+| 400K | 21.32 |
+| 500K | 26.24 |
 
 
 ## Experiments in preprocessing dictionary and regex queries
