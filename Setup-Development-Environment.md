@@ -38,20 +38,36 @@ From the terminal, open the shell configuration file by doing
 [NOTE: IntelliJ comes with its own native Java setup. The Java compiler and JVM used while compiling or running a program from IntelliJ might be different from the setup used from a different environment, say the terminal shell]
 
 ## Mac OSX
-1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC).
-
-2. Open the `ideaIU-2016.1.dmg` or the `ideaIC-2016.1.dmg` depending on which option you downloaded in step 1. Mount the `.dmg` file by double clicking on it.
+1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC).  
+2. Open the `ideaIU-2016.1.dmg` or the `ideaIC-2016.1.dmg` depending on which option you downloaded in step 1. Mount the `.dmg` file by double clicking on it.  
 ![Download dmg file](https://docs.google.com/drawings/d/1hB2dB6Tp-xkGc9B-b0rAt54fc0idyI_N--lpLGwhgxU/pub?w=314&h=147)  
-[Diagram Source](https://docs.google.com/drawings/d/1xzotuF3SKjsNTZtOQ5B7PedmwPzffoBw5592q7Fr3RY/edit)
-
-3. Drag and drop IntelliJ into the Applications folder of your Mac.
+[Diagram Source](https://docs.google.com/drawings/d/1xzotuF3SKjsNTZtOQ5B7PedmwPzffoBw5592q7Fr3RY/edit)  
+3. Drag and drop IntelliJ into the Applications folder of your Mac.  
 ![Drag and drop into Applications](https://docs.google.com/drawings/d/1xzotuF3SKjsNTZtOQ5B7PedmwPzffoBw5592q7Fr3RY/pub?w=253&h=361)  
-[Diagram Source](https://docs.google.com/drawings/d/1xzotuF3SKjsNTZtOQ5B7PedmwPzffoBw5592q7Fr3RY/edit)
-
-4. Open IntelliJ from Launcher or Spotlight Search. You might have to give a one-time permission to allow your Mac to open the software.
-
-5. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.
+[Diagram Source](https://docs.google.com/drawings/d/1xzotuF3SKjsNTZtOQ5B7PedmwPzffoBw5592q7Fr3RY/edit)  
+4. Open IntelliJ from Launcher or Spotlight Search. You might have to give a one-time permission to allow your Mac to open the software.  
+5. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.  
 ![Register](https://docs.google.com/drawings/d/1zOuBH0gAhP-Z3HG59-pzTb96GpwYTlzaVlMNqsMTK30/pub?w=450&h=310)  
-[Diagram Source](https://docs.google.com/drawings/d/1zOuBH0gAhP-Z3HG59-pzTb96GpwYTlzaVlMNqsMTK30/edit)
+[Diagram Source](https://docs.google.com/drawings/d/1zOuBH0gAhP-Z3HG59-pzTb96GpwYTlzaVlMNqsMTK30/edit)  
+6. IntelliJ is now ready to use on your Mac.  
 
-6. IntelliJ is now ready to use on your Mac.
+
+## Linux
+1. Download the IntelliJ IDE [here](https://www.jetbrains.com/idea/download/#section=linux). If you have signed up for the student licenses as mentioned earlier, then pick the [ultimate edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux), if not pick the [community edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=linux&code=IIC).  
+Depending on which option is chosen, the file downloaded will be `ideaIU-2016.1.1.tar.gz` or `ideaIC-2016.1.1.tar.gz` respectively. The rest of the steps will assume the ultimate edition has been downloaded, but the same steps will hold valid for the community edition by replacing the "U" by "C" in the name of the downloaded file.  
+2. From the Terminal, perform the following steps:  
+`cd ~/Downloads`  
+`tar xzvf ideaIU-2016.1.1.tar.gz`  
+`rm ideaIU-2016.1.1.tar.gz`  
+`sudo mv idea-IU-145.597.3 /usr/bin`  
+`cd /usr/bin/idea-IU-145.597.3/bin`  
+`./idea.sh`  
+3. This will launch a GUI which will complete the installation by choosing the appropriate options as required by you.  
+4. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.  
+5. During installation, it is recommended to opt for a Desktop Entry. This will allow you to launch IntelliJ from the dashboard.  
+6. It is also recommended to opt for the creation of a Launcher Script. This will allow you to launch IntelliJ from the command line using the command `idea`, provided the path specified by you to place the script is included in `$PATH` variable of your shell.  
+7. If none of the options 5 or 6 are taken, the alternative would be to open the shell configuration file, which might be `~/.bashrc` or `~/.zshrc` or something else depending on your shell and including the following lines into the file:  
+`#setting up IDEA_HOME`  
+`IDEA_HOME=/usr/bin/idea-IU-145.597.3`  
+`export PATH=$PATH:$IDEA_HOME/bin`  
+Save the file, exit the editor and restart the terminal. IntelliJ should be launched upon executing the command `./idea.sh`  
