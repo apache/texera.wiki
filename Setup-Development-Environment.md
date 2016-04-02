@@ -11,6 +11,17 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 3. Double click the package icon to launch the Install app. Proceed to complete the installation by following the on screen instructions. 
 4. Verify the Java installation by typing `java -version` in your terminal.
 
+## Linux  
+
+1. Download JDK from [Java SE Development Kit Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for Linux by choosing the option for `Linux x64` with the `tar.gz` file.  
+You will obtain a `jdk-8u77-linux-x64.tar.gz` file.  
+2. Open your terminal and perform the following commands:  
+`cd ~/Downloads`  
+`sudo mv jdk-8u77-linux-x64.tar.gz /usr/bin`  
+`cd /usr/bin`  
+`sudo tar -xvzf jdk-8u77-linux-x64.tar.gz`  
+`sudo rm jdk-8u77-linux-x64.tar.gz`  
+
 # Installing IntelliJ
 [IntelliJ IDEA](https://www.jetbrains.com/idea/) and all other JetBrains IDEs are free to use for students. You can sign up for the student account/licenses by following the instructions [here](https://www.jetbrains.com/student/). Please ensure to sign up using a `.edu` email ID.  
 [NOTE: IntelliJ comes with its own native Java setup. The Java compiler and JVM used while compiling or running a program from IntelliJ might be different from the setup used from a different environment, say the terminal shell]
