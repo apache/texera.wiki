@@ -63,9 +63,17 @@ Depending on which option is chosen, the file downloaded will be `ideaIU-2016.1.
 `cd /usr/bin/idea-IU-145.597.3/bin`  
 `./idea.sh`  
 3. This will launch a GUI which will complete the installation by choosing the appropriate options as required by you.  
+![IntelliJ GUI Linux](https://docs.google.com/drawings/d/1MPQ_EtMuAuPXhvmWu6kZ4sE4bYAmnJhTIlhJYcdC3Qo/pub?w=616&h=204)  
+
 4. If you have installed the ultimate edition for IntelliJ, you will have to register using your JetBrains account credentials - the `.edu` email id and password.  
+![IntelliJ-U Registration Linux](https://docs.google.com/drawings/d/1buTwuh7U61sBE2tzC705-A7K0zaNY7lUMXbkNQgyTj4/pub?w=494&h=420)  
+
 5. During installation, it is recommended to opt for a Desktop Entry. This will allow you to launch IntelliJ from the dashboard.  
+![IntelliJ Desktop Linux](https://docs.google.com/drawings/d/1Ied6kJtVP0Ga44l4LqYAjUMNFl07D9AjhYDg2gaprJA/pub?w=706&h=190)  
+
 6. It is also recommended to opt for the creation of a Launcher Script. This will allow you to launch IntelliJ from the command line using the command `idea`, provided the path specified by you to place the script is included in `$PATH` variable of your shell.  
+![IntelliJ Launcher Script Linux](https://docs.google.com/drawings/d/1NKcy6SKm-wc5OyPtBbbK-8TVotSC7P8f9H47_Z6h4Pw/pub?w=710&h=212)  
+ 
 7. If none of the options 5 or 6 are taken, the alternative would be to open the shell configuration file, which might be `~/.bashrc` or `~/.zshrc` or something else depending on your shell and including the following lines into the file:  
 `#setting up IDEA_HOME`  
 `IDEA_HOME=/usr/bin/idea-IU-145.597.3`  
