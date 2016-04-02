@@ -21,6 +21,15 @@ You will obtain a `jdk-8u77-linux-x64.tar.gz` file.
 `cd /usr/bin`  
 `sudo tar -xvzf jdk-8u77-linux-x64.tar.gz`  
 `sudo rm jdk-8u77-linux-x64.tar.gz`  
+3. Depending on the shell you are using, you will have a configuration file in your home directory. For example, if you are using `bash`, it will be `~/.bashrc`; for `zsh`, it will be `~/.zshrc`. The following steps will assume you are using bash, but if you are not, the same steps would hold for any other shell by replacing `.bashrc` by your shell's configuration file name, such as `.zshrc`  
+From the terminal, open the shell configuration file by doing
+`sudo vi ~/.bashrc` or `sudo nano ~/.bashrc`  
+4. Inside the configuration file, add the following lines:  
+`#setting up JAVA_HOME`  
+`JAVA_HOME=/usr/bin/jdk1.8.0_77`  
+`export $PATH=$PATH:$JAVA_HOME/bin`  
+5. Save the document, exit the editor and restart the terminal.  
+6. Ensure correct installation of JDK by running the command `java -version`
 
 # Installing IntelliJ
 [IntelliJ IDEA](https://www.jetbrains.com/idea/) and all other JetBrains IDEs are free to use for students. You can sign up for the student account/licenses by following the instructions [here](https://www.jetbrains.com/student/). Please ensure to sign up using a `.edu` email ID.  
