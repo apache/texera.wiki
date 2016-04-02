@@ -13,8 +13,10 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 
 ## Linux  
 
-1. Download JDK from [Java SE Development Kit Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for Linux by choosing the option for `Linux x64` with the `tar.gz` file.  
+1. Download JDK from [Java SE Development Kit Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for Linux by choosing the option for `Linux x64` with the `.tar.gz` file.  
 You will obtain a `jdk-8u77-linux-x64.tar.gz` file.  
+![Linux Oracle JDK download](https://docs.google.com/drawings/d/18UvpR2Y6fRqpqChfEpC4lyiMd4FfVhBj1n-UbiJvD9A/pub?w=533&h=205)  
+[Diagram Source](https://docs.google.com/drawings/d/18UvpR2Y6fRqpqChfEpC4lyiMd4FfVhBj1n-UbiJvD9A/pub?w=266&h=103)  
 2. Open your terminal and perform the following commands:  
 `cd ~/Downloads`  
 `sudo mv jdk-8u77-linux-x64.tar.gz /usr/bin`  
