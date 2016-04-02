@@ -5,7 +5,7 @@ Reviewer(s): Chen Li (chenli AT gmail DOT com)
 # SystemT Project Report
 Conducted by Zuozhi Wang  
 Advised by Professor Chen Li and PhD Jamshid Esmaelnezhad  
-Jan 2016 - March 2016  
+January 2016 - March 2016  
 University of California, Irvine
 
 ## Introduction
@@ -143,7 +143,7 @@ Here's the performance result of putting all data to Google Code Search. It turn
 ![image of google code search performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYRHBKbFhRRkxhdUU)
 
 However, the Google Code Search program builds index based on the file system. So I have to split the one file containing 500K records into 500K different small files. I suspect feeding too many files to the program at once may affect the performance. So I split the dataset into 50K chunks and feed Google Code Search 50K files at a time. And Here's the performance results. It turns out to be much faster, although still slower compared to SystemT.  
-![image of google code search performancein 50K chunks](https://drive.google.com/uc?id=0Bxp0qxtbSGxYQjVDZFp2MmNtcEk)
+![image of google code search performancein 50K chunks](https://drive.google.com/uc?id=0Bxp0qxtbSGxYd3F3bmtrMlAwWW8)
 
 
 #### Future work
