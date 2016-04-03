@@ -4,7 +4,7 @@
 # Tasks:
 
 ## Dictionary Matcher Operator  
-![Sandeep Reddy Madugula](https://docs.google.com/drawings/d/1xwIqAuN9FohHpndKX3xFRsLypaxDgdzl0wtSyUtjYaw/pub?w=200&h=200 )|![Rajesh Yarlagadda](https://docs.google.com/drawings/d/123dfzbe36jzEIk_2u7ZUt9gv2bQRx6eCsdB8xyuYdY0/pub?w=200&h=200)|![Sudeep Meduri]()
+![Sandeep Reddy Madugula](https://docs.google.com/drawings/d/1xwIqAuN9FohHpndKX3xFRsLypaxDgdzl0wtSyUtjYaw/pub?w=200&h=200 )|![Rajesh Yarlagadda](https://docs.google.com/drawings/d/123dfzbe36jzEIk_2u7ZUt9gv2bQRx6eCsdB8xyuYdY0/pub?w=200&h=200)|![Sudeep Meduri](https://docs.google.com/drawings/d/1dQt5xtGWIvLNeD1kgQBxmOgLq0Zfwo09Y883id2c8nU/pub?w=200&h=200)
 :---:|:---:|:---:
 [Sandeep Reddy Madugala](https://github.com/sandeepreddy602) | [Rajesh Yarlagadda](https://github.com/rajesh9625) | [Sudeep Meduri](https://github.com/inkudo)
 
