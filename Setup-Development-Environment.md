@@ -79,3 +79,19 @@ Depending on which option is chosen, the file downloaded will be `ideaIU-2016.1.
 `IDEA_HOME=/usr/bin/idea-IU-145.597.3`  
 `export PATH=$PATH:$IDEA_HOME/bin`  
 Save the file, exit the editor and restart the terminal. IntelliJ should be launched upon executing the command `./idea.sh`  
+
+# Installing Maven
+NOTE - Maven comes preinstalled with IDEs like IntelliJ and Eclipse. You do not need to install and setup Maven if you are using either IDE.
+
+## Mac OSX
+1. Download the latest version of Maven [here](https://maven.apache.org/download.cgi). Pick the Binary tar.gz option. 
+2. Open your terminal and execute these commands in sequence. (3.3.9 is the latest version of Maven).  
+`mkdir ~/mylibs`  
+`cd ~/Downloads`  
+`tar xzvf apache-maven-3.3.9-bin.tar.gz`  
+`rm apache-maven-3.3.9-bin.tar.gz`  
+`mv apache-maven-3.3.9 ~/mylibs`  
+4. Add the following line to your `.bash_profile` file in `~/'  
+`export PATH=~/mylibs/apache-maven-3.3.9/bin:$PATH`  
+
+NOTE - Ensure that the `~/mylibs` directory is never removed. 
