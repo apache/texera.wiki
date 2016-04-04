@@ -14,6 +14,8 @@ Spring 2016, Department of Computer Science, UC Irvine
 
 **[Management Sheet](https://docs.google.com/spreadsheets/d/1RFv_GUtOuvncSz7Zvcc_OyI2TH6LQwREHBPuS6Lnj6E/edit#gid=1924715222)**
 
+**[Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing)**
+
 **[System Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)**
 
 
