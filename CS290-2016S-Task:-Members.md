@@ -14,7 +14,7 @@
 [Kishore Narendran](https://github.com/kishore-narendran) | [Shiladitya Sen](https://github.com/shiladityasen)
 
 ## Regex Matcher Operator  
-![Zuozhi Wang](https://docs.google.com/drawings/d/1ZXuiFp7bKyPwQ-oh6RyEEwRYHbOE6_F32v6PAyVw-f8/pub?w=200&h=200)|![Shuying](https://docs.google.com/drawings/d/1JuesfsuSXCVqjH00s_HDEVQA0XtqS8krSJBzb4qD6sY/pub?w=200&h=200)
+![Zuozhi Wang](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=200&h=200)|![Shuying](https://docs.google.com/drawings/d/1JuesfsuSXCVqjH00s_HDEVQA0XtqS8krSJBzb4qD6sY/pub?w=200&h=200)
 :---:|:---:
 [Zuozhi Wang](https://github.com/zuozhi) | [Shuying](https://github.com/laisycs)
 
