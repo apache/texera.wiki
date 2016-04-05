@@ -1,7 +1,8 @@
 
 Authors(s): Zuozhi Wang (zuozhiw AT uci DOT edu)
 
-Reviewer(s): Chen Li (chenli AT gmail DOT com)
+Reviewer(s): Chen Li (chenli AT gmail DOT com) and Team 6
+
 # SystemT Project Report
 Conducted by Zuozhi Wang  
 Advised by Professor Chen Li and PhD Jamshid Esmaelnezhad  
