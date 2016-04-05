@@ -13,15 +13,26 @@
 :---:|:---:
 [Kishore Narendran](https://github.com/kishore-narendran) | [Shiladitya Sen](https://github.com/shiladityasen)
 
-## Regex Matcher Operator
+## Regex Matcher Operator  
+![Zuozhi Wang](https://docs.google.com/drawings/d/1ZXuiFp7bKyPwQ-oh6RyEEwRYHbOE6_F32v6PAyVw-f8/pub?w=200&h=200)|![Shuying](https://docs.google.com/drawings/d/1JuesfsuSXCVqjH00s_HDEVQA0XtqS8krSJBzb4qD6sY/pub?w=200&h=200)
+:---:|:---:
+[Zuozhi Wang](https://github.com/zuozhi) | [Shuying](https://github.com/laisycs)
 
-## Keyword Matcher Operator
+## Keyword Matcher Operator  
+![Akshay Jain](https://docs.google.com/drawings/d/17b06T0YmrHdlT3mfaq0G1FzYQZnh3tiFgqtqaWCczN0/pub?w=200&h=200)|![Prakul Agarwal](https://docs.google.com/drawings/d/10sI49jC908B_Ag5SNlQLuWc-J1tbNnWj3yMLsKIpbKI/pub?w=200&h=200)
+:---:|:---:
+[Akshay Jain](https://github.com/Akshaybetala) | [Prakul Agarwal](https://github.com/Prakul)
 
 ## TextQL
 
-## System T parser
+## System T parser  
+![Jinggang Diao](https://docs.google.com/drawings/d/1mOPh8cRXhLoilS52NF7y25TR-oGKaOoJN-lB6kvsT8Y/pub?w=200&h=200)|![Flavio Bayer](https://docs.google.com/drawings/d/1nRUFLoj16SkTtqvfScEmfhqKmcEgLZUV3mg3xORQRnI/pub?w=200&h=200)
+:---:|:---:
+[Jinggang Diao](https://github.com/diaojinggang) | [Flavio Bayer](https://github.com/FlavioBayer)
 
-## Query processor
+## Query processor  
+![Jamshid Esmaelnezhad](https://docs.google.com/drawings/d/1qxVzDDTVrrBnKmR9AhV4j4u7ok547pk7kH_wen2I2AY/pub?w=200&h=200)  
+[Jamshid Esmaelnezhad](https://github.com/jesmaelnezhad)
 
 ## Integrating Derby and Stanford NLP
 ![Feng Hong](https://docs.google.com/drawings/d/1GHHqj8IR_PmOL8H8qo2uHv1XAzOPJB1_OuZgkVERDdU/pub?w=200&h=200)|![Yang Jiao](https://docs.google.com/drawings/d/1w3AiX3CY80a3LJKCapXgxPq0OX5NX30ZfnKCJvnTtJg/pub?w=200&h=200)
