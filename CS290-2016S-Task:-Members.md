@@ -4,12 +4,12 @@
 # Tasks:
 
 ## Dictionary Matcher Operator  
-![Sandeep Reddy Madugula](https://docs.google.com/drawings/d/1xwIqAuN9FohHpndKX3xFRsLypaxDgdzl0wtSyUtjYaw/pub?w=200&h=200 )|![Rajesh Yarlagadda](https://docs.google.com/drawings/d/123dfzbe36jzEIk_2u7ZUt9gv2bQRx6eCsdB8xyuYdY0/pub?w=200&h=200)|![Sudeep Meduri](https://docs.google.com/drawings/d/1dQt5xtGWIvLNeD1kgQBxmOgLq0Zfwo09Y883id2c8nU/pub?w=200&h=200)
+![Sandeep Reddy Madugula](https://docs.google.com/drawings/d/1xwIqAuN9FohHpndKX3xFRsLypaxDgdzl0wtSyUtjYaw/pub?w=200&h=200)|![Rajesh Yarlagadda](https://docs.google.com/drawings/d/123dfzbe36jzEIk_2u7ZUt9gv2bQRx6eCsdB8xyuYdY0/pub?w=200&h=200)|![Sudeep Meduri](https://docs.google.com/drawings/d/1dQt5xtGWIvLNeD1kgQBxmOgLq0Zfwo09Y883id2c8nU/pub?w=200&h=200)
 :---:|:---:|:---:
 [Sandeep Reddy Madugala](https://github.com/sandeepreddy602) | [Rajesh Yarlagadda](https://github.com/rajesh9625) | [Sudeep Meduri](https://github.com/inkudo)
 
 ## Fuzzy Matcher Operator  
-![Kishore Narendran](https://docs.google.com/drawings/d/1Jhc8gTQZn3RPu14EP9TnTKpRSjTSMxlPK86AjuPrApI/pub?w=200&h=200 )|![Shiladitya Sen](https://docs.google.com/drawings/d/1-Hql_tZWOrYDSE74vDI5VC90yiPdUQ11jQDaEAj0m5E/pub?w=200&h=200)
+![Kishore Narendran](https://docs.google.com/drawings/d/1Jhc8gTQZn3RPu14EP9TnTKpRSjTSMxlPK86AjuPrApI/pub?w=200&h=200)|![Shiladitya Sen](https://docs.google.com/drawings/d/1-Hql_tZWOrYDSE74vDI5VC90yiPdUQ11jQDaEAj0m5E/pub?w=200&h=200)
 :---:|:---:
 [Kishore Narendran](https://github.com/kishore-narendran) | [Shiladitya Sen](https://github.com/shiladityasen)
 
