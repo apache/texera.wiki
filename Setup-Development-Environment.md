@@ -99,9 +99,10 @@ NOTE - Ensure that the `~/mylibs` directory is never removed.
 ##Setting up Maven Project in Eclipse
 If anyone is using Eclipse, I suggest you to use the latest version of eclipse with inbuilt maven and git plugins. This way we need not run maven build everytime we make changes to pom.xml. Also git plugin for eclipse is very useful to see the changes about to be committed. Git GUI is also there for this purpose, but it is very convenient to do it in the environment where you are developing.
 1. Clone the git repository into your file system.
-2. Import the repository into eclipse
-3. Go to file->import in eclipse. It opens a eclipse import window
-4. Select Maven -> Existing Maven Projects
+
+2. Import the repository into eclipse.
+3. Go to file->import in eclipse. It opens a eclipse import window.
+4. Select Maven -> Existing Maven Projects.
 [Eclipse Maven Window](https://docs.google.com/drawings/d/11ayMD9vbKqxT698B4qzAA2vYfLbbHyLtjD9Q-q71aE0/edit)
 5. In the next window give the path of the repository (textdb folder which has pom.xml) in the RootDirectory field.
 [Eclipse Maven Window 2](https://docs.google.com/drawings/d/1LlkgHdGq1p2vVfZ85YBzGE_kmSZIi4TQ0ayv9cFOsYY/edit)
