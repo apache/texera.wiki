@@ -20,25 +20,23 @@ During the winter quarter 2016 at UC Irvine, we learned to use SystemT and evalu
 ## Getting Started with SystemT
 
 #### Install SystemT
-SystemT provides 3 ways to access its features:
-* Web interface: install IBM biginsights on Virtual Box, requires 16 GB RAM
-* Eclipse tooling package: run SystemT directly inside Eclipse
-* Java API: use SystemT API in a Java program 
+SystemT provides three ways to access its features:
+* Web interface: install IBM BigInsights on Virtual Box. It requires 16 GB RAM;
+* Eclipse tooling package: run SystemT directly inside Eclipse;
+* Java API: use SystemT API in a Java program .
  
-Due to my laptop specs, I only used the Eclipse plugin.  
-My version of SystemT plugin only works with Eclipse 4.4.2 (Luna).  
-Please come to me (zuozhiw AT uci DOT edu) for SystemT software and detailed installation guide.
+Due to our laptop specs, we only used the Eclipse plugin. Our version of SystemT plugin only works with Eclipse 4.4.2 (Luna). Please contact us (zuozhiw AT uci DOT edu) for SystemT software and detailed installation guide.
 
 #### Create a SystemT Project in Eclipse
-1. Create a new project. Right click in Project Explorer -> new -> other -> open BigInsights folder -> select BigInsights Text Analytics Project.  
+1. **Create a new project**. Right click in Project Explorer -> new -> other -> open BigInsights folder -> select BigInsights Text Analytics Project.  
 ![image of creating project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYX0ZVNDR5VEpaMEU)
-2. In the SystemT project created, the “textAnalytics” folder is used to store AQL programs. AQL programs should be put in “textAnalytics/src”. SystemT will be compile AQL programs to .TAM files, and they should be put in textAnalytics/bin. Java programs go into the “src” folder.  
+2. In the SystemT project created, the “textAnalytics” folder is used to store AQL programs. AQL programs should be put in "textAnalytics/src". SystemT will compile AQL programs to .TAM files, and which should be put in "textAnalytics/bin". Java programs go into the "src" folder.  
 ![image of a SystemT project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYb0tOcEs1ZmQ4LTQ)
-3. Create a new AQL module. Right click the “textAnalytics/src” folder -> new -> other -> BigInsights -> select AQL script. Give a module name and a AQL script name. One module can consist of several AQL files.  
+3. **Create a new AQL module**. Right click the “textAnalytics/src” folder -> new -> other -> BigInsights -> select AQL script. Give a module name and an AQL script name. One module can consist of several AQL files.  
 ![image of creating AQL module](https://drive.google.com/uc?id=0Bxp0qxtbSGxYNW9KcWI3M0dOQW8)
 
 #### Sample AQL Queries
-Here's some really basic AQL elements: Regular expressions, dictionaries, and patterns. For AQL tutorials, please see **References, Tutorials, and Papers** section.
+Here's some basic AQL elements: Regular expressions, dictionaries, and patterns. For AQL tutorials, please see **References, Tutorials, and Papers** section.
 
 Extract regular expressions.  
 The Document view is a special view that represents the current document.  
@@ -50,7 +48,7 @@ create view DateFormat as
 ```
 
 Extract dictionaries.  
-Here a dictionary is created from a local file, it can also be an inline dictionary.  
+Here a dictionary is created from a local file. It can also be an inline dictionary.  
 ```sql
 create dictionary symptom_dict
 	from file '../../../resources/dictionaries/WebMD_symptoms.txt';
@@ -61,7 +59,7 @@ create view Symptoms as
 ```
 
 Extract Patterns.  
-This query extract patterns where disease names and symptom names are close (0 to 20 tokens) to each other.  
+This query extracts patterns where disease names and symptom names are close to each other (i.e., 0 to 20 tokens apart).  
 ```sql
 create view DiseaseRelateSymptom as
 	extract pattern <D.DiseaseNames> <Token>{0, 20} <S.SymptomNames>
@@ -82,22 +80,21 @@ If you want to know how SystemT works, there are a few papers you can read:
 
 ## Using SystemT in a Java program
 
-All the code I wrote related to SystemT are available in [this github repo](https://github.com/zuozhi/MedExtract).
+All the code we wrote related to SystemT are available in [this github repo](https://github.com/zuozhi/MedExtract).
 
-To use SystemT, check code in **MedExtraction/src/extractor** folder. **Extractor.java** is a wrapper program that does all the API calls and simplfies the process. **MyExtraction.java** is a sample program using the Extractor. Please see comments in the code for details.
+To use SystemT, check the code in **MedExtraction/src/extractor** folder. **Extractor.java** is a wrapper program that does all the API calls and simplifies the process. **MyExtraction.java** is a sample program using the Extractor. Please see comments in the code for details.
 
-The dataset I use is mostly [iPubMed](http://ipubmed.ics.uci.edu/) data. The dictionary files are downloaded by the Python crawlers I wrote. The code is in **med_crawlers** folder in the github repo.  
-Please come to me to get the data and dictionary files.  
+The dataset we used is mostly [iPubMed](http://ipubmed.ics.uci.edu/) data. The dictionary files are downloaded by the Python crawlers we wrote. The code is in the **med_crawlers** folder in the github repo.  Please come to us to get the data and dictionary files.  
 
-In the **MedExtraction/textAnalytics/src** folder, there are some AQL scripts that Fan Mo (another student who also did experiments on SystemT) and I wrote.
+In the **MedExtraction/textAnalytics/src** folder, there are some AQL scripts written by me and another student (Fan Mo).
 
-Code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** folder are not directly related to SystemT. If you are interested see **Experiments in preprocessing dictionary and regex queries** section
+The code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** folder are not directly related to SystemT. If you are interested, see the **Experiments in preprocessing dictionary and regex queries** section.
 
 #### SystemT Performance Evaluation
 
-Tests are run on my laptop (2013 Macbook Air) with a single thread.  
+Tests are run on our laptop (2013 Macbook Air) with a single thread.  
 
-SystemT's running time on extracting small dictionary of 400 entries  
+SystemT's running time on extracting small dictionary of 400 entries:  
 
 | # of docs | SystemT execution time (secs) |
 |:---:|:---:|
@@ -107,7 +104,7 @@ SystemT's running time on extracting small dictionary of 400 entries
 | 250K | 255.29 |
 | 400K | 397.13 |
 
-SystemT's running time on extracting datetime regexes  
+SystemT's running time on extracting datetime regexes:  
 
 | # of docs | SystemT execution time (secs) |
 |:---:|:---:|
@@ -122,9 +119,10 @@ SystemT's running time on extracting datetime regexes
 
 
 ## Experiments in preprocessing dictionary and regex queries
-Please note that this section describes my own experiments on preprocessing dictionary and regex queries and it's not relevant to SystemT itself.
 
-In this big data era, many of the information extraction tasks can use a huge amount of data. For example, our iPubMed dataset have over 26 million records and it's a really valuable resource for information extraction. SystemT is capable of process each document really efficiently. But if we feed all 26 million documents to SystemT, it would take more than 6 hours to perform a simple extraction tasks. This leads us to think if we can pre-process the query, and only feed SystemT documents relevant to the query.
+Please note that this section describes our own experiments on preprocessing dictionary and regex queries. It's not relevant to SystemT itself.
+
+In this big data era, many of the information extraction tasks can use a huge amount of data. For example, our iPubMed dataset have over 26 million records and it's a really valuable resource for information extraction. SystemT is capable of processing each document efficiently. But if we feed all 26 million documents to SystemT, it would take more than 6 hours to perform a simple extraction tasks. This leads us to think if we can pre-process the query, and only feed SystemT documents relevant to the query.
 
 SystemT's query is based on dictionaries and regexes. Complex extraction models are built upon these two fundamental elements. So I did some experiments to filter the whole dataset based on dictionary and regexes. Code are available in the [preprocessor folder](https://github.com/zuozhi/MedExtract/tree/master/MedExtraction/src/preprocessor).
 
