@@ -3,6 +3,8 @@ Authors(s): Zuozhi Wang (zuozhiw AT uci DOT edu)
 
 Reviewer(s): Chen Li (chenli AT gmail DOT com) and Team 6
 
+[Comments Using Google Doc](https://docs.google.com/document/d/1cYVFzASPaG1tMkfIfbYALyRKCJXr2UDjrIP4DqrDe_Q/edit?usp=sharing)
+
 # SystemT Project Report
 Conducted by Zuozhi Wang  
 Advised by Professor Chen Li and PhD Jamshid Esmaelnezhad  
