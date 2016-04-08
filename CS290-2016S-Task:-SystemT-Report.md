@@ -10,10 +10,10 @@ January 2016 - March 2016
 University of California, Irvine
 
 ## Introduction
-SystemT is IBM’s text analytics product. Different from traditional text analytics approaches, such as grammar based or machine-learning based approaches, SystemT takes a new algebraic approach.
-It provides Annotation Query Language(AQL), a SQL-like declarative query language to extract structured data out of raw text. It uses relational operators, as well as span extraction and aggregation operators to build complex models. 
 
-During winter quarter 2016 at University of California, Irvine, I learned to use SystemT and evaluated its performance. Furthermore, I did experiments on using Lucene and Russ Cox’s Regex algorithm to pre-process the query.
+SystemT is a text analytics product from IBM for information extraction. Different from traditional grammar based or machine-learning based methods, SystemT takes a new algebraic approach. It provides Annotation Query Language (AQL), a SQL-like declarative query language to extract structured data from raw text. It uses relational operators, as well as span extraction and aggregation operators to build complex models. 
+
+During the winter quarter 2016 at UC Irvine, we learned to use SystemT and evaluated its performance. Furthermore, we did experiments on using Lucene and Russ Cox’s Regex algorithm to pre-process the query.
 
 ## Getting Started with SystemT
 
