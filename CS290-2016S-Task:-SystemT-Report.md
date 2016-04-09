@@ -56,16 +56,8 @@ create view DiseaseRelateSymptom as
 ```
 
 #### References, Tutorials, and Papers
-[General SystemT reference](http://www.ibm.com/support/knowledgecenter/SSPT3X_4.0.0/com.ibm.swg.im.infosphere.biginsights.text.doc/doc/ana_txtan_intro.html?lang=en)  
-[AQL reference](http://www.ibm.com/support/knowledgecenter/SSPT3X_4.0.0/com.ibm.swg.im.infosphere.biginsights.aqlref.doc/doc/aql-overview.html)  
-A few tutorials: [slide1](http://www.cs.uoregon.edu/Classes/15S/cis607nlpie/2015-04-10-SystemT-Overview.pptx), [slide2](http://www.cs.uoregon.edu/Classes/15S/cis607nlpie/Lecture3_AQL.ppt). I **highly recommend** to read through these really helpful slides. If you have trouble downloading them, please contact me.  
-If you want to know how SystemT works, there are a few papers you can read:  
-[I Can Do Text Analytics - Designing Development Tools for Novice Developers](http://dl.acm.org/citation.cfm?id=2466212)  
-[SystemT - A System for Declarative Information Extraction](http://dl.acm.org/citation.cfm?id=1519105)  
-[More relevant publications](http://researcher.watson.ibm.com/researcher/view_group_pubs.php?grp=1264)  
-(The papers can be downloaded when you connect to UCI network, or use the campus VPN.)
 
-
+Access the [SystemT web page](http://researcher.watson.ibm.com/researcher/view_group_subpage.php?id=6335) for the latest instructions on how to get a copy of SystemT.
 
 ## Using SystemT in a Java program
 
