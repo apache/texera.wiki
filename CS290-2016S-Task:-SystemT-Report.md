@@ -153,3 +153,7 @@ However, the Google Code Search program builds an index based on the file system
 
 #### Future work
 Our initial experiment on SystemT has helped us gain insights in this field. Our TextDB project just started and I'm proudly responsible for the regex matching part. We are doing more research on the Google Code Search program and more generally, regular expression matching with indexes. We believe we can find ways to make it much faster. For the latest update, please visit the [**CS290 2016S Task: Regex Matcher**](https://github.com/TextDB/textdb/wiki/CS290-2016S-Task:-Regex-Matcher) wiki page.
+
+#### Acknowledgements
+
+We want to thank the IBM SystemT team for providing their software package and great help during the process of this project.
