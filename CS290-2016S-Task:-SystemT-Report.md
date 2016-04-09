@@ -22,19 +22,8 @@ During the winter quarter 2016 at UC Irvine, we learned to use SystemT and evalu
 #### Install SystemT
 SystemT provides three ways to access its features:
 * Web interface: install IBM BigInsights on Virtual Box. It requires 16 GB RAM;
-* Eclipse tooling package: run SystemT directly inside Eclipse;
 * Java API: use SystemT API in a Java program .
  
-Due to our laptop specs, we only used the Eclipse plugin. Our version of SystemT plugin only works with Eclipse 4.4.2 (Luna). Please contact us (zuozhiw AT uci DOT edu) for SystemT software and detailed installation guide.
-
-#### Create a SystemT Project in Eclipse
-1. **Create a new project**. Right click in Project Explorer -> new -> other -> open BigInsights folder -> select BigInsights Text Analytics Project.  
-![image of creating project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYX0ZVNDR5VEpaMEU)
-2. In the SystemT project created, the “textAnalytics” folder is used to store AQL programs. AQL programs should be put in "textAnalytics/src". SystemT will compile AQL programs to .TAM files, which should be put in "textAnalytics/bin". Java programs go into the "src" folder.  
-![image of a SystemT project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYb0tOcEs1ZmQ4LTQ)
-3. **Create a new AQL module**. Right click the “textAnalytics/src” folder -> new -> other -> BigInsights -> select AQL script. Give a module name and an AQL script name. One module can consist of several AQL files.  
-![image of creating AQL module](https://drive.google.com/uc?id=0Bxp0qxtbSGxYNW9KcWI3M0dOQW8)
-
 #### Sample AQL Queries
 Here are some basic AQL elements: Regular expressions, dictionaries, and patterns. For AQL tutorials, please see **References, Tutorials, and Papers** sections.
 
