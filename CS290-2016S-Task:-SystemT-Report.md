@@ -30,15 +30,15 @@ Due to our laptop specs, we only used the Eclipse plugin. Our version of SystemT
 #### Create a SystemT Project in Eclipse
 1. **Create a new project**. Right click in Project Explorer -> new -> other -> open BigInsights folder -> select BigInsights Text Analytics Project.  
 ![image of creating project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYX0ZVNDR5VEpaMEU)
-2. In the SystemT project created, the “textAnalytics” folder is used to store AQL programs. AQL programs should be put in "textAnalytics/src". SystemT will compile AQL programs to .TAM files, and which should be put in "textAnalytics/bin". Java programs go into the "src" folder.  
+2. In the SystemT project created, the “textAnalytics” folder is used to store AQL programs. AQL programs should be put in "textAnalytics/src". SystemT will compile AQL programs to .TAM files, which should be put in "textAnalytics/bin". Java programs go into the "src" folder.  
 ![image of a SystemT project](https://drive.google.com/uc?id=0Bxp0qxtbSGxYb0tOcEs1ZmQ4LTQ)
 3. **Create a new AQL module**. Right click the “textAnalytics/src” folder -> new -> other -> BigInsights -> select AQL script. Give a module name and an AQL script name. One module can consist of several AQL files.  
 ![image of creating AQL module](https://drive.google.com/uc?id=0Bxp0qxtbSGxYNW9KcWI3M0dOQW8)
 
 #### Sample AQL Queries
-Here's some basic AQL elements: Regular expressions, dictionaries, and patterns. For AQL tutorials, please see **References, Tutorials, and Papers** section.
+Here are some basic AQL elements: Regular expressions, dictionaries, and patterns. For AQL tutorials, please see **References, Tutorials, and Papers** sections.
 
-Extract regular expressions.  
+**Extract regular expressions**.  
 The Document view is a special view that represents the current document.  
 
 ```sql
@@ -47,7 +47,7 @@ create view DateFormat as
     on D.text as Date from Document D;
 ```
 
-Extract dictionaries.  
+**Extract dictionaries**.  
 Here a dictionary is created from a local file. It can also be an inline dictionary.  
 ```sql
 create dictionary symptom_dict
@@ -58,7 +58,7 @@ create view Symptoms as
 	on D.text as SymptomName from Document D;
 ```
 
-Extract Patterns.  
+**Extract Patterns**.  
 This query extracts patterns where disease names and symptom names are close to each other (i.e., 0 to 20 tokens apart).  
 ```sql
 create view DiseaseRelateSymptom as
