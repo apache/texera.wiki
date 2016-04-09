@@ -94,7 +94,7 @@ The code in **MedExtraction/src/preprocessor** and **MedExtraction/src/test** fo
 
 Tests are run on our laptop (2013 Macbook Air) with a single thread.  
 
-SystemT's running time on extracting small dictionary of 400 entries:  
+SystemT's running time on extracting a small dictionary of 400 entries:  
 
 | # of docs | SystemT execution time (secs) |
 |:---:|:---:|
@@ -122,35 +122,34 @@ SystemT's running time on extracting datetime regexes:
 
 Please note that this section describes our own experiments on preprocessing dictionary and regex queries. It's not relevant to SystemT itself.
 
-In this big data era, many of the information extraction tasks can use a huge amount of data. For example, our iPubMed dataset have over 26 million records and it's a really valuable resource for information extraction. SystemT is capable of processing each document efficiently. But if we feed all 26 million documents to SystemT, it would take more than 6 hours to perform a simple extraction tasks. This leads us to think if we can pre-process the query, and only feed SystemT documents relevant to the query.
+In this big data era, many information extraction tasks can use a huge amount of data. For example, our iPubMed dataset has over 26 million records and it's a really valuable resource for information extraction. SystemT is capable of processing each document efficiently. But if we feed all 26 million documents to SystemT, it would take more than 6 hours to perform a simple extraction tasks. This leads us to think about the following idea: if we can pre-process a query, then we only need to feed SystemT those documents relevant to the query.
 
-SystemT's query is based on dictionaries and regexes. Complex extraction models are built upon these two fundamental elements. So I did some experiments to filter the whole dataset based on dictionary and regexes. Code are available in the [preprocessor folder](https://github.com/zuozhi/MedExtract/tree/master/MedExtraction/src/preprocessor).
+A SystemT query can be based on dictionaries and regexes. Complex extraction models are built upon these two fundamental elements. So we did some experiments to filter the whole dataset based on dictionaries and regexes. Its code is available in the [preprocessor folder](https://github.com/zuozhi/MedExtract/tree/master/MedExtraction/src/preprocessor).
 
 #### Scanning
-The first step is to find dictionries and regular expressions in the AQL file. The scanner I wrote is relatively simple, it only extracts dictionaries and regexes. It doesn't parse the whole AQL file, so if the query is **_not regex_** or **_not in dictionary_**, the preprocessing would be completely wrong. Writing a complete SystemT AQL parser needs a lot of efforts, for this experiment, the simple scanner is enough.
+The first step is to find dictionaries and regular expressions in the AQL file. The scanner we wrote is relatively simple. It only extracts dictionaries and regexes. It doesn't parse the whole AQL file, so if the query is **_not regex_** or **_not in dictionary_**, the preprocessing would be completely wrong. Writing a complete SystemT AQL parser needs a lot of efforts. For this experiment, the simple scanner is enough.
 
-#### Preprocessing Dictinoaries Using Lucene
-I used Lucene to build index on the whole dataset, find documents that contains entries in the dictionary, and feed the filtered documents to SystemT.  
-In the following figures, the yellow line is the original time that all the documents are feed into SystemT. The blue line is the running time of building index, searching, and feeding the filtered documents to SystemT. The red line is the time excluding building index, because building index is a one-time effort.
+#### Preprocessing Dictionaries Using Lucene
+I used Lucene to build an index on the whole dataset, find documents that contain entries in the dictionary, and feed the filtered documents to SystemT.  In the following figures, the yellow line is the original time that all the documents are fed into SystemT. The blue line is the running time of building the index, searching, and feeding the filtered documents to SystemT. The red line is the time excluding the time of building index, because the time of building index is a one-time effort.
 
-Here's the performance result of a small dictionary of 460 entries. Using Lucene for preprocessing is constantly a lot faster than original SystemT.
+Here's the performance result of a small dictionary of 460 entries. Using Lucene for preprocessing is constantly a lot faster than the original SystemT.
 ![image of small dictionary performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYdWpFUDJ2QzIwbkE)
 
-Here's the performance result of a large dictionary of over 40,000 entries. Lucene starts to slow down because the dictionary doesn't have index and it has to scan the index for each entry. But it's still faster than SystemT.
+Here's the performance result of a large dictionary of over 40,000 entries. Lucene starts to slow down because the dictionary doesn't have an index, and it has to scan the index for each entry. But it's still faster than SystemT.
 ![image of large dictionary performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYN3c0Sm1WcmdEQUk)
 
-Using Lucene, I built an index on the input data, but not on the dictionary. It would be potentially faster if building index on both data and dictionary and use an efficient algorithm to match with both indexes.
+Using Lucene, we built an index on the input data, but not on the dictionary. It would be potentially faster if we build indexes on both the data and the dictionary and use an efficient algorithm to match both indexes.
 
 #### Preprocessing Regexes Using Google Code Search
-Google Code Search is one of few online search tools that support regular expressions. Its technique to perform efficient regular expression matching had been long unknown, until Google Code Search service was closed in 2011, and Russ Cox wrote an [article explaning the algorithm](https://swtch.com/~rsc/regexp/regexp4.html) in 2012. [Google Code Search](https://github.com/google/codesearch) is now also open source.  
-I used the Google Code Search to build index and perform regular expression matching. Since it's written in GO, I had to make system calls in the Java program to run it. 
+Google Code Search is one of online search tools that support regular expressions. Its technique to perform efficient regular expression matching has been long unknown, until Google Code Search service was closed in 2011, and Russ Cox wrote an [article explaning the algorithm](https://swtch.com/~rsc/regexp/regexp4.html) in 2012. [Google Code Search](https://github.com/google/codesearch) is now also open source.  
+We used the Google Code Search to build an index and perform regular expression matching. Since it's written in the GO language, we had to make system calls in the Java program to run it. 
 
-Here's the performance result of putting all data to Google Code Search. It turns out Google Code Search uses much more time than original SystemT itself. The execution time SystemT takes to search the filtered documents is usually 4 time less, but SystemT is fast enough on matching regular expressions.  
+Here's the performance result of putting all data to Google Code Search. It turns out that Google Code Search uses much more time than the original SystemT itself. The execution time SystemT takes to search the filtered documents is usually 4 times less, but SystemT is fast enough on matching regular expressions.  
 ![image of google code search performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYRHBKbFhRRkxhdUU)
 
-However, the Google Code Search program builds index based on the file system. So I have to split the one file containing 500K records into 500K different small files. I suspect feeding too many files to the program at once may affect the performance. So I split the dataset into 50K chunks and feed Google Code Search 50K files at a time. And Here's the performance results. It turns out to be much faster, although still slower compared to SystemT.  
+However, the Google Code Search program builds an index based on the file system. So we had to split the one file containing 500K records into 500K different small files. We suspect feeding too many files to the program at once may affect the performance. So we split the dataset into 50K chunks and feed Google Code Search 50K files at a time. Here are the performance results. It turns out to be much faster, although still slower than SystemT.  
 ![image of google code search performancein 50K chunks](https://drive.google.com/uc?id=0Bxp0qxtbSGxYd3F3bmtrMlAwWW8)
 
 
 #### Future work
-My own little experiment on SystemT has ended. Our much larger textdb project just started and I'm proundly responsible for regex matching part. I'm doing more research on the Google Code Search program and more generally, regular expression matching with index. And I believe I can find ways to make it much more faster. For the latest update, please visit the [**CS290 2016S Task: Regex Matcher**](https://github.com/TextDB/textdb/wiki/CS290-2016S-Task:-Regex-Matcher) wiki page.
+Our initial experiment on SystemT has helped us gain insights in this field. Our TextDB project just started and I'm proudly responsible for the regex matching part. We are doing more research on the Google Code Search program and more generally, regular expression matching with indexes. We believe we can find ways to make it much faster. For the latest update, please visit the [**CS290 2016S Task: Regex Matcher**](https://github.com/TextDB/textdb/wiki/CS290-2016S-Task:-Regex-Matcher) wiki page.
