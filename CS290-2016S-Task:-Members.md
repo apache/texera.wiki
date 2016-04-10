@@ -31,9 +31,9 @@
 ## TextQL
 
 ## System T parser  
-![Jinggang Diao](https://docs.google.com/drawings/d/1lolKnzGY-MMt4G8dH5jvQ-hSsa9qBFgi_GUjLFEIoEU/pub?w=200&h=200)|![Flavio Bayer](https://docs.google.com/drawings/d/1nRUFLoj16SkTtqvfScEmfhqKmcEgLZUV3mg3xORQRnI/pub?w=200&h=200)
-:---:|:---:
-[Jinggang Diao](https://github.com/diaojinggang) | [Flavio Bayer](https://github.com/FlavioBayer)
+![Jinggang Diao](https://docs.google.com/drawings/d/1lolKnzGY-MMt4G8dH5jvQ-hSsa9qBFgi_GUjLFEIoEU/pub?w=200&h=200)|![Flavio Bayer](https://docs.google.com/drawings/d/1nRUFLoj16SkTtqvfScEmfhqKmcEgLZUV3mg3xORQRnI/pub?w=200&h=200)|![Qing Tang](https://docs.google.com/drawings/d/1vbyK0FsIT-H5QoeRAFGRnRxTzRP_LZ6AQpHHzosmSkU/pub?w=200&h=200)
+:---:|:---:|:---:
+[Jinggang Diao](https://github.com/diaojinggang) | [Flavio Bayer](https://github.com/FlavioBayer) | [Qing Tang](https://github.com/fukoyui)
 
 ## Query processor  
 ![Jamshid Esmaelnezhad](https://docs.google.com/drawings/d/1qxVzDDTVrrBnKmR9AhV4j4u7ok547pk7kH_wen2I2AY/pub?w=200&h=200)  
