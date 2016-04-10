@@ -38,5 +38,3 @@
 ![Feng Hong](https://docs.google.com/drawings/d/1GHHqj8IR_PmOL8H8qo2uHv1XAzOPJB1_OuZgkVERDdU/pub?w=200&h=200)|![Yang Jiao](https://docs.google.com/drawings/d/1w3AiX3CY80a3LJKCapXgxPq0OX5NX30ZfnKCJvnTtJg/pub?w=200&h=200)
 :---:|:---:
 [Feng Hong](https://github.com/sam0227) | [Yang Jiao](https://github.com/yangjiao2)
-
-## Integrating Derby and Lingpipe
