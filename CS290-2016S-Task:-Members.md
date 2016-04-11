@@ -19,7 +19,7 @@
 [Zuozhi Wang](https://github.com/zuozhi) | [Shuying](https://github.com/laisycs)
 
 ## Keyword Matcher Operator  
-![Akshay Jain](https://docs.google.com/drawings/d/17b06T0YmrHdlT3mfaq0G1FzYQZnh3tiFgqtqaWCczN0/pub?w=200&h=200)|![Prakul Agarwal](https://docs.google.com/drawings/d/10sI49jC908B_Ag5SNlQLuWc-J1tbNnWj3yMLsKIpbKI/pub?w=200&h=200)
+![Akshay Jain](https://docs.google.com/drawings/d/17b06T0YmrHdlT3mfaq0G1FzYQZnh3tiFgqtqaWCczN0/pub?w=200&h=200)|![Prakul Agarwal](https://docs.google.com/drawings/d/1x6RXCEp4xyZYpl1rXIRPPy6rrjJCWHTne8_5b5RsPNg/pub?w=200&h=200)
 :---:|:---:
 [Akshay Jain](https://github.com/Akshaybetala) | [Prakul Agarwal](https://github.com/Prakul)
 
