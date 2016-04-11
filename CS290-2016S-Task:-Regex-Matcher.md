@@ -1,5 +1,5 @@
 
-Author(s): Zuozhi Wang, zuozhi AT uci DOT com
+Author(s): Zuozhi Wang (zuozhi AT gmail DOT com), Shuying Lai (laisycs AT gmail DOT com)
 
 Reviewer(s): 
 
