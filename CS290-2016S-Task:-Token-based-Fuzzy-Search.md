@@ -26,4 +26,4 @@ Lets say, a phrase "University of california" appears in a certain document d1. 
 
 3. Filtering
 
-  
+  We have studied various filtering mechanisms like Length filtering, Position filtering, Prefix filtering which can be combined in the form of a tree structure, where every level corresponds to a filter. Also we studied the sequence in which these filters should be applied to gain maximum performance advantages. 
