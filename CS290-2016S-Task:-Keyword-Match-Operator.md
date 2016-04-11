@@ -29,5 +29,7 @@ Given a Lucene document, the MoreLikeThis instance loops over the field names th
 Next method throws out words in the vector if they don’t occur enough times (based on setMinTermFreq) and then it calculates the Inverse Document Frequency. Based on tf-idf score is calculated for each term in the vector and then this vector is used for generating similarity query, with each term being boosted by its score.
 [MoreLikeThis](https://cwiki.apache.org/confluence/display/solr/MoreLikeThis)
 
+
+
 **Doc2Vec**
-Doc2Vec tries to take the idea of Word2Vec and extend it to perform with documents.It 
+Doc2Vec tries to take the idea of Word2Vec and extend it to perform with documents.Doc2Vec that represents not only words, but entire sentences and documents. 
