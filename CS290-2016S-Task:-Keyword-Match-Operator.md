@@ -1,7 +1,9 @@
 Authors: Akshay Jain(akshaybetala@gmail.com, Prakul Agarwal(prakula.iiita@gmail.com)
 Reviewers:
 
-**Problem: Create a operator perform a semantic search instead of just the keyword search.**  
+Lucene already provides basic functionality for performing a keyword search. We plan to create to two operator at the top of this feature.
+
+**Operator 1: Create a operator perform a semantic search instead of just the keyword search.**  
 An important problem in the text analysis is to perform a semantic search. One way to achieve this it the query expansion. 
 
 The first step is the go the mapping of Synonyms/Similar Words. We propose using Word2Vec for this.
@@ -18,12 +20,14 @@ i)  Train the model or use a pre-trained model, and use it the get the embedding
 ii) Perform a K-nearest neighbor to get neighbors of all the the token and maintain a dictionary of the mapping.  
 iii)Pass this is dictionary to Lucene, which automatically appends the query with the words in the dictonary.  
 
-**Problem:Document Similarity**  
+**Operator 2:Document Similarity**  
 Another very important feature in test analysis is given a document, find all the similar documents.
 
 **Existing Approach in Lucene:**  
 Given a Lucene document, the MoreLikeThis instance loops over the field names that are specified as parameter and retrieves a term vector for each of the fields in the document being analyzed. A term vector is a data structure that holds a list of all the words that were in the field and the number of times each word was used.
 
 Next method throws out words in the vector if they don’t occur enough times (based on setMinTermFreq) and then it calculates the Inverse Document Frequency. Based on tf-idf score is calculated for each term in the vector and then this vector is used for generating similarity query, with each term being boosted by its score.
+[MoreLikeThis](https://cwiki.apache.org/confluence/display/solr/MoreLikeThis)
 
-
+**Doc2Vec**
+Doc2Vec tries to take the idea of Word2Vec and extend it to perform with documents.It 
