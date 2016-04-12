@@ -114,10 +114,10 @@ The first step is to find dictionaries and regular expressions in the AQL file. 
 I used Lucene to build an index on the whole dataset, find documents that contain entries in the dictionary, and feed the filtered documents to SystemT.  In the following figures, the yellow line is the original time that all the documents are fed into SystemT. The blue line is the running time of building the index, searching, and feeding the filtered documents to SystemT. The red line is the time excluding the time of building index, because the time of building index is a one-time effort.
 
 Here's the performance result of a small dictionary of 460 entries. Using Lucene for preprocessing is constantly a lot faster than the original SystemT.
-![image of small dictionary performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYdWpFUDJ2QzIwbkE)
+![image of small dictionary performance](https://docs.google.com/drawings/d/1MFDp2xbqLqROz9ByLFsigtWdnSAtVXvC0bJFcCOn_UU/pub?w=480&h=360)
 
 Here's the performance result of a large dictionary of over 40,000 entries. Lucene starts to slow down because the dictionary doesn't have an index, and it has to scan the index for each entry. But it's still faster than SystemT.
-![image of large dictionary performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYN3c0Sm1WcmdEQUk)
+![image of large dictionary performance](https://docs.google.com/drawings/d/1Xu3UTJ5KMzVVEXFuLSod2rUYjQlfNWxk3UbCtRRlIGM/pub?w=480&h=360)
 
 Using Lucene, we built an index on the input data, but not on the dictionary. It would be potentially faster if we build indexes on both the data and the dictionary and use an efficient algorithm to match both indexes.
 
@@ -126,10 +126,10 @@ Google Code Search is one of online search tools that support regular expression
 We used the Google Code Search to build an index and perform regular expression matching. Since it's written in the GO language, we had to make system calls in the Java program to run it. 
 
 Here's the performance result of putting all data to Google Code Search. It turns out that Google Code Search uses much more time than the original SystemT itself. The execution time SystemT takes to search the filtered documents is usually 4 times less, but SystemT is fast enough on matching regular expressions.  
-![image of google code search performance](https://drive.google.com/uc?id=0Bxp0qxtbSGxYRHBKbFhRRkxhdUU)
+![image of google code search performance](https://docs.google.com/drawings/d/1zv-fy9UaFhmuSsU_N4OI7UZAGiWuuZMu3tCDqQWQg3A/pub?w=480&h=360)
 
 However, the Google Code Search program builds an index based on the file system. So we had to split the one file containing 500K records into 500K different small files. We suspect feeding too many files to the program at once may affect the performance. So we split the dataset into 50K chunks and feed Google Code Search 50K files at a time. Here are the performance results. It turns out to be much faster, although still slower than SystemT.  
-![image of google code search performancein 50K chunks](https://drive.google.com/uc?id=0Bxp0qxtbSGxYd3F3bmtrMlAwWW8)
+![image of google code search performancein 50K chunks](https://docs.google.com/drawings/d/1nWHBubo75RieMi_oND9RwbIXBEkbuOSDMTSsUK2YQUU/pub?w=480&h=360)
 
 
 #### Future work
