@@ -12,3 +12,14 @@ The purpose of this task is: (1) evaluate and include an embedded DB called "Der
 
 4/11:
 https://docs.google.com/presentation/d/1NVq1-OIuldwhqUyfCWntaeQ_uIbb-U23lDLogQE90g0/edit?usp=sharing 
+
+
+Stanford NLP Introduction:
+
+Sample Demo:
+
+Demo in Java with code:
+
+Common usage:
+
+License under: GNU General Public License, See: http://www.gnu.org/licenses/gpl-2.0.html
