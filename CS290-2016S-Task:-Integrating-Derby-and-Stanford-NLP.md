@@ -16,7 +16,7 @@ https://docs.google.com/presentation/d/1NVq1-OIuldwhqUyfCWntaeQ_uIbb-U23lDLogQE9
 
 Stanford NLP Introduction:
 
-Sample Demo:
+Sample Demo: See:http://corenlp.run/
 
 Demo in Java with code:
 
