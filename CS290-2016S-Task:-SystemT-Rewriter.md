@@ -21,6 +21,7 @@ Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideration
  
 4/11: https://docs.google.com/presentation/d/1RAxF3ZyBCPOwrOvOqM5iQhJCnjw2iLVKg1qiyviT_UA/edit#slide=id.p
 
+============================================================================================================================
 [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) is a software package developed by IBM to support powerful information extraction.
 
 The purpose of this task is to write a parser for the SystemT language so that we can translate a SystemT query to a query that can be answered efficiently by our TextDB system that utilize its available indexing and query-processing capabilities.
