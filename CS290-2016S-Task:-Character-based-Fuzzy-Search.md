@@ -24,4 +24,16 @@ The aim of this module would be implement a robust automata-based parser which w
 ###Examples  
 1. `Newyork City` : If someone gives this query on a database, say storing information on cities in the United States, it will totally miss out on relevant documents with only **New York City** in their content. Having the required parser will allow us to search for not only the query `Newyork City` but also `New York City`.  
 
-2. `horseshoe` : Potentially relevant to documents with **horse**, **shoe** and **horseshoe**
+2. `horseshoe` : Potentially relevant to documents with **horse**, **shoe** and **horseshoe**  
+
+
+##Acronym and Synonym Matcher  
+
+This feature will allow users to perform text searches which will take into consideration acronyms and synonyms of a term while returning search results. This operator will require the user to provide a dictionary with recorded acronyms and synonyms.  
+The way the operator is implemented is that upon receiving a query, it will map the query to possible acronym and synonym relations as per the user-provided dictionary. After this, it creates a dictionary of these related terms and perform the search using the Dictionary Matcher operator.
+
+###Examples  
+1. `UC Irvine` : This query should also return documents which might only contain `University of California Irvine`, `UCI`, `Univ of Cal Irvine`, etc.  
+2. `NYC` : Possible relevant documents may only contain `New York City`, `Big Apple` and so on.  
+
+The important thing to be understood here is that whether or not two phrases are related by an acronym or synonym relation **have** to be provided by the user before using this operator
