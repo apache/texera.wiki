@@ -16,10 +16,12 @@ https://docs.google.com/presentation/d/1NVq1-OIuldwhqUyfCWntaeQ_uIbb-U23lDLogQE9
 
 Stanford NLP Introduction:
 
-Sample Demo: See:http://corenlp.run/
+Sample Demo: 
+     See: http://corenlp.run/
 
 Demo in Java with code:
 
 Common usage:
 
-License under: GNU General Public License, See: http://www.gnu.org/licenses/gpl-2.0.html
+License: GNU General Public License
+      See: http://www.gnu.org/licenses/gpl-2.0.html
