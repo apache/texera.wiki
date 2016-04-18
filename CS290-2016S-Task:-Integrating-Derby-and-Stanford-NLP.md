@@ -19,9 +19,9 @@ Sample Demo:
      See: http://corenlp.run/
 
 Common usage:
-     1. Name Entities Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
-     2. Lemmatization
-     3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
+1. Name Entities Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
+2. Lemmatization
+3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
 
 
 License: GNU General Public License
