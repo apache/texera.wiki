@@ -1,8 +1,14 @@
-**Authors:** Chen Li (chenli AT gmail DOT com)
+**Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao Flavio Bayer
 
 **Reviewers:**
 
-https://docs.google.com/presentation/d/1RAxF3ZyBCPOwrOvOqM5iQhJCnjw2iLVKg1qiyviT_UA/edit#slide=id.p
+
+Progress:
+
+![](https://drive.google.com/drive/u/1/my-drive)
+4/17: We have completed a simple parser model, codes will be uploaded before Monday lecture. I am trying to figure out a way to manage the relationship between each view at this time. During weekends, I downloaded and unzipped JavaCC files to my computer, but I failed to do setup of JavaCC for me (Qing). I have tried many ways to move the files to my home PATH, I will discuss the issues with Jinggang and Flavio to find if we can solve and learn some basic examples using JavaCC. Besides, I am trying to get familiar with OperatorGraph.
+ 
+4/11: https://docs.google.com/presentation/d/1RAxF3ZyBCPOwrOvOqM5iQhJCnjw2iLVKg1qiyviT_UA/edit#slide=id.p
 
 [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) is a software package developed by IBM to support powerful information extraction.
 
