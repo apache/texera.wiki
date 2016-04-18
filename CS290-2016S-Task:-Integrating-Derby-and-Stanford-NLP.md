@@ -8,11 +8,11 @@ The purpose of this task is: (1) evaluate and include an embedded DB called "Der
 - Implement as a wrapper to textdb system 
 - Create views to store query results on disk
 
-[4/11 Presentation](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
+4/11 Presentation: [link](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
 
+4/18 Presentation: 
 
 Stanford NLP Introduction:
-
 
 [Sample Demo](http://corenlp.run/)
 
