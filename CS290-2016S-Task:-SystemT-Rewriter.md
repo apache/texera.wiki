@@ -1,11 +1,18 @@
-**Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao Flavio Bayer
+**Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao, Flavio Bayer
 
 **Reviewers:**
 
 
 Progress:
 
-![](https://drive.google.com/drive/u/1/my-drive)
+**test case**:https://drive.google.com/a/uci.edu/file/d/0B1FdPBs0KkvxY2ZCclpILXBUbHM/view?usp=sharing
+
+Parse result:
+Dict List: []
+Regex List: [(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?) (?:19[7-9]\d|2\d{3}), (?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?)\s(\d|[0-2]\d|3[0-1]),\s(19\d{2}|2\d{3}), (\d|0\d|1[0-2])\/(\d|[0-2]\d|3[0-1])\/(19\d{2}|2\d{3}|d{2})]
+Name List: [DateFormat1, DateFormat2, DateFormat3, DateUnion]
+Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideration.
+
 4/17: We have completed a simple parser model, codes will be uploaded before Monday lecture. I am trying to figure out a way to manage the relationship between each view at this time. During weekends, I downloaded and unzipped JavaCC files to my computer, but I failed to do setup of JavaCC for me (Qing). I have tried many ways to move the files to my home PATH, I will discuss the issues with Jinggang and Flavio to find if we can solve and learn some basic examples using JavaCC. Besides, I am trying to get familiar with OperatorGraph.
  
 4/11: https://docs.google.com/presentation/d/1RAxF3ZyBCPOwrOvOqM5iQhJCnjw2iLVKg1qiyviT_UA/edit#slide=id.p
