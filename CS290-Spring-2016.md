@@ -16,7 +16,7 @@ Spring 2016, Department of Computer Science, UC Irvine
 
 **[Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing)**
 
-**[System Design and Architecture](https://github.com/chenlica/textdb/wiki/Design-and-Architecture)**
+**[System Overview](https://github.com/TextDB/textdb/wiki)**
 
 
 Schedule
