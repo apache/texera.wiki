@@ -24,3 +24,9 @@ Common usage:
 
 License: [GNU General Public License
 ](http://www.gnu.org/licenses/gpl-2.0.html)
+
+
+Stanford NPL environment setup:
+1. Download and add dependencies of stanford-corenlp-3.x.0.jar
+2. add tagger folder and tagger props based on the instructions [here](http://new.galalaly.me//2011/05/tagging-text-with-stanford-pos-tagger-in-java-applications/)
+3. add other dependencies: google-collections (file object)
