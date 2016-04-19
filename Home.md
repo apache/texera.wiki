@@ -3,6 +3,10 @@ The goal of the TextDB project is to develop a text-centric data-management syst
 
 * [CS290: "Text Analytics in the Big Data Era", Spring 2016, UC Irvine](https://github.com/chenlica/textdb/wiki/CS290-Spring-2016)
 
+![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
+[Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
+
+
 **Features:**
 * Disk-based storage of text documents
 * Keyword search
@@ -17,7 +21,3 @@ The goal of the TextDB project is to develop a text-centric data-management syst
 * Declarative query language "TextQL"
 * Results persistent in a DB for future queries
 * Use an embedded DB ([Derby](https://db.apache.org/derby/)) to store query results
-
-![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
-[Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
-
