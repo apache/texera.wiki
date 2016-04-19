@@ -1,20 +1,2 @@
-**Author(s):** [Chen Li](http://www.ics.uci.edu/~chenli/) (chenli AT gmail DOT com)  
-**Reviewer(s):**
 
-**Features:**
-* Disk-based storage of text documents
-* Keyword search
-* Index-based regex evaluation
-* Index-based dictionary lookups
-* Index-based fuzzy search
-* Query processor
-* Library
-* Use Lucene for document storage, indexing, and query processing
-
-**Optional Features:**
-* Declarative query language "TextQL"
-* Results persistent in a DB for future queries
-* Use an embedded DB ([Derby](https://db.apache.org/derby/)) to store query results
-
-![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
-[Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
+Moved to **[System Overview](https://github.com/TextDB/textdb/wiki)**
