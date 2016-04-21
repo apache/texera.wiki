@@ -43,6 +43,7 @@ The way the operator is implemented is that upon receiving a query, it will map 
 
 The QueryRevisor class has the following modular design:  
 ![Query Revisor module scheme](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/pub?w=709&h=475)  
+[Diagram Source](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/edit)  
 
 The `Fuzzy Parser` class comes with a built-in version of the English dictionary of words. This dictionary may later be given features to be extended or modified by a user. The purpose of this class is to receive a query string and then run an algorithm to discover possible token matches with the words in the inbuilt dictionary.  
 For now we are only considering implementing the `Fuzzy Parser` functionality.  
