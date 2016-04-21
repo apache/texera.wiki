@@ -8,7 +8,7 @@ Reviewers:
 
 #Introduction:  
 
-The purpose of the query revisor is to enable users to perform queries that are robust enough to return relevant records even if there is not an exact match between the query terms and the record content. This removes significant rigidity on the kinds of queries performed and gives a more semantic sense to information retrieval.  
+The purpose of the query rewriter is to enable users to perform queries that are robust enough to return relevant records even if there is not an exact match between the query terms and the record content. This removes significant rigidity on the kinds of queries performed and gives a more semantic sense to information retrieval.  
 
 There are two kinds of fuzzy matching operations being considered:  
 * Fuzzy Query Parser
@@ -41,12 +41,12 @@ The way the operator is implemented is that upon receiving a query, it will map 
 
 #Interface:
 
-The QueryRevisor class has the following modular design:  
-![Query Revisor module scheme](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/pub?w=709&h=475)  
+The QueryRewriter class has the following modular design:  
+![Query Rewriter module scheme](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/pub?w=709&h=475)  
 [Diagram Source](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/edit)  
 
 The `Fuzzy Parser` class comes with a built-in version of the English dictionary of words. This dictionary may later be given features to be extended or modified by a user. The purpose of this class is to receive a query string and then run an algorithm to discover possible token matches with the words in the inbuilt dictionary.  
 For now we are only considering implementing the `Fuzzy Parser` functionality.  
 
-The `Query Revisor` module extends `IOperator` and is constructed with a `Fuzzy Parser` instance. The `open` method receives a query string and sets up the parser.  
+The `Query Rewriter` module extends `IOperator` and is constructed with a `Fuzzy Parser` instance. The `open` method receives a query string and sets up the parser.  
 Upon calling `getNextTuple`, the parser is called with the given query string and returns a list of prospective query strings that might be versions of the input strings with added whitespaces for tokenization into multiple words (For example, Newyork City would return a list comprising of [new york city, newyork city] ). `getNextTuple` will then return this list as an `ITuple` instance to be used by the caller module for performing search.
