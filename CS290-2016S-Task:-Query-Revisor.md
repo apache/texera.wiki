@@ -8,7 +8,7 @@ Reviewers:
 
 #Introduction:  
 
-The purpose of the character based fuzzy matcher is to enable users to perform queries that are robust enough to return relevant records even if there is not an exact match between the query terms and the record content. This removes significant rigidity on the kinds of queries performed and gives a more semantic sense to information retrieval.  
+The purpose of the query revisor is to enable users to perform queries that are robust enough to return relevant records even if there is not an exact match between the query terms and the record content. This removes significant rigidity on the kinds of queries performed and gives a more semantic sense to information retrieval.  
 
 There are two kinds of fuzzy matching operations being considered:  
 * Fuzzy Query Parser
