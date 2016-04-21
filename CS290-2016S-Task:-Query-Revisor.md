@@ -36,4 +36,16 @@ The way the operator is implemented is that upon receiving a query, it will map 
 1. `UC Irvine` : This query should also return documents which might only contain `University of California Irvine`, `UCI`, `Univ of Cal Irvine`, etc.  
 2. `NYC` : Possible relevant documents may only contain `New York City`, `Big Apple` and so on.  
 
-**NOTE**: The important thing to be understood here is that whether or not two phrases are related by an acronym or synonym relation **have** to be provided by the user before using this operator
+**NOTE**: The important thing to be understood here is that whether or not two phrases are related by an acronym or synonym relation **have** to be provided by the user before using this operator  
+
+
+#Interface:
+
+The QueryRevisor class has the following modular design:  
+![Query Revisor module scheme](https://docs.google.com/drawings/d/1tm2M_vu3Gx1CA3Cwoftqx5BrUsF_3uyVLNmxcgeIXNM/pub?w=709&h=475)  
+
+The `Fuzzy Parser` class comes with a built-in version of the English dictionary of words. This dictionary may later be given features to be extended or modified by a user. The purpose of this class is to receive a query string and then run an algorithm to discover possible token matches with the words in the inbuilt dictionary.  
+For now we are only considering implementing the `Fuzzy Parser` functionality.  
+
+The `Query Revisor` module extends `IOperator` and is constructed with a `Fuzzy Parser` instance. The `open` method receives a query string and sets up the parser.  
+Upon calling `getNextTuple`, the parser is called with the given query string and returns a list of prospective query strings that might be versions of the input strings with added whitespaces for tokenization into multiple words (For example, Newyork City would return a list comprising of [new york city, newyork city] ). `getNextTuple` will then return this list as an `ITuple` instance to be used by the caller module for performing search.
