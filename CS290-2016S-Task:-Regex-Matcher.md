@@ -18,6 +18,8 @@ pull request #62
 
 
 ####week 4 (April 18 - April 24)
+More test cases with spans
+
 Research on using Lucene trigram inverted index
 
 Performance on 100K records:
