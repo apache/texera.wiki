@@ -19,7 +19,9 @@ Come up with a few test cases, [pull request #62](https://github.com/TextDB/text
 ####week 4 (April 18 - April 24)
 More test cases using Russ Cox's algorithm, [pull request #73](https://github.com/TextDB/textdb/pull/73)
 
-Research on using Lucene trigram inverted index
+Research on using Lucene trigram inverted index.
+
+Currently, we send Lucene a query of a boolean expression of trigrams. We don't find ways to directly access the inverted index. This problem needs further research.
 
 Performance on 100K records:
 
@@ -41,9 +43,7 @@ query takes: 4.29 seconds
 query takes: 3.88 seconds
 
 
-Unfortunately, we don't find ways to directly access the inverted index. This problem needs further research.
-
-We'll settle for querying Lucene instead of accessing index for now.
+Considering the performance results, we'll settle for querying Lucene instead of accessing index for now.
 
 
 ####week 5(April 25 - May 1) 
