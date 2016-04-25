@@ -22,14 +22,20 @@ Research on using Lucene trigram inverted index
 
 Performance on 100K records:
 Using Lucene trigram index analyzer
+
 index takes: 67.616 seconds
+
 query takes: 1.435 seconds
 
+
 Using Lucene standard analyzer:
+
 index takes: 31.96 seconds
+
 query takes: 4.29 seconds
 
 Using java regex package:
+
 query takes: 3.88 seconds
 
 ####week 5(April 25 - May 1) 
