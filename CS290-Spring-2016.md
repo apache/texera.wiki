@@ -26,7 +26,9 @@ Schedule
 | 01      | 03/28/2016 | Introduction, [SystemT Overview](https://docs.google.com/presentation/d/15XUtm-NBCDyx_Oy9eVDYYcnyYNKGJlWyYOAJ6IyshPo/edit?usp=sharing) (by Instructor and Zuozhi) | Bid on tasks, form teams, github warmup
 | 02      | 04/04/2016 | Task assignments, [Lucene Overview] (https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit?usp=sharing) (by team 1) | Lucene sample program, design phase
 | 03      | 04/11/2016 | ScanOperator (team 1), Data Store (team 1), Development environment (team 2), progress report (all teams) | Design phase, operator interface, test cases
-| 04      | 04/18/2016 | Token-based fuzzy operator (team 5), progress report (all teams) | Operator interface, test cases
+| 04      | 04/18/2016 | [Token-based fuzzy operator](https://docs.google.com/presentation/d/123dmjHnazpfU82TVmlT3OXfcCGlK6o0NgLUWAUGj_ns/edit#slide=id.g12b64ffe2d_0_259) (Team 5), progress report (all teams) | Operator interface, test cases
+| 05      | 04/25/2016 | [Stanford NLP] (Team 7), progress report (all teams) | Operator interface, test cases
+
 
 **Course schedule:**
 * Meet weekly with talks and project discussions;
