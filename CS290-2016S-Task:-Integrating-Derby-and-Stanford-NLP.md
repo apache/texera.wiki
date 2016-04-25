@@ -12,6 +12,9 @@ The purpose of this task is: (1) evaluate and include an embedded DB called "Der
 
 4/18 Presentation: [StanfordNPL introduction](https://docs.google.com/presentation/d/1YFapKofMvNy0wz_hhmunz7mUr5pjlb01LGcmGlnNP_0/edit?usp=sharing)
 
+4/25 Presentation:[Status Report]
+(https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing)
+
 Stanford NLP Introduction:
 
 [Sample Demo](http://corenlp.run/)
