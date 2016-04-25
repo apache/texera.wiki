@@ -13,12 +13,11 @@ Finish [Initial Design Slides](https://docs.google.com/presentation/d/15_fq_7y_F
 
 
 ####week 3 (April 11 - April 17)
-Come up with a few test cases
-pull request #62
+Come up with a few test cases, [pull request #62](https://github.com/TextDB/textdb/pull/62)
 
 
 ####week 4 (April 18 - April 24)
-More test cases with spans
+More test cases using Russ Cox's algorithm, [pull request #73](https://github.com/TextDB/textdb/pull/73)
 
 Research on using Lucene trigram inverted index
 
