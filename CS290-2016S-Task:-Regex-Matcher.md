@@ -26,9 +26,9 @@ Performance on 100K records:
 
 **Using Lucene trigram index analyzer:**
 
-index takes: 67.616 seconds
+index takes: 67.61 seconds
 
-query takes: 1.435 seconds
+query takes: 1.44 seconds
 
 
 **Using Lucene standard analyzer:**
