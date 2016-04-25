@@ -3,4 +3,33 @@ Author(s): Zuozhi Wang (zuozhiw AT gmail DOT com), Shuying Lai (laisycs AT gmail
 
 Reviewer(s): 
 
-[Initial Design Slides](https://docs.google.com/presentation/d/15_fq_7y_FAHDa8P7CzPP0y_5x3d4taZhNjmT5qwwbtc/edit?usp=sharing)
+
+
+###Project Timeline
+
+####week 2 (April 4 - April 10)
+Get Familiar with Russ Cox's algorithm.
+Finish [Initial Design Slides](https://docs.google.com/presentation/d/15_fq_7y_FAHDa8P7CzPP0y_5x3d4taZhNjmT5qwwbtc/edit?usp=sharing)
+
+
+####week 3 (April 11 - April 17)
+Come up with a few test cases
+pull request #62
+
+
+####week 4 (April 18 - April 24)
+Research on using Lucene trigram inverted index
+
+Performance on 100K records:
+Using Lucene trigram index analyzer
+index takes: 67.616 seconds
+query takes: 1.435 seconds
+
+Using Lucene standard analyzer:
+index takes: 31.96 seconds
+query takes: 4.29 seconds
+
+Using java regex package:
+query takes: 3.88 seconds
+
+####week 5(April 25 - May 1) 
