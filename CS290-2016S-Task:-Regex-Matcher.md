@@ -42,7 +42,9 @@ query takes: 4.29 seconds
 query takes: 3.88 seconds
 
 
-Unfortunately, we don't find ways to directly access the inverted index. This problem needs further research
+Unfortunately, we don't find ways to directly access the inverted index. This problem needs further research.
+
+We'll settle for querying Lucene instead of accessing index for now.
 
 
 ####week 5(April 25 - May 1) 
