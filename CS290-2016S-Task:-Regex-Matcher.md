@@ -48,5 +48,5 @@ Considering the performance results, we'll settle for querying Lucene instead of
 
 ####week 5(April 25 - May 1) 
 
-Prepare for out [**presentation**](https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) on Monday, week6.
+Prepare for our [**presentation**](https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) on Monday, week6.
 
