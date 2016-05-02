@@ -5,6 +5,14 @@
 
 **Progress:**
 
+
+5/2: We selected some regex test cases and ran those tests with SystemT implementation. This is the result: https://drive.google.com/drive/u/0/my-drive. (p.s. Zuozhi ran the same tests on his laptop with Lucene implementation)
+
+
+============================================================================================================================
+
+4/17: We have completed a simple parser model, codes will be uploaded before Monday lecture. I am trying to figure out a way to manage the relationship between each view at this time. Besides, I am trying to get familiar with OperatorGraph. Now we have successfully installed JavaCC, and we think it might be useful to generate the parse part when we design the grammar.
+
 _**test case**: https://drive.google.com/a/uci.edu/file/d/0B1FdPBs0KkvxY2ZCclpILXBUbHM/view?usp=sharing_
 
 _Parse result:_
@@ -17,7 +25,7 @@ _Name List: [DateFormat1, DateFormat2, DateFormat3, DateUnion]_
 
 _Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideration._
 
-4/17: We have completed a simple parser model, codes will be uploaded before Monday lecture. I am trying to figure out a way to manage the relationship between each view at this time. Besides, I am trying to get familiar with OperatorGraph. Now we have successfully installed JavaCC, and we think it might be useful to generate the parse part when we design the grammar.
+============================================================================================================================
  
 4/11: https://docs.google.com/presentation/d/1RAxF3ZyBCPOwrOvOqM5iQhJCnjw2iLVKg1qiyviT_UA/edit#slide=id.p
 
