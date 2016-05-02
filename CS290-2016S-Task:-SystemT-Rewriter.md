@@ -9,7 +9,7 @@
 5/2: We selected some regex test cases and ran those tests with SystemT implementation. This is the result: https://docs.google.com/spreadsheets/d/1PJLMTzvV4IYAfrB3aoCMZyTkLAwLnCv5X2vBbOjj66g/edit#gid=0. (p.s. Zuozhi ran the same tests on his laptop with Lucene implementation)
 
 The following is a rough grammar that we have now:
-https://drive.google.com/drive/u/0/my-drive
+https://drive.google.com/file/d/0B1FdPBs0KkvxdU9jVXRqSnVJdFk/view?usp=sharing
 
 We will try to add some more details to the grammar that we got, and parse based on this grammar.
 
