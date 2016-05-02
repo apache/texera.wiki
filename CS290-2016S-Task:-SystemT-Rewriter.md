@@ -1,21 +1,21 @@
-**Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao, Flavio Bayer
+**Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao (diaojinggang AT gmail dot edu), Flavio Bayer (flaviorbayer AT gmail dot edu).
 
 **Reviewers:**
 
 
-Progress:
+**Progress:**
 
-**test case**: https://drive.google.com/a/uci.edu/file/d/0B1FdPBs0KkvxY2ZCclpILXBUbHM/view?usp=sharing
+_**test case**: https://drive.google.com/a/uci.edu/file/d/0B1FdPBs0KkvxY2ZCclpILXBUbHM/view?usp=sharing_
 
-Parse result:
+_Parse result:_
 
-Dict List: []
+_Dict List: []_
 
-Regex List: [(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?) (?:19[7-9]\d|2\d{3}), (?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?)\s(\d|[0-2]\d|3[0-1]),\s(19\d{2}|2\d{3}), (\d|0\d|1[0-2])\/(\d|[0-2]\d|3[0-1])\/(19\d{2}|2\d{3}|d{2})]
+_Regex List: [(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?) (?:19[7-9]\d|2\d{3}), (?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:orber)?|Nov(?:ember)?|Dec(?:ember)?)\s(\d|[0-2]\d|3[0-1]),\s(19\d{2}|2\d{3}), (\d|0\d|1[0-2])\/(\d|[0-2]\d|3[0-1])\/(19\d{2}|2\d{3}|d{2})]_
 
-Name List: [DateFormat1, DateFormat2, DateFormat3, DateUnion]
+_Name List: [DateFormat1, DateFormat2, DateFormat3, DateUnion]_
 
-Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideration.
+_Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideration._
 
 4/17: We have completed a simple parser model, codes will be uploaded before Monday lecture. I am trying to figure out a way to manage the relationship between each view at this time. Besides, I am trying to get familiar with OperatorGraph. Now we have successfully installed JavaCC, and we think it might be useful to generate the parse part when we design the grammar.
  
