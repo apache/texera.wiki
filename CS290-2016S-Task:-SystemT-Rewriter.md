@@ -8,6 +8,9 @@
 
 5/2: We selected some regex test cases and ran those tests with SystemT implementation. This is the result: https://drive.google.com/drive/u/0/my-drive. (p.s. Zuozhi ran the same tests on his laptop with Lucene implementation)
 
+The following is a simple (rough) grammar that we have now:
+![](https://drive.google.com/file/d/0B1FdPBs0KkvxVW1scndCblVOZlk/view?usp=sharing)
+
 
 ============================================================================================================================
 
