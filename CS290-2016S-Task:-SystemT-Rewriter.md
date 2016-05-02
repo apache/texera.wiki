@@ -8,8 +8,10 @@
 
 5/2: We selected some regex test cases and ran those tests with SystemT implementation. This is the result: https://drive.google.com/drive/u/0/my-drive. (p.s. Zuozhi ran the same tests on his laptop with Lucene implementation)
 
-The following is a simple (rough) grammar that we have now:
-blob:https://drive.google.com/4db63ee2-0992-4a44-b3e7-5dd388c591b0
+The following is a rough grammar that we have now:
+https://drive.google.com/drive/u/0/my-drive
+
+We will try to add some more details to the grammar that we got, and parse based on this grammar.
 
 
 ============================================================================================================================
