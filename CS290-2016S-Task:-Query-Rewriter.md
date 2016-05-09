@@ -53,4 +53,5 @@ Upon calling `getNextTuple`, the parser is called with the given query string an
 
 
 #Dynamic Programming Algorithm for Fuzzy Parser  
+[Srch2 Source Code](https://github.com/SRCH2/srch2-ngn/blob/master/src/core/analyzer/ChineseTokenizer.cpp#L197)  
 [Slides](https://docs.google.com/presentation/d/1-Ufi_1G2JYYdHCOWeSRxxchhKYXAP2AMHhBDOvTQyVw/pub?start=true&loop=true&delayms=10000)
