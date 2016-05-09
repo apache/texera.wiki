@@ -49,4 +49,8 @@ The `Fuzzy Parser` class comes with a built-in version of the English dictionary
 For now we are only considering implementing the `Fuzzy Parser` functionality.  
 
 The `Query Rewriter` module extends `IOperator` and is constructed with a `Fuzzy Parser` instance. The `open` method receives a query string and sets up the parser.  
-Upon calling `getNextTuple`, the parser is called with the given query string and returns a list of prospective query strings that might be versions of the input strings with added whitespaces for tokenization into multiple words (For example, Newyork City would return a list comprising of [new york city, newyork city] ). `getNextTuple` will then return this list as an `ITuple` instance to be used by the caller module for performing search.
+Upon calling `getNextTuple`, the parser is called with the given query string and returns a list of prospective query strings that might be versions of the input strings with added whitespaces for tokenization into multiple words (For example, Newyork City would return a list comprising of [new york city, newyork city] ). `getNextTuple` will then return this list as an `ITuple` instance to be used by the caller module for performing search.  
+
+
+#Dynamic Programming Algorithm for `Fuzzy Parser`  
+(Slides)[https://docs.google.com/presentation/d/1-Ufi_1G2JYYdHCOWeSRxxchhKYXAP2AMHhBDOvTQyVw/pub?start=true&loop=true&delayms=10000]
