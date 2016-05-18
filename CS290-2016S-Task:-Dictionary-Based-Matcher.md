@@ -2,3 +2,4 @@ Authors: [Sandeep Reddy Madugala](https://github.com/sandeepreddy602) , [Sudeep 
 
 Reviewers: [Chen Li](https://github.com/chenlica)
 
+Lucene already provides basic functionality for performing a keyword search and phrase search. We created a Dictionary Matcher feature at the top of these existing features.
