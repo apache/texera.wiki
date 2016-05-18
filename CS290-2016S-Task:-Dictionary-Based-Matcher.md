@@ -23,9 +23,9 @@ Java Regex is used to match word boundaries.
 
 Ex : If text is "Lin is Angelina's friend" and the dictionary word is "Lin", matches should include Lin but not Angelina.
 
-Dictionary entry refers to string of keywords to search for.
-For Ex. New york if searched in TextField, we would consider both tokens
- New and York; if searched in String field we search for Exact string.
+Dictionary entry refers to string of keywords to search for and StringField search is case sensitive where as TextField is case insensitive.
+
+Ex. "New York" if searched in TextField, we would consider the phrase irrespective of the case of the phrase in the documents ; if searched in StringField we search for Exact string("New York").
 
                 
 ### Keyword Based
