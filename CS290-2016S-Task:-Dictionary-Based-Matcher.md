@@ -23,6 +23,10 @@ Java Regex is used to match word boundaries.
 
 Ex : If text is "Lin is Angelina's friend" and the dictionary word is "Lin", matches should include Lin but not Angelina.
 
+Dictionary entry refers to string of keywords to search for.
+For Ex. New york if searched in TextField, we would consider both tokens
+ New and York; if searched in String field we search for Exact string.
+
                 
 ### Keyword Based
 TO DO: what it does and few examples
