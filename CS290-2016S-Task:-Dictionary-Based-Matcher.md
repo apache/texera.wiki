@@ -22,4 +22,6 @@ TO DO: what it does and few examples
 ### Phrase Based
 TO DO: what it does and few examples
 
+### Interface 
 
+TO DO: small diagram implementation of Dictionary Matcher
