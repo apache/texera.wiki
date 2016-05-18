@@ -9,4 +9,17 @@ Reviewers: [Chen Li](https://github.com/chenlica)
 The purpose of the Dictionary Matcher is to enable users to perform multiple phrase searches at a time.
 
 There are three kinds of Dictionary matcher operators being considered:
-* sdfasdfdasf 
+* Scan Based 
+* Keyword Based
+* Phrase Based 
+
+ ### Scan Based
+TO DO: what it does and few examples
+
+### Keyword Based
+TO DO: what it does and few examples
+
+### Phrase Based
+TO DO: what it does and few examples
+
+
