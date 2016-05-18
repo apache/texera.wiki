@@ -16,6 +16,14 @@ There are three kinds of Dictionary matcher operators being considered:
 ### Scan Based
 TO DO: what it does and few examples
 
+Scan based operator gets a dictionary value and scans all the documents for matches. It loops through the dictionary entries. For each dictionary entry, loops through the tuples in the operator. For each tuple, loop
+through all the fields. For each field, loop through all the matches. Returns only one tuple per document. If there are multiple matches, all spans are included in a list. 
+
+Java Regex is used to match word boundaries. 
+
+Ex : If text is "Lin is Angelina's friend" and the dictionary word is "Lin", matches should include Lin but not Angelina.
+
+                
 ### Keyword Based
 TO DO: what it does and few examples
 
