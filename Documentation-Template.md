@@ -14,6 +14,11 @@ edu.uci.ics.textdb.dataflow.nlpextrator
 ...
 ```
 
+## Related Issues
+
+**Include a list of related issues (tickets)**
+
+
 ## Description
 **Write the details of the task.**
 
@@ -26,3 +31,7 @@ edu.uci.ics.textdb.dataflow.nlpextrator
 * Data set
 * Queries
 * Performance results:
+
+## TODOs
+
+**Include a list of todos**
