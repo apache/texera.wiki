@@ -10,7 +10,7 @@ As of 5/23/2016: ["COMPLETED" OR "IN PROGRESS"]
 ## Modules
 
 ```
-dataflow.dictionarymatcher
+dataflow.nlpextrator
 ...
 ```
 
