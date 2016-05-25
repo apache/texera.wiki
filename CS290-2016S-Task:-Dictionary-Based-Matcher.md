@@ -13,6 +13,8 @@ As of 5/25/2016: COMPLETED
 
 `edu.uci.ics.textdb.dataflow.common`
 
+`edu.uci.ics.textdb.dataflow.keywordmatch`
+
 ## Related Issues
 [Issue #90] (Team -1) - Add Keyword based and Phrase Based Dictionary Matcher
 
