@@ -8,6 +8,9 @@ Reviewers: [Chen Li](https://github.com/chenlica)
 ## Status
 As of 5/25/2016: COMPLETED
 
+## Modules
+
+`FSDFASDFASDF`
 ## Introduction
 
 The purpose of the Dictionary Matcher is to enable users to perform multiple phrase searches at a time.
