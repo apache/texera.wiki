@@ -2,8 +2,11 @@ Authors: [Sandeep Reddy Madugala](https://github.com/sandeepreddy602) , [Sudeep 
 
 Reviewers: [Chen Li](https://github.com/chenlica)
 
-## Abstract 
+## Synopsys 
 **Lucene** already provides basic functionality for performing a **Keyword search** and a **Phrase search**. We created a **Dictionary Matcher** feature at the top of these existing features.
+
+## Status
+As of 5/25/2016: COMPLETED
 
 ## Introduction
 
