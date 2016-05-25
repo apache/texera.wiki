@@ -26,31 +26,40 @@ As of 5/25/2016: COMPLETED
 
 The purpose of the Dictionary Matcher is to enable users to perform multiple phrase searches at a time.
 
-There are three kinds of Dictionary matcher operators being considered:
-* Scan Based 
-* Keyword Based
-* Phrase Based 
+DictionaryMatcher performs a scan, keyword or a phrase based search depending on the sourceoperator type, gets the dictionary value and scans the documents for matches. Presently 2 types of KeywordOperatorTypes are supported. 
 
-##### Scan Based
-TO DO: what it does and few examples
+There are three kinds of source operators being considered.
+* SCANOPERATOR 
+* KEYWORDOPERATOR
+* PHRASEOPERATOR
 
-Scan based operator gets a dictionary value and scans all the documents for matches. It loops through the dictionary entries. For each dictionary entry, loops through the tuples in the operator. For each tuple, loop
-through all the fields. For each field, loop through all the matches. Returns only one tuple per document. If there are multiple matches, all spans are included in a list. 
-
-Java Regex is used to match word boundaries. 
-
-Ex : If text is "Lin is Angelina's friend" and the dictionary word is "Lin", matches should include Lin but not Angelina.
-
-Dictionary entry refers to string of keywords to search for and StringField search is case sensitive where as TextField is case insensitive.
-
-Ex. "New York" if searched in TextField, we would consider the phrase irrespective of the case of the phrase in the documents ; if searched in StringField we search for Exact string("New York").
-
-                
-##### Keyword Based
-TO DO: what it does and few examples
-
-##### Phrase Based
-TO DO: what it does and few examples
-
+SourceOperatorType.SCANOPERATOR:
+      
+             Loop through the dictionary entries. For each dictionary entry,
+             loop through the tuples in the operator. For each tuple, loop
+             through the fields in the attributelist. For each field, loop
+             through all the matches. Returns only one tuple per document. If
+             there are multiple matches, all spans are included in a list. Java
+             Regex is used to match word boundaries.
+      
+             Ex: If dictionary word is "Lin", and text is
+             "Lin is Angelina's friend", matches should include Lin but not
+             Angelina.
+      
+             SourceOperatorType.KEYWORDOPERATOR:
+      
+             Loop through the dictionary entries. For each dictionary entry,
+             keywordmatcher's getNextTuple is called using
+             KeyWordOperator.BASIC. Updates span information at the end of the
+             tuple.
+      
+             SourceOperatorType.PHRASEOPERATOR:
+      
+             Loop through the dictionary entries. For each dictionary entry,
+             keywordmatcher's getNextTuple is called using
+             KeyWordOperator.PHRASE. The span returned is the span information
+             provided by the keywordmatcher's phrase operator.
+      
+     
 
 ## Performance Test
