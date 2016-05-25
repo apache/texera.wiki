@@ -22,7 +22,7 @@ As of 5/25/2016: COMPLETED
 
 [Issue #37] (Team -1) - Design: Dictionary Matcher Operator
 
-## Introduction
+## Description
 
 The purpose of the Dictionary Matcher is to enable users to perform multiple phrase searches at a time.
 
