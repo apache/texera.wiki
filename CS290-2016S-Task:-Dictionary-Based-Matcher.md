@@ -10,7 +10,8 @@ As of 5/25/2016: COMPLETED
 
 ## Modules
 
-`FSDFASDFASDF`
+`edu.uci.ics.textdb.dataflow.dictionarymatcher`
+`edu.uci.ics.textdb.dataflow.common`
 ## Introduction
 
 The purpose of the Dictionary Matcher is to enable users to perform multiple phrase searches at a time.
