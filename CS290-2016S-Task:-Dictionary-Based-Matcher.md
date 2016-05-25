@@ -31,7 +31,7 @@ There are three kinds of Dictionary matcher operators being considered:
 * Keyword Based
 * Phrase Based 
 
-### Scan Based
+#### Scan Based
 TO DO: what it does and few examples
 
 Scan based operator gets a dictionary value and scans all the documents for matches. It loops through the dictionary entries. For each dictionary entry, loops through the tuples in the operator. For each tuple, loop
@@ -46,12 +46,10 @@ Dictionary entry refers to string of keywords to search for and StringField sear
 Ex. "New York" if searched in TextField, we would consider the phrase irrespective of the case of the phrase in the documents ; if searched in StringField we search for Exact string("New York").
 
                 
-### Keyword Based
+#### Keyword Based
 TO DO: what it does and few examples
 
 ### Phrase Based
 TO DO: what it does and few examples
 
-### Interface 
 
-TO DO: small diagram implementation of Dictionary Matcher
