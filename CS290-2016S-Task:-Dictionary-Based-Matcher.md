@@ -33,32 +33,23 @@ There are three kinds of source operators being considered.
 * KEYWORDOPERATOR
 * PHRASEOPERATOR
 
-SourceOperatorType.SCANOPERATOR:
+######SourceOperatorType.SCANOPERATOR:
       
-             Loop through the dictionary entries. For each dictionary entry,
-             loop through the tuples in the operator. For each tuple, loop
-             through the fields in the attributelist. For each field, loop
-             through all the matches. Returns only one tuple per document. If
-             there are multiple matches, all spans are included in a list. Java
-             Regex is used to match word boundaries.
+Loop through the dictionary entries. For each dictionary entry, loop through the tuples in the operator. For each tuple, loop through the fields in the attributelist. For each field, loop through all the matches. Returns only one tuple per document. If there are multiple matches, all spans are included in a list. 
+
+Java Regex is used to match word boundaries.
       
-             Ex: If dictionary word is "Lin", and text is
-             "Lin is Angelina's friend", matches should include Lin but not
-             Angelina.
+Ex: If dictionary word is "Lin", and text is "Lin is Angelina's friend", matches should include Lin but not Angelina.
       
-             SourceOperatorType.KEYWORDOPERATOR:
+######SourceOperatorType.KEYWORDOPERATOR:
       
-             Loop through the dictionary entries. For each dictionary entry,
-             keywordmatcher's getNextTuple is called using
-             KeyWordOperator.BASIC. Updates span information at the end of the
-             tuple.
+Loop through the dictionary entries. For each dictionary entry, keywordmatcher's getNextTuple is called using
+KeyWordOperator.BASIC. Updates span information at the end of the tuple.
       
-             SourceOperatorType.PHRASEOPERATOR:
+#####SourceOperatorType.PHRASEOPERATOR:
       
-             Loop through the dictionary entries. For each dictionary entry,
-             keywordmatcher's getNextTuple is called using
-             KeyWordOperator.PHRASE. The span returned is the span information
-             provided by the keywordmatcher's phrase operator.
+Loop through the dictionary entries. For each dictionary entry, keywordmatcher's getNextTuple is called using
+KeyWordOperator.PHRASE. The span returned is the span information provided by the keywordmatcher's phrase operator.
       
      
 
