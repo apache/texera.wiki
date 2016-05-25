@@ -15,8 +15,11 @@ As of 5/25/2016: COMPLETED
 
 ## Related Issues
 [Issue #90] (Team -1) - Add Keyword based and Phrase Based Dictionary Matcher
+
 [Issue #53] (Team -1) - Design a Dictionary class for the DictionaryMatcher
+
 [Issue #52] (Team -1) - Implement a "Span" class
+
 [Issue #37] (Team -1) - Design: Dictionary Matcher Operator
 
 ## Introduction
