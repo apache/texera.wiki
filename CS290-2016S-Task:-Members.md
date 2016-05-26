@@ -8,7 +8,7 @@
 :---:|:---:|:---:
 [Sandeep Reddy Madugala](https://github.com/sandeepreddy602) | [Rajesh Yarlagadda](https://github.com/rajesh9625) | [Sudeep Meduri](https://github.com/inkudo)
 
-## Character-based Fuzzy Matcher Operator  
+## Query-Rewriter Operator  
 ![Kishore Narendran](https://docs.google.com/drawings/d/1Jhc8gTQZn3RPu14EP9TnTKpRSjTSMxlPK86AjuPrApI/pub?w=200&h=200)|![Shiladitya Sen](https://docs.google.com/drawings/d/1-Hql_tZWOrYDSE74vDI5VC90yiPdUQ11jQDaEAj0m5E/pub?w=200&h=200)
 :---:|:---:
 [Kishore Narendran](https://github.com/kishore-narendran) | [Shiladitya Sen](https://github.com/shiladityasen)
@@ -23,17 +23,17 @@
 :---:|:---:
 [Akshay Jain](https://github.com/Akshaybetala) | [Prakul Agarwal](https://github.com/Prakul)
 
-## Token-based Fuzzy Matcher Operator  
+## Token-based Fuzzy Matcher  
 ![Varun Bharill](https://docs.google.com/drawings/d/1M8vVVAx-6IorMlwYJCaX4z7fe_EfsPYZwhnh3sswaHY/pub?w=200&h=200)|![Parag Sarogi](https://docs.google.com/drawings/d/1MxbP0ShejJHkoxrUUjbPSkp-IG9Lm3xgN-924m7cJfA/pub?w=200&h=200)
 :---:|:---:
 [Varun Bharill](https://github.com/varunbharill) | [Parag Sarogi](https://github.com/renacimiento)
 
-## System T parser  
+## System T comparison  
 ![Jinggang Diao](https://docs.google.com/drawings/d/1lolKnzGY-MMt4G8dH5jvQ-hSsa9qBFgi_GUjLFEIoEU/pub?w=200&h=200)|![Flavio Bayer](https://docs.google.com/drawings/d/1nRUFLoj16SkTtqvfScEmfhqKmcEgLZUV3mg3xORQRnI/pub?w=200&h=200)|![Qing Tang](https://docs.google.com/drawings/d/1vbyK0FsIT-H5QoeRAFGRnRxTzRP_LZ6AQpHHzosmSkU/pub?w=200&h=200)
 :---:|:---:|:---:
 [Jinggang Diao](https://github.com/diaojinggang) | [Flavio Bayer](https://github.com/FlavioBayer) | [Qing Tang](https://github.com/fukoyui)
 
-## Integrating Derby and Stanford NLP
+## Integrating Stanford NLP
 ![Feng Hong](https://docs.google.com/drawings/d/1GHHqj8IR_PmOL8H8qo2uHv1XAzOPJB1_OuZgkVERDdU/pub?w=200&h=200)|![Yang Jiao](https://docs.google.com/drawings/d/1w3AiX3CY80a3LJKCapXgxPq0OX5NX30ZfnKCJvnTtJg/pub?w=200&h=200)
 :---:|:---:
 [Feng Hong](https://github.com/sam0227) | [Yang Jiao](https://github.com/yangjiao2)
