@@ -60,8 +60,8 @@ As of 5/29/2016: [IN PROGRESS]
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.nlpextrator
-...
+edu.uci.ics.textdb.dataflow.regexMatcher
+edu.uci.ics.textdb.perftest.regexMatcher
 ```
 
 ## Related Issues
