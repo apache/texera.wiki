@@ -1,5 +1,5 @@
 
-Author(s): Zuozhi Wang (zuozhiw AT gmail DOT com), Shuying Lai (laisycs AT gmail DOT com)
+Author(s): [Zuozhi Wang](https://github.com/zuozhi), [Shuying Lai](https://github.com/laisycs)
 
 Reviewer(s): 
 
