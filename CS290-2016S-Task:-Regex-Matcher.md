@@ -57,6 +57,7 @@ Integrate [re2j](https://github.com/google/re2j) into our module.
 Design implementation of Russ Cox's algorithm.
 
 ####week 8(May 16 - May 22)
+Complete implementation of Russ Cox's algorithm.
 
 ####week 9(May 23 - May 29)
 Performance test on medline data with translator on/off.
