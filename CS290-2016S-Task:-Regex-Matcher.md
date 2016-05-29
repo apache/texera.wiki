@@ -61,19 +61,18 @@ As of 5/29/2016: [IN PROGRESS]
 
 ```
 edu.uci.ics.textdb.dataflow.regexMatcher
-edu.uci.ics.textdb.perftest.regexMatcher
 ```
 
 ## Related Issues
 
-**Include a list of related issues (tickets)**
+Issue #30, #99.
 
 
 ## Description
 **Write the details of the task.**
 
 ## Presentation
-[Stanford NLP] (https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing) (Team 7)
+[Russ Cox's algorithm] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) (Team 3)
 
 ## Performance Test
 
@@ -84,4 +83,5 @@ edu.uci.ics.textdb.perftest.regexMatcher
 
 ## TODOs
 
-**Include a list of todos**
+* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and compare two DNFs.
+* Use token position information to generate more selective query and reduce the number of candidate documents.
