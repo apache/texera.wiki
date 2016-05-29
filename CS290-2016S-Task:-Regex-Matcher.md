@@ -50,6 +50,17 @@ Considering the performance results, we'll settle for querying Lucene instead of
 
 Prepare for our [**presentation**](https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) on Monday, week6.
 
+####week 6(May 2 - May 8)
+Integrate [re2j](https://github.com/google/re2j) into our module.
+
+####week 7(May 9 - May 15)
+Design implementation of Russ Cox's algorithm.
+
+####week 8(May 16 - May 22)
+
+####week 9(May 23 - May 29)
+Performance test on medline data with translator on/off.
+
 ## Synopsys
 
 **Use 1-2 sentences to describe the main purpose of this task.**
