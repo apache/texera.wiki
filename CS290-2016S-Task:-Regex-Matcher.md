@@ -5,7 +5,7 @@ Reviewer(s):
 
 
 
-###Project Timeline
+## Project Timeline
 
 ####week 2 (April 4 - April 10)
 Get Familiar with Russ Cox's algorithm.
@@ -55,7 +55,7 @@ Prepare for our [**presentation**](https://docs.google.com/presentation/d/1F3Xbo
 **Use 1-2 sentences to describe the main purpose of this task.**
 
 ## Status
-As of 5/23/2016: ["COMPLETED" OR "IN PROGRESS"]
+As of 5/29/2016: [IN PROGRESS]
 
 ## Modules
 
