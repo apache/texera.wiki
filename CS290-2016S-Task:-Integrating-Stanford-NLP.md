@@ -40,7 +40,7 @@ The extractor will append a list of spans as a field for the return tuple in the
 3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
 
 
-##Performance test:
+##Performance:
 
 
 ##License: 
