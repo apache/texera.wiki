@@ -1,5 +1,8 @@
+Author(s): Feng Hong, Yang Jiao
+Reviewer(s): 
 
 ##The purpose
+
 (1) evaluate and include an embedded DB called "Derby" into textdb (Optional); 
 (2) evaluate the Stanford NLP package; 
 (3) study how to run Stanford NLP
@@ -9,6 +12,7 @@
 - Create views to store query results on disk
 
 ##Presentation Slides
+
 4/11 Presentation: [Project Overview](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
 
 4/18 Presentation: [StanfordNPL introduction](https://docs.google.com/presentation/d/1YFapKofMvNy0wz_hhmunz7mUr5pjlb01LGcmGlnNP_0/edit?usp=sharing)
@@ -16,28 +20,34 @@
 4/25 Presentation: [Status Report]
 (https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing)
 
-##Stanford NLP Introduction:
+##Introduction:
 
-[Sample Demo](http://corenlp.run/)
+Stanford CoreNLP is a set of natural language analysis tools written in Java which annotate raw human language tokens and output the forms of words, their parts of speech(whether they are names of companies, people, location, etc.), and many other useful functions. Developed by The Stanford NLP Group, the tool includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text understanding applications. 
+
+The purpose of using Stanford NLP is that we want implement Stanford NLP as a extractor in the system, to analysis nominal and entity of the input token. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
+
+
+##Examples
+Given tuple with two fields: sentence1, sentence2,  specify to extract all Named Entities.
+Source Tuple: ["Google is an organization.", "Its headquarter is in Mountain View."]
+The extractor will append a list of spans as a field for the return tuple in the order format of fieldName, start, end, key, value. ["sentence1, 0, 6, Google, Organization", "sentence2, 22, 25, Mountain View, Location"]
+
 
 ##Common usage:
+
 1. Name Entities Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
 2. Lemmatization
 3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
+
+
+##Performance test:
 
 
 ##License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
 
 
-##Stanford NPL environment setup:
-1. Download and add dependencies of stanford-corenlp-3.x.0.jar
-2. add tagger folder and tagger props based on the instructions [here](http://new.galalaly.me//2011/05/tagging-text-with-stanford-pos-tagger-in-java-applications/)
 
 
 
 
-
-Author(s): Feng Hong, Yang Jiao
-
-Reviewer(s): 
