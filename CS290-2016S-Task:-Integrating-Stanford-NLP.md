@@ -1,8 +1,9 @@
 
 ##The purpose
-(1) evaluate and include an embedded DB called "Derby" into textdb; 
+(1) evaluate and include an embedded DB called "Derby" into textdb (Optional); 
 (2) evaluate the Stanford NLP package; 
-(3) study how to run Stanford NLP and store the annotation into TextDB using Derby.
+(3) study how to run Stanford NLP
+(4) store the annotation into TextDB using Derby (Optional).
 
 - Implement as a wrapper to textdb system 
 - Create views to store query results on disk
