@@ -55,6 +55,6 @@ KeyWordOperator.PHRASE. The span returned is the span information provided by th
       
 ## Presentation
 
-[Lucene Presentation](https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit#slide=id.g1288dd6e56_0_0)
+[Lucene Presentation](https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit#slide=id.g1288dd6e56_0_0) (Team 1)
 
 ## Performance Test
