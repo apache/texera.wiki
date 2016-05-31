@@ -53,6 +53,8 @@ KeyWordOperator.BASIC. Updates span information at the end of the tuple.
 Loops through the dictionary entries. For each dictionary entry, keywordmatcher's getNextTuple is called using
 KeyWordOperator.PHRASE. The span returned is the span information provided by the keywordmatcher's phrase operator.
       
-     
+## Presentation
+
+[Lucene Presentation](https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit#slide=id.g1288dd6e56_0_0)
 
 ## Performance Test
