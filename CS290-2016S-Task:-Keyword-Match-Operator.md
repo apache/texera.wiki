@@ -1,5 +1,6 @@
-Authors: Akshay Jain(akshaybetala@gmail.com, Prakul Agarwal(prakula.iiita@gmail.com)
-Reviewers:
+Authors: [Akshay Jain](https://github.com/akshaybetala), [Prakul Agarwal](https://github.com/prakul)
+
+Reviewers: [Chen Li](https://github.com/chenlica)
 
 ###Synopsis
 
