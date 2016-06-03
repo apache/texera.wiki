@@ -5,7 +5,9 @@ Reviewer(s): [Chen Li](https://github.com/chenlica)
 
 ## Synopsys
 
-**Regular Expressions(Regex)**
+Regex Matcher in textdb provides index-based, trigram-accelerated, fast regular expression matching over large dataset.
+
+Our implementation is based on Russ Cox's [algorithm](https://swtch.com/~rsc/regexp/regexp4.html) and his open source [implementation](https://github.com/google/codesearch).
 
 ## Status
 As of 6/02/2016: [MOSTLY FINISHED]
@@ -34,9 +36,10 @@ We build an index for faster regular expression search in the database. The deta
 
 ## Performance Test
 
-* Machine setting (CPU, memory, disk, etc)
+Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 8GB memory.
+
 * Data set: 1 million Medline records, about 1.53 GB
-* Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
+* Regex: `\bmedic(ine|al|ation|are|aid)?\b` (medicine or medical or medication or medicare or medicaid)
 * Performance results: (average time reported in seconds)
 
 |               | Index Based | Scan Based |
@@ -44,9 +47,8 @@ We build an index for faster regular expression search in the database. The deta
 | Regex Matcher |    7.43     |   67.65    |
 |     RE2J      |    11.88    |   99.05    |
 
-* Machine setting (CPU, memory, disk, etc)
-* Data set: 1 million Medline records, about 7.8 GB
-* Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
+* Data set: 5 million Medline records, about 7.8 GB.
+* Regex: `\bmedic(ine|al|ation|are|aid)?\b` (medicine or medical or medication or medicare or medicaid)
 * Performance results: (average time reported in seconds)
 
 |               | Index Based | Scan Based |
