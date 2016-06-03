@@ -37,7 +37,7 @@ We build an index for faster regular expression search in the database. The deta
 * Machine setting (CPU, memory, disk, etc)
 * Data set: 1 million Medline records, about 1.53 GB
 * Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
-* Performance results:
+* Performance results: (average time reported in seconds)
 
 |               | Index Based | Scan Based |
 | ------------- | ----------- | ---------- |
@@ -47,7 +47,7 @@ We build an index for faster regular expression search in the database. The deta
 * Machine setting (CPU, memory, disk, etc)
 * Data set: 1 million Medline records, about 7.8 GB
 * Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
-* Performance results:
+* Performance results: (average time reported in seconds)
 
 |               | Index Based | Scan Based |
 | ------------- | ----------- | ---------- |
