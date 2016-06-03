@@ -23,7 +23,11 @@ Issue #30, #99.
 
 
 ## Description
-**Write the details of the task.**
+We build an index for faster regular expression search in the database. The detailed steps are as follow.
+* Build trigram index for document with Lucene.
+* Translate regular expression to boolean expressions using Russ Cox's algorithm.
+* Get candidates documents with the boolean query from Lucene.
+* Scan candidates documents to search for matches.
 
 ## Presentation
 [Russ Cox's algorithm] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) (Team 3)
