@@ -35,9 +35,24 @@ We build an index for faster regular expression search in the database. The deta
 ## Performance Test
 
 * Machine setting (CPU, memory, disk, etc)
-* Data set
-* Queries
+* Data set: 1 million Medline records, about 1.53 GB
+* Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
 * Performance results:
+
+|               | Index Based | Scan Based |
+| ------------- | ----------- | ---------- |
+| Regex Matcher |    7.43     |   67.65    |
+|     RE2J      |    11.88    |   99.05    |
+
+* Machine setting (CPU, memory, disk, etc)
+* Data set: 1 million Medline records, about 7.8 GB
+* Queries: \bmedic(ine|al|ation|are|aid)?\b (medicine or medical or medication or medicare or medicaid)
+* Performance results:
+
+|               | Index Based | Scan Based |
+| ------------- | ----------- | ---------- |
+| Regex Matcher |    28.11    |  330.754   |
+|     RE2J      |    44.72    |  506.34    |
 
 ## TODOs
 
