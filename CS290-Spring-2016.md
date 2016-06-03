@@ -10,6 +10,8 @@ Spring 2016, Department of Computer Science, UC Irvine
 * Study research challenges related to text and data management
 * Form teams to do a group project; learn tools and skills to manage a software project.
 
+**[Poster Presentation](https://docs.google.com/presentation/d/1W9rm8EL3YgjDcXnuB8Gd5JK5Jf7Mf6zMHi8YExVu_Lo/edit?usp=drive_web)**
+
 **[System Overview](https://github.com/TextDB/textdb/wiki)**
 
 **[Email list (Google Groups)](https://groups.google.com/d/forum/textdbproject)**
