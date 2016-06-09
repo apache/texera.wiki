@@ -1,16 +1,14 @@
 
 Author(s): [Zuozhi Wang](https://github.com/zuozhi), [Shuying Lai](https://github.com/laisycs)
 
-Reviewer(s): [Chen Li](https://github.com/chenlica)
+Reviewer(s): [Chen Li](https://github.com/chenlica) **REVIEWED**
 
 ## Synopsys
 
-Regex Matcher in textdb provides index-based, trigram-accelerated, fast regular expression matching over large dataset.
-
-Our implementation is based on Russ Cox's [algorithm](https://swtch.com/~rsc/regexp/regexp4.html) and his open source [implementation](https://github.com/google/codesearch).
+Implement an operator to use an index-based method based on gram inverted index to support efficient regular expressions on large datasets.  Our implementation is based on Russ Cox's [algorithm](https://swtch.com/~rsc/regexp/regexp4.html) and the corresponding open source [implementation](https://github.com/google/codesearch).
 
 ## Status
-As of 6/02/2016: [MOSTLY FINISHED]
+As of 6/09/2016: **MOSTLY FINISHED**
 
 ## Modules
 
@@ -21,15 +19,15 @@ com.google.re2j
 
 ## Related Issues
 
-Issue #30, #99.
-
+https://github.com/TextDB/textdb/issues/30 and https://github.com/TextDB/textdb/issues/99
 
 ## Description
-We build an index for faster regular expression search in the database. The detailed steps are as follow.
-* Build trigram index for document with Lucene.
-* Translate regular expression to boolean expressions using Russ Cox's algorithm.
-* Get candidates documents with the boolean query from Lucene.
-* Scan candidates documents to search for matches.
+
+Our approach has the following steps:
+* Build a gram index for documents using Lucene.
+* Translate a regular expression to a boolean expression using Russ Cox's algorithm.
+* Run the Boolean query on Lucene to compute candidate documents.
+* Postprocess these candidate documents to remove false positives.
 
 ## Presentation
 [Russ Cox's algorithm] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) (Team 3)
@@ -39,8 +37,8 @@ We build an index for faster regular expression search in the database. The deta
 Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 8GB memory.
 
 * Data set: 1 million Medline records, about 1.53 GB
-* Regex: `\bmedic(ine|al|ation|are|aid)?\b` (medicine or medical or medication or medicare or medicaid)
-* Performance results: (average time reported in seconds)
+* Regex: `\bmedic(ine|al|ation|are|aid)?\b` ("medicine" or "medical" or "medication" or "medicare" or "medicaid")
+* Performance results (average time reported in seconds):
 
 |               | Index Based | Scan Based |
 | ------------- | ----------- | ---------- |
@@ -48,8 +46,8 @@ Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 
 |     RE2J      |    11.88    |   99.05    |
 
 * Data set: 5 million Medline records, about 7.8 GB.
-* Regex: `\bmedic(ine|al|ation|are|aid)?\b` (medicine or medical or medication or medicare or medicaid)
-* Performance results: (average time reported in seconds)
+* Regex: `\bmedic(ine|al|ation|are|aid)?\b` ("medicine" or "medical" or "medication" or "medicare" or "medicaid")
+* Performance results (average time reported in seconds):
 
 |               | Index Based | Scan Based |
 | ------------- | ----------- | ---------- |
@@ -58,8 +56,8 @@ Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 
 
 ## TODOs
 
-* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and compare two DNFs.
-* Use token position information to generate more selective query and reduce the number of candidate documents.
+* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/TextDB/textdb/pull/127
+* Use token position information to generate a more selective query to reduce the number of candidate documents.
 
 
 ## Project Timeline
