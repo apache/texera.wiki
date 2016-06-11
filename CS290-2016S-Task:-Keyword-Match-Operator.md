@@ -34,8 +34,24 @@ It take as Keyword Predicate as input with query type as KeyWordOperator.PHRASE.
 Machine configuration : MacBook Pro (Early 2011), 2.3 GHz Intel Core i5, 4 GB 1333 MHz DDR3
 * Dataset: 100k medline record
 * Query : "medicine"
-* Performance results for KeywordMatcher with KeywordOperatorType.BASIC :
+* Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
+
 index time: 59.8610 seconds.
+
 lucene Query time: 1.3160 seconds.
+
 match time: 10.7240 seconds.
+
 total: 539 results.
+
+* Dataset: 100k medline record
+* Query : "medicine"
+* Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
+
+index time: 655.8610 seconds
+
+lucene Query time: 4.8050 seconds
+
+match time: 7192.9650 seconds
+
+total: 9114 results
