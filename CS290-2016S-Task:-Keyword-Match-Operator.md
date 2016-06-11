@@ -44,7 +44,7 @@ match time: 10.7240 seconds.
 
 total: 539 results.
 
-* Dataset: 100k medline record
+* Dataset: 1million medline record
 * Query : "medicine"
 * Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
 
