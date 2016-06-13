@@ -22,7 +22,7 @@ edu.uci.ics.textdb.dataflow.nlpextractor
 ```
 
 ## Related Issues
-https://github.com/TextDB/textdb/issues/
+https://github.com/TextDB/textdb/issues/33
 
 ##Presentation Slides
 
