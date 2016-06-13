@@ -33,10 +33,11 @@ It takes as Keyword Predicate as the input with a query type as `KeyWordOperator
 ###Performance Test
 Machine configuration : MacBook Pro (Early 2011), 2.3 GHz Intel Core i5, 4 GB 1333 MHz DDR3
 * Dataset: 100k medline record
-* Query : "medicine"
 * Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
 
 Index time: 59.8610 seconds.
+
+* Query : "medicine"
 
 Lucene Query time: 1.3160 seconds.
 
@@ -44,14 +45,31 @@ Match time: 10.7240 seconds.
 
 Total: 539 results.
 
+* Query : "medicine history"
+
+Lucene Query time: 1.8380 seconds
+
+Match time: 0.4580 seconds
+
+Total: 23 results
+
 * Dataset: 1million medline record
-* Query : "medicine"
 * Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
 
 index time: 655.8610 seconds
+
+* Query : "medicine"
 
 Lucene Query time: 4.8050 seconds
 
 Match time: 7192.9650 seconds
 
 Total: 9114 results
+
+* Query : "medicine history"
+
+Lucene Query time: 6.8490 seconds
+
+Match time: 18.4780 seconds
+
+Total: 514 results
