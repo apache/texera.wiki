@@ -66,10 +66,6 @@ The extractor will append a list of spans as a field for the return tuple in the
 2. Lemmatization
 3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
 
-
-##Performance:
-
-
 ##License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
 
