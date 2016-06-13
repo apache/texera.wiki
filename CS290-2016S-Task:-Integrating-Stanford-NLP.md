@@ -1,5 +1,6 @@
-Author(s): Feng Hong, Yang Jiao
-Reviewer(s): 
+Author(s): [Feng Hong](https://github.com/sam0227), Yang Jiao
+
+Reviewer(s):  
 
 ##The purpose
 
@@ -11,6 +12,18 @@ Reviewer(s):
 - Implement as a wrapper to textdb system 
 - Create views to store query results on disk
 
+## Status
+As of 6/13/2016: **MOSTLY FINISHED**
+
+## Modules
+
+```
+edu.uci.ics.textdb.dataflow.nlpextractor
+```
+
+## Related Issues
+https://github.com/TextDB/textdb/issues/
+
 ##Presentation Slides
 
 4/11 Presentation: [Project Overview](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
@@ -19,6 +32,20 @@ Reviewer(s):
 
 4/25 Presentation: [Status Report]
 (https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing)
+
+## Performance Test
+
+Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB memory.
+
+* Data set: 1 million Medline records, about 1.53 GB
+* Regex: `\bmedic(ine|al|ation|are|aid)?\b` ("medicine" or "medical" or "medication" or "medicare" or "medicaid")
+* Performance results (average time reported in seconds):
+
+|               | Index Based  | Scan Based |
+| ------------- | ------------ | ---------- |
+| Nlp Extractor | Not Testable |   -----    |
+
+
 
 ##Introduction:
 
@@ -45,9 +72,4 @@ The extractor will append a list of spans as a field for the return tuple in the
 
 ##License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
-
-
-
-
-
 
