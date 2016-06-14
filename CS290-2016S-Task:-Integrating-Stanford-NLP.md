@@ -41,9 +41,12 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 * Regex: `\bmedic(ine|al|ation|are|aid)?\b` ("medicine" or "medical" or "medication" or "medicare" or "medicaid")
 * Performance results (average time reported in seconds):
 
-|               | Index Based  | Scan Based |
-| ------------- | ------------ | ---------- |
-| Nlp Extractor | Not Testable |   -----    |
+|               | Index Based  | Scan Based (100K)  |
+|               |              |  (Named Entities)  | 
+| ------------- | ------------ | ------------------ |
+| Nlp Extractor | Not Testable |   2937.1660 sec    |
+
+On average:  340 Documents/sec
 
 
 
