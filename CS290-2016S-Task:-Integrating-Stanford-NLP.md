@@ -37,15 +37,12 @@ https://github.com/TextDB/textdb/issues/33
 
 Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB memory.
 
-* Data set: 1 million Medline records, about 1.53 GB
-* Regex: `\bmedic(ine|al|ation|are|aid)?\b` ("medicine" or "medical" or "medication" or "medicare" or "medicaid")
+* Data set: 100k Medline records, about 150 MB
 * Performance results (average time reported in seconds):
 
-|               | Index Based  | Scan Based (100K)  |
-|               |              |  (Named Entities)  | 
-| ------------- | ------------ | ------------------ |
-| Nlp Extractor | Not Testable |   2937.1660 sec    |
-
+|               | NamedEntities | Part of Speech |
+| ------------- | ----------- | ---------- |
+| NlpExtractor |    2937    |  ---  |
 On average:  340 Documents/sec
 
 
