@@ -40,10 +40,11 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 * Data set: 100k Medline records, about 150 MB
 * Performance results (average time reported in seconds):
 
-|               | NamedEntities | Part of Speech |
+|               | All NamedEntities | Part of Speech |
 | ------------- | ----------- | ---------- |
-| NlpExtractor |    2937    |  ---  |
-On average:  340 Documents/sec
+| NlpExtractor |    2937    |  209  |
+
+On average:  340 Documents/sec for Named Entities Recognition and 4800 Docs/sec for Part of Speech Recognition
 
 
 
