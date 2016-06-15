@@ -65,7 +65,7 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * index time: 29.4110 seconds
 
 * Performance results for DictionaryMatcher with **SCANOPERATOR**: 
-* **Dictionary** : {"mediccal"}
+* **Dictionary** : {"medical"}
 * Lucene Query time: 0.1480 seconds
 * Match time: 5.2740 seconds
 * Total: 2459 results
@@ -94,3 +94,23 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Match time: 0.9100 seconds
 * Total: 3022 results
 
+* Dataset: 1M medline record
+* index time: 29.4110 seconds
+
+* Performance results for DictionaryMatcher with **SCANOPERATOR**: 
+* **Dictionary** : {"medical","medication"}
+* Lucene Query time: 0.4430 seconds
+* Match time: 10.9500 seconds
+* Total: 2904 results
+
+* Performance results for DictionaryMatcher with **PHRASEOPERATOR**:
+* **Dictionary** : {"medical","medication"}
+* Lucene Query time: 0.4560 seconds
+* Match time: 0.8950 seconds
+* Total: 2904 results
+
+* Performance results for DictionaryMatcher with **PHRASEOPERATOR**:
+* **Dictionary** : {"medical","medication","medicare","medicaid"}
+* Lucene Query time: 0.5210 seconds
+* Match time: 0.9100 seconds
+* Total: 3022 results
