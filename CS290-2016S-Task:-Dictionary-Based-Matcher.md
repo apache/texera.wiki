@@ -66,12 +66,12 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 
 * Performance results for DictionaryMatcher with SCANOPERATOR: 
 **Dictionary** : {"medicine"}
-* lucene Query time: 0.1480 seconds
-* match time: 5.2740 seconds
-* total: 2459 results
+** lucene Query time: 0.1480 seconds
+** match time: 5.2740 seconds
+** total: 2459 results
 
 * Performance results for DictionaryMatcher with PHRASEOPERATOR:
 **Dictionary** : {"medicine"}
-* Tucene Query time: 0.3840 seconds
+* Lucene Query time: 0.3840 seconds
 * match time: 0.5980 seconds
 * Total: 2459 results
