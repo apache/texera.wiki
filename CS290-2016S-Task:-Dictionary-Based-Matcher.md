@@ -61,7 +61,7 @@ KeyWordOperator.PHRASE. The span returned is the span information provided by th
 
 Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 
-* Dataset: 100k medline record
+### Dataset: 100k medline record
 * index time: 29.4110 seconds
 
 * Performance results for DictionaryMatcher with **SCANOPERATOR**: 
@@ -94,7 +94,7 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Match time: 0.9100 seconds
 * Total: 3022 results
 
-* Dataset: 1M medline record
+### Dataset: 1M medline record
 * index time: 29.4110 seconds
 
 * Performance results for DictionaryMatcher with **SCANOPERATOR**: 
