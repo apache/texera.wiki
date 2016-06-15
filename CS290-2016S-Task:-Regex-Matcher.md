@@ -8,7 +8,7 @@ Reviewer(s): [Chen Li](https://github.com/chenlica) **REVIEWED**
 Implement an operator to use an index-based method based on gram inverted index to support efficient regular expressions on large datasets.  Our implementation is based on Russ Cox's [algorithm](https://swtch.com/~rsc/regexp/regexp4.html) and the corresponding open source [implementation](https://github.com/google/codesearch).
 
 ## Status
-As of 6/09/2016: **MOSTLY FINISHED**
+As of 6/14/2016: **FINISHED**
 
 ## Modules
 
@@ -30,7 +30,9 @@ Our approach has the following steps:
 * Postprocess these candidate documents to remove false positives.
 
 ## Presentation
-[Russ Cox's algorithm] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) (Team 3)
+[Presentation] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) (Team 3)
+
+[Initial Design Slides](https://docs.google.com/presentation/d/15_fq_7y_FAHDa8P7CzPP0y_5x3d4taZhNjmT5qwwbtc/edit?usp=sharing)
 
 ## Performance Test
 
@@ -56,37 +58,6 @@ Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 
 
 ## TODOs
 
-* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/TextDB/textdb/pull/127
+* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/TextDB/textdb/pull/127 **FINISHED**
 * Use token position information to generate a more selective query to reduce the number of candidate documents.
-
-
-## Project Timeline
-
-- week 2 (April 4 - April 10)
-    - Get Familiar with Russ Cox's algorithm.
-    - Finish the [Initial Design Slides](https://docs.google.com/presentation/d/15_fq_7y_FAHDa8P7CzPP0y_5x3d4taZhNjmT5qwwbtc/edit?usp=sharing)
-
-- week 3 (April 11 - April 17)
-    - Initial test cases in [pull request #62](https://github.com/TextDB/textdb/pull/62).
-
-- week 4 (April 18 - April 24)
-    - More test cases using Russ Cox's algorithm, [pull request #73](https://github.com/TextDB/textdb/pull/73).
-    - Research on using Lucene trigram inverted index. We don't find ways to directly access Lucene's inverted index list. So we'll settle for sending Lucene a query.
-
-- week 5 (April 25 - May 1) 
-
-    - Prepare for our [**presentation**](https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit?usp=sharing) on May 2.
-
-- week 6 (May 2 - May 8)
-    - Integrate [re2j](https://github.com/google/re2j) into our module. See how we organize the import in [pull request #91](https://github.com/TextDB/textdb/pull/91) and [pull request #93](https://github.com/TextDB/textdb/pull/93).
-
-- week 7 (May 9 - May 15)
-    - Design implementation of Russ Cox's algorithm.
-
-- week 8 (May 16 - May 22)
-    - Complete implementation of Russ Cox's algorithm.
-
-- week 9 (May 23 - May 29)
-    - Performance test on Medline data.
-
 
