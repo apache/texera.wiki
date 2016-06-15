@@ -64,14 +64,14 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Dataset: 100k medline record
 * index time: 29.4110 seconds
 
-* Performance results for DictionaryMatcher with SCANOPERATOR: 
+* Performance results for DictionaryMatcher with **SCANOPERATOR**: 
 * **Dictionary** : {"medicine"}
-* lucene Query time: 0.1480 seconds
-* match time: 5.2740 seconds
-* total: 2459 results
+* Lucene Query time: 0.1480 seconds
+* Match time: 5.2740 seconds
+* Total: 2459 results
 
-* Performance results for DictionaryMatcher with PHRASEOPERATOR:
+* Performance results for DictionaryMatcher with **PHRASEOPERATOR**:
 * **Dictionary** : {"medicine"}
 * Lucene Query time: 0.3840 seconds
-* match time: 0.5980 seconds
+* Match time: 0.5980 seconds
 * Total: 2459 results
