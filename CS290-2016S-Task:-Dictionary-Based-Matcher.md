@@ -64,3 +64,9 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Dataset: 100k medline record
 * Performance results for DictionaryMatcher with SCANOPERATOR: 
 
+
+**Dictionary** : {"medicine"}
+index time: 28.8250 seconds
+lucene Query time: 0.1420 seconds
+match time: 5.3580 seconds
+Total: 543 results
