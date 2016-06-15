@@ -2,15 +2,9 @@ Author(s): [Feng Hong](https://github.com/sam0227), Yang Jiao
 
 Reviewer(s):  
 
-##The purpose
+##Synopsys
+Stanford NLP package is a very powerful Java software for natural language processing. For our team, we integrated some interesting functions of the NLP package as an operator to allow user extract Named Entities or Part of speeches. 
 
-(1) evaluate and include an embedded DB called "Derby" into textdb (Optional); 
-(2) evaluate the Stanford NLP package; 
-(3) study how to run Stanford NLP
-(4) store the annotation into TextDB using Derby (Optional).
-
-- Implement as a wrapper to textdb system 
-- Create views to store query results on disk
 
 ## Status
 As of 6/13/2016: **MOSTLY FINISHED**
@@ -55,27 +49,25 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 * On average:  Still providing around  5k Docs/sec for Part of Speech Recognition and expected slow on Named Entities Recognition.
 
 
-
-
-##Introduction:
+##Introduction for Stanford NLP package
 
 Stanford CoreNLP is a set of natural language analysis tools written in Java which annotate raw human language tokens and output the forms of words, their parts of speech(whether they are names of companies, people, location, etc.), and many other useful functions. Developed by The Stanford NLP Group, the tool includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text understanding applications. 
 
 The purpose of using Stanford NLP is that we want implement Stanford NLP as a extractor in the system, to analysis nominal and entity of the input token. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
 
-
-##Examples
-Given tuple with two fields: sentence1, sentence2,  specify to extract all Named Entities.
-Source Tuple: ["Google is an organization.", "Its headquarter is in Mountain View."]
-The extractor will append a list of spans as a field for the return tuple in the order format of fieldName, start, end, key, value. ["sentence1, 0, 6, Google, Organization", "sentence2, 22, 25, Mountain View, Location"]
-
-
-##Common usage:
+* Common usage of Stanford NLP package:
 
 1. Name Entities Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
 2. Lemmatization
 3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
 
-##License: 
+
+## TODOs
+
+* According to the performance test, the Named Entities extraction runs really slow. Future optimization should be apply to make it run faster. 
+* Intergrate Apache Derby to allow data storage during data flow.
+
+
+##Stanford NLP package License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
 
