@@ -95,22 +95,22 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Total: 3022 results
 
 ### Dataset: 1M medline record
-* index time: 29.4110 seconds
+* index time: 335.6620 seconds
 
 * Performance results for DictionaryMatcher with **SCANOPERATOR**: 
-* **Dictionary** : {"medical","medication"}
-* Lucene Query time: 0.4430 seconds
-* Match time: 10.9500 seconds
-* Total: 2904 results
+* **Dictionary** : {"medical"}
+* Lucene Query time: 0.9840 seconds
+* Match time: 53.0320 seconds
+* Total: 29355 results
 
 * Performance results for DictionaryMatcher with **PHRASEOPERATOR**:
-* **Dictionary** : {"medical","medication"}
-* Lucene Query time: 0.4560 seconds
-* Match time: 0.8950 seconds
-* Total: 2904 results
+* **Dictionary** : {"medical"}
+* Lucene Query time: 0.5870 seconds
+* Match time: 5.2180 seconds
+* Total: 29355 results
 
 * Performance results for DictionaryMatcher with **PHRASEOPERATOR**:
 * **Dictionary** : {"medical","medication","medicare","medicaid"}
-* Lucene Query time: 0.5210 seconds
-* Match time: 0.9100 seconds
-* Total: 3022 results
+* Lucene Query time: 0.5950 seconds
+* Match time: 5.6970 seconds
+* Total: 36528 results
