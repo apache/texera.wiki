@@ -58,3 +58,9 @@ KeyWordOperator.PHRASE. The span returned is the span information provided by th
 [Lucene Presentation](https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit#slide=id.g1288dd6e56_0_0) (Team 1)
 
 ## Performance Test
+
+Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
+
+* Dataset: 100k medline record
+* Performance results for DictionaryMatcher with SCANOPERATOR: 
+
