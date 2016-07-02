@@ -1,9 +1,7 @@
 Author(s): [Feng Hong](https://github.com/sam0227), Yang Jiao
 
-Reviewer(s):  
-
 ##Synopsys
-Stanford NLP package is a very powerful Java software for natural language processing. For our team, we integrated some interesting functions of the NLP package as an operator to allow user extract Named Entities or Part of speeches. 
+Stanford NLP package is a very powerful Java software for natural language processing. The goal is to integrate some of its features as an operator to allow users to extract Named Entities or Part of speeches. 
 
 
 ## Status
@@ -18,13 +16,25 @@ edu.uci.ics.textdb.dataflow.nlpextractor
 ## Related Issues
 https://github.com/TextDB/textdb/issues/33
 
+##Stanford NLP package
+
+Stanford CoreNLP is a set of natural language analysis tools written in Java, which annotate raw human language tokens and output forms of words, their part of speech (whether they are names of companies, people, location, etc.), and many other useful functions. Developed by the Stanford NLP Group, the package includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text understanding applications. 
+
+The purpose of using Stanford NLP is that we want implement Stanford NLP as an extractor in TextDB, to analyze nominal and entity of input text. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
+
+* Common usage of Stanford NLP package:
+
+1. Name Entity Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
+2. Lemmatization
+3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
+
 ##Presentation Slides
 
-4/11 Presentation: [Project Overview](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
+4/11/2016 Presentation: [Project Overview](https://docs.google.com/presentation/d/1vB-UmBq4jgRclfOiAJStLb2ZhP8nx_HaauVZ6F7w11U/edit?usp=sharing)
 
-4/18 Presentation: [StanfordNPL introduction](https://docs.google.com/presentation/d/1YFapKofMvNy0wz_hhmunz7mUr5pjlb01LGcmGlnNP_0/edit?usp=sharing)
+4/18/2016 Presentation: [StanfordNPL introduction](https://docs.google.com/presentation/d/1YFapKofMvNy0wz_hhmunz7mUr5pjlb01LGcmGlnNP_0/edit?usp=sharing)
 
-4/25 Presentation: [Status Report]
+4/25/2016 Presentation: [Status Report]
 (https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing)
 
 ## Performance Test
@@ -49,24 +59,9 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 * On average:  Still providing around  5k Docs/sec for Part of Speech Recognition and expected slow on Named Entities Recognition.
 
 
-##Introduction for Stanford NLP package
-
-Stanford CoreNLP is a set of natural language analysis tools written in Java which annotate raw human language tokens and output the forms of words, their parts of speech(whether they are names of companies, people, location, etc.), and many other useful functions. Developed by The Stanford NLP Group, the tool includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text understanding applications. 
-
-The purpose of using Stanford NLP is that we want implement Stanford NLP as a extractor in the system, to analysis nominal and entity of the input token. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
-
-* Common usage of Stanford NLP package:
-
-1. Name Entities Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
-2. Lemmatization
-3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
-
-
 ## TODOs
 
-* According to the performance test, the Named Entities extraction runs really slow. Future optimization should be apply to make it run faster. 
-* Intergrate Apache Derby to allow data storage during data flow.
-
+* According to the performance test, the Named Entities extraction runs really slow. Future optimization is needed to make it faster. 
 
 ##Stanford NLP package License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
