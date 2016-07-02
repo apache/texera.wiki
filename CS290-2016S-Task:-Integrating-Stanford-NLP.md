@@ -46,7 +46,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 
 |               | All NamedEntities | Part of Speech |
 | ------------- | ----------- | ---------- |
-| NlpExtractor |    2937    |  209  |
+| NlpExtractor |    2937s    |  209s  |
 
 * On average:  340 Documents/sec for Named Entities Recognition and 4800 Docs/sec for Part of Speech Recognition
 
@@ -54,7 +54,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 
 |               | All NamedEntities | Part of Speech |
 | ------------- | ----------- | ---------- |
-| NlpExtractor |    Too Slow    |  2110  |
+| NlpExtractor |    Too Slow    |  2110s  |
 
 * On the average, about 5k Docs/sec for Part of Speech Recognition. Slow on Named Entities Recognition.
 
