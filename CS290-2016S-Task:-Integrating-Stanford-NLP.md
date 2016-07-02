@@ -18,15 +18,15 @@ https://github.com/TextDB/textdb/issues/33
 
 ##Stanford NLP package
 
-Stanford CoreNLP is a set of natural language analysis tools written in Java, which annotate raw human language tokens and output forms of words, their part of speech (whether they are names of companies, people, location, etc.), and many other useful functions. Developed by the Stanford NLP Group, the package includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text understanding applications. 
+Stanford NLP is a set of natural language analysis tools written in Java, which annotate raw human language tokens and output forms of words, their part of speech (whether they are names of companies, people, location, etc.). The package includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text-understanding applications. 
 
-The purpose of using Stanford NLP is that we want implement Stanford NLP as an extractor in TextDB, to analyze nominal and entity of input text. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
+The purpose of this project is to implement Stanford NLP as an extractor in TextDB. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
 
 * Common usage of Stanford NLP package:
 
-1. Name Entity Recognition. For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
+1. Name Entity Recognition: For example, names(PERSON, LOCATION, ORGANIZATION, MISC), numerical (MONEY, NUMBER, ORDINAL, PERCENT), and temporal (DATE, TIME, DURATION, SET).
 2. Lemmatization
-3. Parts-of-Speech: Determine each word if it's noun, verb, adjective, etc
+3. Part-of-Speech: Determine if a word is a noun, verb, adjective, etc.
 
 ##Presentation Slides
 
@@ -56,7 +56,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 | ------------- | ----------- | ---------- |
 | NlpExtractor |    Too Slow    |  2110  |
 
-* On average:  Still providing around  5k Docs/sec for Part of Speech Recognition and expected slow on Named Entities Recognition.
+* On the average, about 5k Docs/sec for Part of Speech Recognition. Slow on Named Entities Recognition.
 
 
 ## TODOs
