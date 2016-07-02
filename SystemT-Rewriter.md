@@ -1,7 +1,6 @@
 **Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao (diaojinggang AT gmail dot edu), Flavio Bayer (flaviorbayer AT gmail dot edu).
 
-**Reviewers:**
-
+Status: As of July 2, 2016, this task was not completed due to the complexity of the SystemT language and our limited amount of time. We will do a separate task to translate a SystemT query to a TextDB plan.
 
 **Progress:**
 
