@@ -5,7 +5,7 @@ Stanford NLP package is a very powerful Java software for natural language proce
 
 
 ## Status
-As of 6/13/2016: **MOSTLY FINISHED**
+As of 6/13/2016: **FINISHED**
 
 ## Modules
 
@@ -48,7 +48,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 | ------------- | ----------- | ---------- |
 | NlpExtractor |    2937s    |  209s  |
 
-* On average:  340 Documents/sec for Named Entities Recognition and 4800 Docs/sec for Part of Speech Recognition
+* On average:  34 Documents/sec for Named Entities Recognition and 480 Docs/sec for Part of Speech Recognition
 
 * Data set: 1M Medline records, about 1.5G 
 
@@ -56,7 +56,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 | ------------- | ----------- | ---------- |
 | NlpExtractor |    Too Slow    |  2110s  |
 
-* On the average, about 5k Docs/sec for Part of Speech Recognition. Slow on Named Entities Recognition.
+* On the average, about 500 Docs/sec for Part of Speech Recognition. Slow on Named Entities Recognition.
 
 
 ## TODOs
