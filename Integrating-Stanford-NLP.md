@@ -61,7 +61,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 
 ## TODOs
 
-* According to the performance test, the Named Entities extraction runs really slow. Future optimization is needed to make it faster. 
+* According to the performance test, the Named Entities extraction runs really slow. Future optimization is needed to make it faster.  One possible reason is that the MEDLINE records have many fields, and we use the NLP package to process one field at a time. That means if a record have 10 fields and we want to extract information from all of them, we'll need to build 10 NLP pipelines to process them, which would need a lot of time. One way to improve that is to concatenate those fields to one then only build one pipeline to process it. 
 
 ##Stanford NLP package License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
