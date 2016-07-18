@@ -1,7 +1,22 @@
- # Project Lead:
+# Project Lead:
 ![Chen Li](https://docs.google.com/drawings/d/1PIQwRDWhX66nWYO1hAGn7DA3T5KnARz5S-FKeiJzHvs/pub?w=200&h=200)  
 [Chen Li](https://github.com/chenlica)  
-# Tasks:
+
+
+# Summer, 2016
+![Zuozhi Wang](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=200&h=200)|
+![Zhenfeng(Dennis) Qi](https://docs.google.com/drawings/d/1Zas67Eo5LenYQ_UfGU0qweNqZ7WLTDRaEv1p_edqasM/pub?w=200&h=200)|
+![Sripad Kowshik Subramanyam](https://docs.google.com/drawings/d/1kkrX_OWwp7zQDZZOgNlscgFAdLppmGuZpJEH__55gW4/pub?w=200&h=200)
+:---:|:---:|:---:
+[Zuozhi Wang](https://github.com/zuozhi) | [Zhenfeng(Dennis) Qi](https://github.com/dennis09121111) | [Sripad Kowshik Subramanyam](https://github.com/sripadks)
+
+![Hailey Pan](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=200&h=200)|
+![Qing Tang](https://docs.google.com/drawings/d/1Zas67Eo5LenYQ_UfGU0qweNqZ7WLTDRaEv1p_edqasM/pub?w=200&h=200)
+:---:|:---:
+[Hailey Pan](https://github.com/xuxip) | [Qing Tang](https://github.com/fukoyui)
+
+
+# Spring, 2016
 
 ## Dictionary Matcher Operator  
 ![Sandeep Reddy Madugula](https://docs.google.com/drawings/d/1xwIqAuN9FohHpndKX3xFRsLypaxDgdzl0wtSyUtjYaw/pub?w=200&h=200)|![Rajesh Yarlagadda](https://docs.google.com/drawings/d/123dfzbe36jzEIk_2u7ZUt9gv2bQRx6eCsdB8xyuYdY0/pub?w=200&h=200)|![Sudeep Meduri](https://docs.google.com/drawings/d/1dQt5xtGWIvLNeD1kgQBxmOgLq0Zfwo09Y883id2c8nU/pub?w=200&h=200)
