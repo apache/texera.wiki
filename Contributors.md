@@ -7,8 +7,8 @@
 | ![Zuozhi Wang](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=200&h=200) | ![Zhenfeng(Dennis) Qi](https://docs.google.com/drawings/d/1Zas67Eo5LenYQ_UfGU0qweNqZ7WLTDRaEv1p_edqasM/pub?w=200&h=200) | ![Sripad Kowshik Subramanyam](https://docs.google.com/drawings/d/1kkrX_OWwp7zQDZZOgNlscgFAdLppmGuZpJEH__55gW4/pub?w=200&h=200) |
 |:--:|:--:|:--:|
 | [Zuozhi Wang](https://github.com/zuozhi) | [Zhenfeng(Dennis) Qi](https://github.com/dennis09121111) | [Sripad Kowshik Subramanyam](https://github.com/sripadks) |
-|![Hailey Pan](https://docs.google.com/drawings/d/1n4LLRmofNx4jVjk1nIPU-X7GabOgi60-RtqpCJAaSNc/pub?w=200&h=200)|![Qing Tang](https://docs.google.com/drawings/d/1vbyK0FsIT-H5QoeRAFGRnRxTzRP_LZ6AQpHHzosmSkU/pub?w=200&h=200) |
-|[Hailey Pan](https://github.com/xuxip) | [Qing Tang](https://github.com/fukoyui) |
+|![Hailey Pan](https://docs.google.com/drawings/d/1n4LLRmofNx4jVjk1nIPU-X7GabOgi60-RtqpCJAaSNc/pub?w=200&h=200)|![Qing Tang](https://docs.google.com/drawings/d/1vbyK0FsIT-H5QoeRAFGRnRxTzRP_LZ6AQpHHzosmSkU/pub?w=200&h=200)|![Jianfeng Jia](https://docs.google.com/drawings/d/12B3XBtntfvXRqcpbt2rGxx4CgkUukjF6dTPknU5gEN8/pub?w=200&h=200) |
+|[Hailey Pan](https://github.com/xuxip) | [Qing Tang](https://github.com/fukoyui) | [Jianfeng Jia](https://github.com/JavierJia)
 
 
 
