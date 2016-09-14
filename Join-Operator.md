@@ -29,7 +29,7 @@ Currently supported predicates are:
  | tuple1 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "book":<6,11>                    |
  | tuple2 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "gives":<12, 18>, <br> "us":<19, 22> |
 
- Where < spanStartIndex, spanEndIndex > represents a span.
+ Where `<spanStartIndex, spanEndIndex>` represents a span.
 
  If we want to join over **review** attribute with the condition **within 10 character distance**, we can write:
 
@@ -41,7 +41,7 @@ Currently supported predicates are:
 
  `|(span 1 spanStartIndex) - (span 2  spanStartIndex)| OR |(span 1 spanEndIndex) - (span 2 spanEndIndex)|)`
 
- The span `"book":<6,11>` from tuple1 and the span `"gives":<12, 18>` from tuple2 satisfies the condition of distance <= threshold. Therefore, join will combine two spans into a new span `"book_gives":<6, 18>`.
+ The span `"book":<6,11>` from tuple1 and the span `"gives":<12, 18>` from tuple2 satisfies the condition of *distance <= threshold*. Therefore, join will combine two spans into a new span `"book_gives":<6, 18>`.
 
  The span `"book":<6,11>` from tuple1 and the span `"us":<19, 22>` from tuple2 doesn't satisfy the condition. They will not be joined.
 
