@@ -22,21 +22,22 @@ Currently supported predicates are:
 
   Given below is a setting and examples using this setting to use `JoinDistancePredicate` (consider the two tuples to be from two different operators). 
 
-|         | id (int) | author (text) | review (text)                                                                                  | spanList                            |
+|         | id | author | review                                                                                  | spanList                            |
 |---------|----------|---------------|------------------------------------------------------------------------------------------------|-------------------------------------|
 | tuple1 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | {"book":<6,11> }                    |
 | tuple2 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | { "gives":<12, 18>, <br> "us":<19, 22> } |
 
-  Where < spanStartIndex, spanEndIndex > represents a span.
+Where < spanStartIndex, spanEndIndex > represents a span.
 
-  `JoinPredicate joinPredicate = new JoinDistancePredicate(idAttr, reviewAttr, 10);`
+If we want to join over **review** attribute with the condition **within 10 character distance**, we can write:
+`JoinDistancePredicate joinPredicate = new JoinDistancePredicate(idAttr, reviewAttr, 10);`
 
-  ### Example 1
+### Example 1
 Suppose that the outer tuple is bookTuple1 and inner tuple is bookTuple2 (from two operators) and we want to join over reviewAttr the words "book" and "gives". Since, both the tuples have same ID the distance between the words are computed by using their span. Since, the distance between the words (computed as |(span 1 spanStartIndex) - (span 2  spanStartIndex)| and |(span 1 spanEndIndex) - (span 2 spanEndIndex)|) is within 10 characters from each other, join will take place and return a tuple with a span list consisting of the combined span 
 (computed as < min(span1 spanStartIndex, span2 spanStartIndex), max(span1 spanEndIndex, span2 spanEndIndex) >) 
 given by <6, 18>. The returned tuple is { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman.", { "book_gives":<6, 18> } }
 
-  ### Example 2
+### Example 2
 Consider the previous example but with words "book" and "us" to be joined. Since, the tuple IDs are same, but the words are more than 10 characters apart and hence join won't produce a result and simply returns **null**.
 
 ## TODOs
