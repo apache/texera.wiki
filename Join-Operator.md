@@ -26,7 +26,7 @@ Currently supported predicates are:
 
   Let bookTuple1 be { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman.", { "book":<6, 11> } }
 
-  Let bookTuple2 be { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman.", { "gives":<12, 18>, "us":<>19, 22} }
+  Let bookTuple2 be { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman.", { "gives":<12, 18>, "us":<19, 22>} }
 
   Where < spanStartIndex, spanEndIndex > represents a span.
 
