@@ -7,7 +7,7 @@ Implement an operator which takes in two other operators and tries to join their
 As of 9/14/2016: **IN PROGRESS**
 
 ## Modules
-```
+```java
 edu.uci.ics.textdb.dataflow.common
 edu.uci.ics.textdb.dataflow.join
 ```
