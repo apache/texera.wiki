@@ -20,9 +20,9 @@ Join Operator performs the join of a certain field of the results of two other o
 Currently supported predicates are:
 * `JoinDistancePredicate`: Takes in an attribute that specifies the ID, the attribute of the field to perform the join on, and a distance threshold. If the distance between two spans of the field of the results to be joined is within the threshold, the join is performed.
 
- ### Example
+## Example
 
- Given below is a setting and corresponding examples to use `JoinDistancePredicate` (consider the two tuples to be from two different operators). 
+Given below is a setting and corresponding examples to use `JoinDistancePredicate` (consider the two tuples to be from two different operators). 
 
  |         | id | author | review                                                                                  | spanList                            |
  |---------|----------|---------------|------------------------------------------------------------------------------------------------|-------------------------------------|
