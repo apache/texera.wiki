@@ -28,7 +28,7 @@ Let bookTuple1 be { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book g
 
 Let bookTuple2 be { idAttr:58, authorAttr:"Bruce Wayne", reviewAttr:"This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman.", { "gives":<12, 18>, "us":<>19, 22} }
 
-Where <spanStartIndex, spanEndIndex> represents a span.
+Where < spanStartIndex, spanEndIndex > represents a span.
 
 `JoinPredicate joinPre = new JoinDistancePredicate(idAttr, reviewAttr, 10);`
 
