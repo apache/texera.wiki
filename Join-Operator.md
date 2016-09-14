@@ -41,9 +41,10 @@ Currently supported predicates are:
 
  `|(span 1 spanStartIndex) - (span 2  spanStartIndex)| OR |(span 1 spanEndIndex) - (span 2 spanEndIndex)|)`
 
- The span `"book":<6,11>` from tuple1 and the span `"gives":<12, 18>` from tuple2 satisfies the condition of *distance <= threshold*. Therefore, join will combine two spans into a new span `"book_gives":<6, 18>`.
+ Upon performing Join on the above two tuples, we get
+ 1. The span `"book":<6,11>` from tuple1 and the span `"gives":<12, 18>` from tuple2 satisfies the condition of _distance <= threshold_. Therefore, join will combine two spans into a new span `"book_gives":<6, 18>`.
 
- The span `"book":<6,11>` from tuple1 and the span `"us":<19, 22>` from tuple2 doesn't satisfy the condition. They will not be joined.
+ 2. The span `"book":<6,11>` from tuple1 and the span `"us":<19, 22>` from tuple2 doesn't satisfy the condition. They will not be joined.
 
 ## TODOs
 * Implement sorting of spans fo the results in order to improve performance of the operator.
