@@ -24,10 +24,10 @@ Currently supported predicates are:
 
 Given below is a setting and corresponding examples to use `JoinDistancePredicate` (consider the two tuples to be from two different operators). 
 
- |         | id | author | review                                                                                  | spanList                            |
- |---------|----------|---------------|------------------------------------------------------------------------------------------------|-------------------------------------|
- | tuple1 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "book":<6,11>                    |
- | tuple2 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "gives":<12, 18>, <br> "us":<19, 22> |
+|         | id | author | review                                                                                  | spanList                            |
+|---------|----------|---------------|------------------------------------------------------------------------------------------------|-------------------------------------|
+| tuple1 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "book":<6,11>                    |
+| tuple2 | 58       | Bruce Wayne   | This book gives us a peek into the life of Bruce Wayne when he is not fighting crime as Batman | "gives":<12, 18>, <br> "us":<19, 22> |
 
  Where `<spanStartIndex, spanEndIndex>` represents a span.
 
