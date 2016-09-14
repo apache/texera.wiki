@@ -30,6 +30,7 @@ Currently supported predicates are:
 Where < spanStartIndex, spanEndIndex > represents a span.
 
 If we want to join over **review** attribute with the condition **within 10 character distance**, we can write:
+
 `JoinDistancePredicate joinPredicate = new JoinDistancePredicate(idAttr, reviewAttr, 10);`
 
 ### Example 1
