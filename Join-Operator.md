@@ -4,7 +4,7 @@ Author: [Sripad Kowshik Subramanyam](https://www.github.com/sripadks)
 Implement an operator that takes two operators as the input and joins their tuples based on constraints specified using a predicate.
 
 ## Status
-As of 9/14/2016: **IN PROGRESS**
+As of 9/25/2016: **COMPLETED**
 
 ## Modules
 ```java
