@@ -4,7 +4,7 @@ Reviewed by Chen Li
 
 ## Goal
 
-Set up benchmarks to test the performance of each operator in TextDB. See new performance numbers after each pull request into the master.  This wiki page describes how to use the performance tests.
+Set up benchmarks to test the performance of each operator in TextDB. See new performance numbers after each pull request into the master.
 
 ## Status
 
@@ -20,11 +20,9 @@ The package `runme` contains the main function to start running the performance 
 ## Workflow
 
 ### Prepare datasets
-We are using the MEDLINE dataset. You can see its description and download files [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8).
-package `medline` contains the schema of the medline dataset
+We are using the MEDLINE dataset. You can see its description and download files from [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8). The package `medline` contains the schema of the dataset.
 
-Data files needs to be put in the *(textdb directory)/textdb/textdb-perftest/sample-data-files* folder.
-Please put one data file in this folder; otherwise it will affect how we display the results later.
+Data files need to be put in the *(textdb directory)/textdb/textdb-perftest/sample-data-files* folder. Put one data file in this folder; otherwise it will affect how we display the results later.
 
 The *perftest-files/queries* folder contains a file of sample queries, which is used in testing KeywordMatcher and DictionaryMatcher. The *perftest-files/results* folder contains the performance test results.
 
