@@ -2,11 +2,9 @@ Authors: Hailey Pan, Zuozhi Wang
 
 Reviewed by Chen Li
 
-09/14/2016
+## Goal
 
-## Introduction
-
-We want to set up benchmarks and test the performance of each operator in TextDB. Moreover, we make sure Textdb’s codebase won’t slow down the performance, and we want to automatically do performance tests each time a pull request is merged into the master branch. To achieve these goals, we set up the textdb-perftest project, and this document describes the performance test workflow.
+Set up benchmarks to test the performance of each operator in TextDB. See new performance numbers after each pull request into the master.  This wiki page describes how to use the performance tests.
 
 ## Status
 
@@ -22,7 +20,7 @@ The package `runme` contains the main function to start running the performance 
 ## Workflow
 
 ### Prepare datasets
-We are using the Medline dataset. You can see its description and download files [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8).
+We are using the MEDLINE dataset. You can see its description and download files [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8).
 package `medline` contains the schema of the medline dataset
 
 Data files needs to be put in the *(textdb directory)/textdb/textdb-perftest/sample-data-files* folder.
