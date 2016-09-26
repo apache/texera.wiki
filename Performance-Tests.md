@@ -20,30 +20,29 @@ The package `runme` contains the main function to start running the performance 
 ## Workflow
 
 ### Prepare datasets
-We are using the MEDLINE dataset. You can see its description and download files from [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8). The package `medline` contains the schema of the dataset.
+We are using the MEDLINE dataset. Its description and files are at [here](https://drive.google.com/open?id=1qBNezk1UjMojKofWkQzBjTTc_WHvXeWQdyQ2l6nxli8). The package `medline` contains the schema of the dataset.
 
-Data files need to be put in the *(textdb directory)/textdb/textdb-perftest/sample-data-files* folder. Put one data file in this folder; otherwise it will affect how we display the results later.
+Data files need to be put in the *(textdb directory)/textdb/textdb-perftest/sample-data-files* folder. Put one data file in this folder; otherwise, it will affect how we display the results later.
 
-The *perftest-files/queries* folder contains a file of sample queries, which is used in testing KeywordMatcher and DictionaryMatcher. The *perftest-files/results* folder contains the performance test results.
+The *perftest-files/queries* folder contains a file of sample queries, which is used in testing `KeywordMatcher` and `DictionaryMatcher`. The *perftest-files/results* folder contains the performance test results.
 
-Write index and run performance tests
-In the package `runme`, 
-`WriteIndex.java` writes index.
-`RunTests.java` assumes that index already exists, and runs the performance tests.
-`RunPerftests.java` writes index first and then runs performance tests.
-Index are written into the *(textdb directory)/textdb/textdb-perftest/index* folder
+Write index and run performance tests: In the package `runme`, 
+* `WriteIndex.java` writes index.
+* `RunTests.java` assumes that an index already exists, and runs the performance tests.
+* `RunPerftests.java` writes an index first and then runs performance tests.
+The index is written into the *(textdb directory)/textdb/textdb-perftest/index* folder.
 
-As we mentioned earlier, we want to automate the performance test process. So we write a Python script and use cron job to run it automatically everyday. The python script `build.py` will pull changes from github, then run performance test if there’s a change in the master branch.
+As mentioned earlier, we want to automate the performance test process. So we write a Python script and use a cron job to run it automatically everyday. The python script `build.py` will pull changes from github, then run performance tests if there’s a change in the master branch.
 
-It’s easy to run performance in an IDE (for example, Eclipse or IntelliJ). We can simply run the java file, and the IDE takes care of the rest. However, in a command line environment, it’s much harder to run the program. The command to run the program is generated in `build.py`. (Attention: the command needs to be changed if TextDB's dependencies change)
+It’s easy to run performance tests in an IDE (for example, Eclipse or IntelliJ). We can simply run the java file, and the IDE takes care of the rest. However, in a command line environment, it’s much harder to run the program. The command to run the program is generated in `build.py`. (Attention: the command needs to be changed if TextDB's dependencies change.)
 
 
 ### Performance test results
 
-The Java performance test program writes the results into the “perftest-files/results” folder.
+The Java performance test program writes the results into the "perftest-files/results" folder.
 There’s one csv file for each operator to record the results of each run.
 
-Here’s a sample format of one csv file “keyword-phrase.csv”: 
+Here’s a sample format of one csv file "keyword-phrase.csv": 
 
 | Date                | Record #     | Min Time | Max Time | Average Time | Std    | Average Results | Commit Number |
 |---------------------|--------------|----------|----------|--------------|--------|-----------------|---------------|
@@ -52,8 +51,8 @@ Here’s a sample format of one csv file “keyword-phrase.csv”:
 
 Other operators’ csv files look similar to the format above.
 
-The “Commit Number” column is empty because we choose to let the Python script fill in the commit number.  So running the Java program, either via IDE or command line, won’t produce a commit number in the result file. The commit number is only added by running the Python script. 
+The "Commit Number" column is empty because we choose to let the Python script fill in the commit number.  So running the Java program, either via IDE or command line, won’t produce a commit number in the result file. The commit number is only added by running the Python script. 
 
 ### Display result data
-We use an open source Java package dashbuilder to display the results. DashBuilder will automatically read the results produced by the python script, and display the results. Please refer to another internal documentation for setting up dashbuilder.
+We use an open source Java package called "dashbuilder" to display the results. DashBuilder will automatically read the results produced by the python script, and display the results. We have an internal documentation file to describe how to set up the dashbuilder.
 
