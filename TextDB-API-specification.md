@@ -1,11 +1,8 @@
-This is TextDB's operator property specification in JSON format.
-
-This serves as the communication API of the operators and query plans between TextDB-GUI and TextDB-Web.
+This document describes the properties for each operator in TextDB. It serves as the communication API of the operators and query plans between `TextDB-GUI` and `TextDB-Web`.
 
 ```json
 
-All operators mentioned below commonly have a required property: "attributes", 
-and two optional properties: "limit" and "offset".
+All operators mentioned below commonly have a required property: "attributes" and two optional properties: "limit" and "offset".
 
 {
 	"attributes" : "attr1_name, attr2_name, attr3_name",
