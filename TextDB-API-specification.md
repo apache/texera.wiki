@@ -1,4 +1,6 @@
-TextDB's operator property specification.
+This is TextDB's operator property specification in JSON format.
+
+This serves as the communication API of the operators and query plans between TextDB-GUI and TextDB-Web.
 
 ```json
 
@@ -93,4 +95,26 @@ Sink Operators:
 	"indexPath" : "index_path",
 	"indexName" : "name_of_index"
 }
+
+
+The JSON format representing the operator graph will be:
+{
+        "operators" : [
+        {
+                "operatorID" : "operator_1_id",
+                "operator properties as mentioned above" : "some properties"
+        },
+        {
+                "operatorID" : "operator_2_id",
+                "operator properties as mentioned above" : "some properties"
+        }
+        ],
+        "links" : [
+        {
+                "from" : "operator_1_id",
+                "to" : "operator_2_id"
+        }
+        ]
+}
+
 ```
