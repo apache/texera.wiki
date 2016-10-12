@@ -1,5 +1,7 @@
 This document describes the properties for each operator in TextDB. It serves as the communication API of the operators and query plans between `TextDB-GUI` and `TextDB-Web`.
 
+Author: Zuozhi Wang
+
 ```json
 
 All operators mentioned below commonly have a required property: "attributes" and two optional properties: "limit" and "offset".
