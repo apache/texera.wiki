@@ -1,6 +1,6 @@
 This document describes the properties for each operator in TextDB. It serves as the communication API of the operators and query plans between `TextDB-GUI` and `TextDB-Web`.
 
-Author: Zuozhi Wang
+Author: Zuozhi Wang, Kishore Narendran
 
 ```json
 
@@ -14,43 +14,43 @@ All operators mentioned below commonly have a required property: "attributes" an
 
 Matcher operators:
 {
-	"operatorType" : "KeywordMatcher",
+	"operator_type" : "KeywordMatcher",
 	"keyword" : "a_keyword",
-	"matchingType" : "one of: [conjunction, phrase, substring]"
+	"matching_type" : "one of: [conjunction, phrase, substring]"
 }
 
 {
-	"operatorType" : "DictionaryMatcher",
+	"operator_type" : "DictionaryMatcher",
 	"dictionary" : "dict_entry_1, dict_entry_2, dict_entry_3",
-	"matchingType" : "one of: [conjunction, phrase, substring]"
+	"matching_type" : "one of: [conjunction, phrase, substring]"
 }
 
 {
-	"operatorType" : "RegexMatcher",
+	"operator_type" : "RegexMatcher",
 	"regex" : "a_regex",
 }
 
 {
-	"operatorType" : "FuzzyTokenMatcher",
+	"operator_type" : "FuzzyTokenMatcher",
 	"query" : "a query of fuzzy token matcher",
-	"thresholdRatio" : "0.8",
+	"threshold_ratio" : "0.8",
 }
 
 {
-	"operatorType" : "NlpExtractor",
-	"nlpType" : "one of: [Noun, Verb, Adjective, Adverb, NE_ALL, Number, Location, Person, Organization, Money, Percent, Date, Time] (case insensitive)",
+	"operator_type" : "NlpExtractor",
+	"nlp_type" : "one of: [Noun, Verb, Adjective, Adverb, NE_ALL, Number, Location, Person, Organization, Money, Percent, Date, Time] (case insensitive)",
 }
 
 {
-	"operatorType" : "Join",
+	"operator_type" : "Join",
 	"attributes" : "attr_name (join allows only 1 attribute)",
-	"idAttribute" : "id_attr_name",
-	"predicateType" : "one of [CharacterDistance] (There will be more in the future)",
+	"id_attribute" : "id_attr_name",
+	"predicate_type" : "one of [CharacterDistance] (There will be more in the future)",
 	"distance (in the case of CharacterDistance)" : "10"
 }
 
 {
-	"operatorType" : "Projection",
+	"operator_type" : "Projection",
 	"attributes" : "attr_1_name, attr_2_name"
 }
 
@@ -58,41 +58,41 @@ Source Operators:
 Keyword, Regex, FuzzyToken, and Dictionary have their corresponding source operator, which adds a another property of "dataSource".
 
 {
-	"operatorType" : "KeywordSource",
-	"dataSource" : "data_source_name",
+	"operator_type" : "KeywordSource",
+	"data_source" : "data_source_name",
 	"keyword" : "a_keyword",
-	"matchingType" : "one of: [conjunction, phrase, substring]"
+	"matching_type" : "one of: [conjunction, phrase, substring]"
 }
 {
-	"operatorType" : "DictionarySource",
-	"dataSource" : "data_source_name",
+	"operator_type" : "DictionarySource",
+	"data_source" : "data_source_name",
 	"dictionary" : "dict_entry_1, dict_entry_2, dict_entry_3",
-	"matchingType" : "one of: [conjunction, phrase, substring]"
+	"matching_type" : "one of: [conjunction, phrase, substring]"
 }
 
 {
-	"operatorType" : "RegexSource",
+	"operator_type" : "RegexSource",
 	"dataSource" : "data_source_name",
 	"regex" : "a_regex"
 }
 
 {
-	"operatorType" : "FuzzyTokenSource",
-	"dataSource" : "data_source_name",
+	"operator_type" : "FuzzyTokenSource",
+	"data_source" : "data_source_name",
 	"query" : "a query of fuzzy token matcher",
-	"thresholdRatio" : "0.8",
+	"threshold_ratio" : "0.8",
 }
 
 Sink Operators:
 {
-	"operatorType" : "FileSink",
-	"filePath" : "file_path"
+	"operator_type" : "FileSink",
+	"file_path" : "file_path"
 }
 
 {
-	"operatorType" : "IndexSink",
-	"indexPath" : "index_path",
-	"indexName" : "name_of_index"
+	"operator_type" : "IndexSink",
+	"index_path" : "index_path",
+	"index_name" : "name_of_index"
 }
 
 
@@ -100,11 +100,11 @@ The JSON format representing the operator graph will be:
 {
         "operators" : [
         {
-                "operatorID" : "operator_1_id",
+                "operator_id" : "operator_1_id",
                 "operator properties as mentioned above" : "some properties"
         },
         {
-                "operatorID" : "operator_2_id",
+                "operator_id" : "operator_2_id",
                 "operator properties as mentioned above" : "some properties"
         }
         ],
