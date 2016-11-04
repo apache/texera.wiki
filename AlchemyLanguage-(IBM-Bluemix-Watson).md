@@ -1,8 +1,10 @@
+**AlchemyLanguage**: https://alchemy-language-demo.mybluemix.net
+
 AlchemyLanguage is a collection of text analysis functions that derive semantic information from your content. You can input text, HTML, or a public URL and leverage sophisticated natural language processing techniques to get a quick high-level understanding of your content and obtain detailed insights such as directional sentiment from entity to object.
 
-AlchemyLanguage: https://alchemy-language-demo.mybluemix.net
+**===How to use===**
 
-===How to use===
+_PART 1 : Online DEMO_
 
 Tutorial: http://www.ibm.com/watson/developercloud/doc/alchemylanguage/tutorials.shtml
 
@@ -15,11 +17,14 @@ AlchemyLangugae uses entities, keywords, concepts, taxonomy, document emotion, t
 
 Results are displayed in JSON format.
 
+
+PART 2: Using Python
+
+
 ---Similar methods---
 Keywords: Determines important keywords in the text, ranks them by relevance, and optionally detects the sentiment of each keyword.
 
 Entities: Extracts people, companies, organizations, cities, geographic features, and other entities from your content, and optionally detects the sentiment of each entity.
 
 Concepts: Identifies general concepts that aren’t necessarily directly referenced in the text. For example, analysis of an article about BMW, Audi, and Porsche is likely to return the "Automotive industry" concept.
-
 
