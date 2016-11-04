@@ -9,15 +9,15 @@ LingPipe uses statistically trained model to extract a given text query. One tra
 This example can be found in 
 textdb/textdb/textdb-sandbox/src/main/java/edu/uci/ics/textdb/sandbox/lingpipeexample/LingpipeExample.java
 
-text= "pmid" type=GENE
-text= title" type=GENE
-text= issue" type=GENE
-text= title" type=GENE
-text= gentlemen type=GENE
-text= Epoch type=GENE
-text= struggles type=GENE
-text= Gentlemen type=GENE
-text= "zipf type=GENE
+text= "pmid" type=GENE<br></br>
+text= title" type=GENE<br></br>
+text= issue" type=GENE<br></br>
+text= title" type=GENE<br></br>
+text= gentlemen type=GENE<br></br>
+text= Epoch type=GENE<br></br>
+text= struggles type=GENE<br></br>
+text= Gentlemen type=GENE<br></br>
+text= "zipf type=GENE<br></br>
 
 Reference <br></br>
 http://alias-i.com/lingpipe/demos/tutorial/read-me.html
