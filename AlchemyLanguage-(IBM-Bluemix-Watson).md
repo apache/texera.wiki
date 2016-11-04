@@ -21,15 +21,15 @@ Results are displayed in JSON format.
 PART 2: Using Python
 
 1. Get your API key
-- Register an account on IBM Bluemix and go to the Catalog, and find Watson under Services.
-- Click into AlchemyAPI and create an instance by clicking on "create" button at the right bottom.
-- Go to your dashboard and find AlchemyAPI under Services. Click on it.
-- Go to "Service Credentials" section and create a new credential. You will see a new credential that you created under "Service Credentials". Click on "View Credentials".
-- Copy or write down your API key.
+* Register an account on IBM Bluemix and go to the Catalog, and find Watson under Services.
+* Click into AlchemyAPI and create an instance by clicking on "create" button at the right bottom.
+* Go to your dashboard and find AlchemyAPI under Services. Click on it.
+* Go to "Service Credentials" section and create a new credential. You will see a new credential that you created under "Service Credentials". Click on "View Credentials".
+* Copy or write down your API key.
 
 2. Clone Python SDK from GitHub
-- Go to the github page of alchemyapi_python: https://github.com/alchemyapi/alchemyapi_python
-- Clone the project
+* Go to the github page of alchemyapi_python: https://github.com/alchemyapi/alchemyapi_python
+* Clone the project
 
 3. Configure the Python SDK to use your API Key
 Be sure to run the following command before you use this tool. YOUR_API_KEY is the key that you copied from step 1.
