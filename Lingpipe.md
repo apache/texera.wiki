@@ -19,5 +19,5 @@ text= struggles type=GENE
 text= Gentlemen type=GENE
 text= "zipf type=GENE
 
-Reference
+Reference <br></br>
 http://alias-i.com/lingpipe/demos/tutorial/read-me.html
