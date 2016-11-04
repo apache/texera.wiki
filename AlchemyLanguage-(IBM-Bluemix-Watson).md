@@ -17,9 +17,28 @@ AlchemyLangugae uses entities, keywords, concepts, taxonomy, document emotion, t
 
 Results are displayed in JSON format.
 
-
+------------------------
 PART 2: Using Python
 
+1. Get your API key
+- Register an account on IBM Bluemix and go to the Catalog, and find Watson under Services.
+- Click into AlchemyAPI and create an instance by clicking on "create" button at the right bottom.
+- Go to your dashboard and find AlchemyAPI under Services. Click on it.
+- Go to "Service Credentials" section and create a new credential. You will see a new credential that you created under "Service Credentials". Click on "View Credentials".
+- Copy or write down your API key.
+
+2. Clone Python SDK from GitHub
+- Go to the github page of alchemyapi_python: https://github.com/alchemyapi/alchemyapi_python
+- Clone the project
+
+3. Configure the Python SDK to use your API Key
+Be sure to run the following command before you use this tool. YOUR_API_KEY is the key that you copied from step 1.
+_python alchemyapi.py YOUR_API_KEY_
+
+4. Run the example
+_python example.py_
+After typing the commands above, you should be able to see the sample format and outputs of the different functions.
+![](http://www.alchemyapi.com/sites/default/files/python-sdk-example-output.png)
 
 ---Similar methods---
 Keywords: Determines important keywords in the text, ranks them by relevance, and optionally detects the sentiment of each keyword.
