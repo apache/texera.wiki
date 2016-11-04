@@ -35,11 +35,11 @@ PART 2: Using Python
 
 3) Configure the Python SDK to use your API Key
 Be sure to run the following command before you use this tool. YOUR_API_KEY is the key that you copied from step 1.
-_python alchemyapi.py YOUR_API_KEY_
+```python alchemyapi.py YOUR_API_KEY```
 
 
 4) Run the example
-_python example.py_
+```python example.py```
 After typing the commands above, you should be able to see the sample format and outputs of the different functions.
 ![](http://www.alchemyapi.com/sites/default/files/python-sdk-example-output.png)
 
@@ -48,5 +48,8 @@ After typing the commands above, you should be able to see the sample format and
 You can create a new .py file and start to write your own program using AlchemyAPI tools.
 Be sure to create the API object before calling those methods.
 
-> from alchemyapi import AlchemyAPI
-> alchemyapi = AlchemyAPI()
+```
+from alchemyapi import AlchemyAPI
+
+alchemyapi = AlchemyAPI()
+```
