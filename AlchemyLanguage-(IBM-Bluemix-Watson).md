@@ -43,9 +43,10 @@ _python example.py_
 After typing the commands above, you should be able to see the sample format and outputs of the different functions.
 ![](http://www.alchemyapi.com/sites/default/files/python-sdk-example-output.png)
 
----Similar methods---
-Keywords: Determines important keywords in the text, ranks them by relevance, and optionally detects the sentiment of each keyword.
 
-Entities: Extracts people, companies, organizations, cities, geographic features, and other entities from your content, and optionally detects the sentiment of each entity.
+5) Write your own program
+You can create a new .py file and start to write your own program using AlchemyAPI tools.
+Be sure to create the API object before calling those methods.
 
-Concepts: Identifies general concepts that aren’t necessarily directly referenced in the text. For example, analysis of an article about BMW, Audi, and Porsche is likely to return the "Automotive industry" concept.
+_from alchemyapi import AlchemyAPI_
+_alchemyapi = AlchemyAPI()_
