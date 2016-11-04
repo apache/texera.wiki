@@ -48,5 +48,6 @@ After typing the commands above, you should be able to see the sample format and
 You can create a new .py file and start to write your own program using AlchemyAPI tools.
 Be sure to create the API object before calling those methods.
 
-_from alchemyapi import AlchemyAPI_
-_alchemyapi = AlchemyAPI()_
+from alchemyapi import AlchemyAPI
+alchemyapi = AlchemyAPI()
+***
