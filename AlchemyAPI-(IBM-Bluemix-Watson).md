@@ -20,6 +20,8 @@ Results are displayed in JSON format.
 ------------------------
 PART 2: Using Python
 
+Adapted from: http://www.alchemyapi.com/developers/getting-started-guide/using-alchemyapi-with-python#config-sdk
+
 1) Get your API key
 * Register an account on IBM Bluemix and go to the Catalog, and find Watson under Services.
 * Click into AlchemyAPI and create an instance by clicking on "create" button at the right bottom.
@@ -57,6 +59,9 @@ alchemyapi = AlchemyAPI()
 
 
 **===Features Provided===**
+
+An overview can be found here: http://www.ibm.com/watson/developercloud/doc/alchemylanguage/
+
 
 **Authors** - extracts author information from news articles or blog posts. Author extraction enables the categorization of content from online publications by author, and can be used with other AlchemyLanguage functions to generate tag clouds, identify sentiment towards topics and authors, and so on.
 
