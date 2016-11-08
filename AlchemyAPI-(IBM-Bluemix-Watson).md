@@ -1,3 +1,12 @@
+**===Overview===**
+
+AlchemyAPI provides a service that enables us to send data to their server and get returned results.
+It does not allow us to send our own queries and search for corresponding records based on the queries. It's similar to StanfordNLP.
+
+
+***
+
+
 **AlchemyLanguage**: https://alchemy-language-demo.mybluemix.net
 
 AlchemyLanguage is a collection of text analysis functions that derive semantic information from your content. You can input text, HTML, or a public URL and leverage sophisticated natural language processing techniques to get a quick high-level understanding of your content and obtain detailed insights such as directional sentiment from entity to object.
