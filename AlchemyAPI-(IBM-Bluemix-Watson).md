@@ -34,6 +34,22 @@ Results are displayed in JSON format.
 ------------------------
 PART 2: Using Python
 
+
+Before using the API, you have to make sure you have:
+
+
+1. installed Python (version 3.0 or later)
+
+2. installed request module (Enter the following command in command line)
+
+   ```pip3.4 install requests``` / ```python3.4 -m pip install``` (Simply change 3.4 to version you are using if you are using version other than 3.4)
+   
+   If you don't have pip installed, you can read this installation guide and install pip: http://docs.python-guide.org/en/latest/starting/installation/
+   
+
+
+**Instructions**
+
 Adapted from: http://www.alchemyapi.com/developers/getting-started-guide/using-alchemyapi-with-python#config-sdk
 
 1) Get your API key
