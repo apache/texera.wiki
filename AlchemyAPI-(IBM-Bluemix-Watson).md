@@ -1,31 +1,21 @@
-**===Overview===**
 
+# Overview
 
-AlchemyAPI provides a service that enables us to send data to their server and get returned results.
-It does not allow us to send our own queries and search for corresponding records based on the queries. It's similar to StanfordNLP.
+IBM AlchemyAPI provides a service that allows developers to send data to their server and get analyzed results.
+It does not allow developers to send their own large number of records and analyze the data.
 
+AlchemyLanguage (https://alchemy-language-demo.mybluemix.net) is a collection of text analysis functions that derive semantic information from user content. Developers can input text, HTML, or a public URL, and leverage sophisticated natural language processing techniques to get a quick high-level understanding of the content, and obtain detailed insights such as directional sentiment from an entity to an object.
 
-***
-
-
-**AlchemyLanguage**: https://alchemy-language-demo.mybluemix.net
-
-
-AlchemyLanguage is a collection of text analysis functions that derive semantic information from your content. You can input text, HTML, or a public URL and leverage sophisticated natural language processing techniques to get a quick high-level understanding of your content and obtain detailed insights such as directional sentiment from entity to object.
-
-
-***
-
-**===How to use===**
+## How to use
 
 _PART 1 : Online DEMO_
 
 Tutorial: http://www.ibm.com/watson/developercloud/doc/alchemylanguage/tutorials.shtml
 
-You can do the search by copying the body of text to the box, or copy the URL of the website.
+We can do the search by copying the body of text to the box, or copying the URL of the website.
 <img width="978" alt="screen shot 2016-10-14 at 10 50 02 am" src="https://cloud.githubusercontent.com/assets/12639190/19397296/197015cc-91fc-11e6-8ff2-a020be5bc275.png">
 
-Then select either public or custom model ("public" is trained with English websites and News content/ "custom" is trained on traffic incident reports), and click on " Analyze", the system will show you the results.
+Then select either a "public" or a "custom" model. A "public" model is trained with English websites and News content, and a "custom" model is trained on traffic incident reports. Click on "Analyze", and the system will show the results.
 
 AlchemyLangugae uses entities, keywords, concepts, taxonomy, document emotion, targeted emotion, document sentiment, targeted sentiment, typed relations, relations to display the results in different ways, and title, authors, publication date, language, text extraction and feeds are for URL analysis only.
 
