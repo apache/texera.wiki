@@ -1,5 +1,5 @@
 
-TextDB is a text-centric data management system to support declarative and scalable text processing, in particular, information extraction.
+TextDB is a text-centric data management system to support declarative and scalable text processing, in particular, information extraction.  It can be viewed as a DBMS specifically designed for text.
 
 **Features:**
 * Disk-based storage and indexing of text documents
