@@ -1,5 +1,5 @@
 
-The goal of the TextDB project is to develop a text-centric data-management system to store, index, query, and analyze large amounts of text data.
+TextDB is a text-centric data management system to support declarative and scalable text processing, in particular, information extraction.
 
 ![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
 [Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
