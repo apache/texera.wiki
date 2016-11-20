@@ -3,9 +3,9 @@ TextDB is a text-centric data management system to support declarative and scala
 
 **Features:**
 * Disk-based storage and indexing of text documents
-* Various text-centric operators (e.g., keyword search, regex, dictionary-based lookups, fuzzy search, NLP)
+* Various text-centric operators, e.g., keyword search, regex, dictionary-based lookups, fuzzy search, and NLP
 * Index-based query processing
-* Query plans consisting of operators
+* Query engine to execute plans consisting of operators
 * GUI for easy query formulation
 * Declarative query language "TextQL" (under development)
 
