@@ -1,0 +1,21 @@
+## Overview of operators in TextDB
+
+* [Dictionary Matcher](https://github.com/TextDB/textdb/wiki/Dictionary-Based-Matcher)
+* [Join](https://github.com/TextDB/textdb/wiki/Join-Operator)
+* [Keyword Matcher](https://github.com/TextDB/textdb/wiki/Keyword-Match-Operator)
+* [One to N Broadcast Connector](https://github.com/TextDB/textdb/wiki/One-to-N-Broadcast-Connector)
+* [Projection Operator](https://github.com/TextDB/textdb/wiki/Projection-Operator)
+* [Query Rewriter](https://github.com/TextDB/textdb/wiki/Query-Rewriter)
+* [Regex Matcher] (https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
+* [Stanford NLP](https://github.com/TextDB/textdb/wiki/Integrating-Stanford-NLP)
+* [Token based Fuzzy Matcher](https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
+
+## TextDB's RESTful API
+
+[Operator Property Specification](https://github.com/TextDB/textdb/wiki/Operator-property-specification)
+
+## Performance Test
+
+[Data Sets](https://github.com/TextDB/textdb/wiki/Data-Sets)
+[Performance Test in Summer, 2016](https://github.com/TextDB/textdb/wiki/Performance-Tests)
+
