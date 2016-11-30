@@ -6,7 +6,7 @@
 * [One to N Broadcast Connector](https://github.com/TextDB/textdb/wiki/One-to-N-Broadcast-Connector)
 * [Projection Operator](https://github.com/TextDB/textdb/wiki/Projection-Operator)
 * [Query Rewriter](https://github.com/TextDB/textdb/wiki/Query-Rewriter)
-* [Regex Matcher] (https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
+* [Regex Matcher] (https://github.com/TextDB/textdb/wiki/Regex-Matcher)
 * [Stanford NLP](https://github.com/TextDB/textdb/wiki/Integrating-Stanford-NLP)
 * [Token based Fuzzy Matcher](https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
 
