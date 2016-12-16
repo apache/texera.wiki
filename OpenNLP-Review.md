@@ -34,7 +34,7 @@ Machine: 2016 MacBook Pro with 8GB RAM and 256GB SSD
 | | OpenNLP | Stanford CoreNLP |
 |:---:|:---:|:---:|
 | POS | 11.65s | 2.69s |
-| NER | 11.26s | 18.04 |
+| NER | 11.26s | 18.04s |
 
 Stanford CoreNLP is much more efficient than OpenNLP in POS tagging. It looks like OpenNLP runs faster than Stanford CoreNLP in NER tagging; however, Stanford CoreNLP extracts ALL ner tags within this among of time while OpenNLP extracts only location tags.
 
@@ -68,9 +68,9 @@ OpenNLP cannot figure out the abbreviations (contains punctuations) of a locatio
 
 See results in the following links.
 
-Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3RWNMZWVONFQ4ZW8](https://drive.google.com/open?id=0B-d4eVox97e3RWNMZWVONFQ4ZW8)
+Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3Ym5HRm9nbEdiSk0](https://drive.google.com/open?id=0B-d4eVox97e3Ym5HRm9nbEdiSk0)
 
-OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3NjhCQ0M2QWVTSEk](https://drive.google.com/open?id=0B-d4eVox97e3NjhCQ0M2QWVTSEk)
+OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs](https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs)
 
 **Popularity and Activity**
 
