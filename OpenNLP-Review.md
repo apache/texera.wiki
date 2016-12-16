@@ -20,10 +20,7 @@ In terms of named-entity recognition, Stanford CoreNLP works better on general-p
 
 ##Models
 
-Available models can be found at http://opennlp.sourceforge.net/models-1.5/
-
-* **PosTag**: The "Part of Speech Tagger" marks tokens with their corresponding word type based on the token itself and its context. A token might have multiple POS tags. The OpenNLP POS Tagger uses a probability model to predict the correct POS tags out of the tag set. To limit the number of possible tags for a token, a tag dictionary can be used, which increases the tagging and runtime of the tagger.
-* **Name Finder**: The pre-trained models might not be available for a desired language, cannot detect important entities, or the performance is not good enough outside the news domain. These are typical reasons to do custom training of a name finder on a new corpus or on a corpus extended by private training data taken from the data that should be analyzed.
+Available models can be found at http://opennlp.sourceforge.net/models-1.5/.  For instance, the "Part of Speech Tagger" marks tokens with their corresponding word types based on its context. A token might have multiple POS tags. The tagger uses a probability model to predict the correct POS tags. To limit the number of possible tags for a token, a tag dictionary can be used, which increases the runtime of the tagger.
 
 ##Performance & Accuracy
 
