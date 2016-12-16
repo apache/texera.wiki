@@ -67,8 +67,7 @@ More results are available in the following links:
 * OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs](https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs)
 
 
-
-##Popularity of Two Packages
+##Popularity of OpenNLP
 
 ![](https://docs.google.com/drawings/d/19lHT0woeFTPjTITdBVAYjYnk-Wn7KlEENBgthEKkEk8/pub?w=200640&h=47040)
 ![](https://docs.google.com/drawings/d/1aADOu-JU0FIwUnxG02NHlQpIxW6BQBtlH8rh_ge3oZA/pub?w=188352&h=65472)
