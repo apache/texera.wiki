@@ -48,6 +48,12 @@ Most useless results (punctuations) are eliminated on both sides.
  
 The results produced by these two tools are very similar. The difference between the number of results of these tools may be affected by their own tokenizer. Stanford CoreNLP tokenizer does a better job on handling punctuations. For example, OpenNLP recognizes [.”] as a token and tag it as CC (coordinating conjunction) but Stanford NLP would not tag it. This is the main reason that causes OpenNLP produce more results than Stanford NLP does. Therefore, Stanford CoreNLP may have higher accuracy over OpenNLP because of more accurate tokenization. 
 
+See results in the following links.
+
+Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3UXpUMUpfckxSb28](https://drive.google.com/open?id=0B-d4eVox97e3UXpUMUpfckxSb28)
+
+OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3bnZyT2gzX1dJX3c](https://drive.google.com/open?id=0B-d4eVox97e3bnZyT2gzX1dJX3c)
+
 **_NER Results_**
 
 Here, OpenNLP uses the location NER model only, so we only compare the location NER results.
