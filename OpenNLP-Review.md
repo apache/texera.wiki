@@ -4,18 +4,9 @@ Reviewed by: Chen Li
 
 ##Introduction
 
-**Name Finder**
+The Apache OpenNLP library (https://opennlp.apache.org/) is a machine learning based toolkit for the processing of natural language text.
 
-The pre-trained models might not be available for a desired language, cannot detect important entities or the performance is not good enough outside the news domain. These are the typical reason to do custom training of the name finder on a new corpus or on a corpus which is extended by private training data taken from the data which should be analyzed.
-
-**PosTag**
-
-The Part of Speech Tagger marks tokens with their corresponding word type based on the token itself and the context of the token. A token might have multiple pos tags depending on the token and the context. The OpenNLP POS Tagger uses a probability model to predict the correct pos tag out of the tag set. To limit the possible tags for a token a tag dictionary can be used which increases the tagging and runtime performance of the tagger.
-
-Models can be found at http://opennlp.sourceforge.net/models-1.5/
-
-##Review
-Both Stanford CoreNLP and OpenNLP require tokenization before doing any extraction. Stanford CoreNLP can extract all tags that user specifies the tags are specified in the property (Figure 1) by a single annotator. On the other hand, OpenNLP has a trained model for each specific tag, that is it has a model for pos tag, a model for location NER tag, a model for person NER tag and so on.
+Both Stanford CoreNLP and OpenNLP require tokenization before doing any extraction. Stanford CoreNLP can extract all tags specified by a single annotator (Figure 1). On the other hand, OpenNLP has a trained model for each specific tag, i.e., it has a model for pos tag, a model for location NER tag, a model for person NER tag, and so on.
 
 In terms of named-entity recognition, Stanford CoreNLP works better on general-purpose text. OpenNLP might be a better choice if one wants to extract information from a kind of text because models can be extended by custom training on a new corpus. 
 
@@ -72,6 +63,9 @@ Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3Ym5HRm9nbEdiSk0
 
 OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs](https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs)
 
+Related Pull Request: https://github.com/TextDB/textdb/pull/308
+
+
 **Popularity and Activity**
 
 ![](https://docs.google.com/drawings/d/19lHT0woeFTPjTITdBVAYjYnk-Wn7KlEENBgthEKkEk8/pub?w=200640&h=47040)
@@ -79,3 +73,16 @@ OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3OHNfRmNZcU92ZGs](https:/
 ![](https://docs.google.com/drawings/d/1naVVICKCVe2NhkNjykCqTsk1mDAsnFHtV8pxhZDAHhY/pub?w=176064&h=79104)
 Credit to https://java.libhunt.com/project/corenlp/vs/apache-opennlp
 
+
+
+
+
+**Name Finder**
+
+The pre-trained models might not be available for a desired language, cannot detect important entities, or the performance is not good enough outside the news domain. These are the typical reasons to do custom training of the name finder on a new corpus or on a corpus that is extended by private training data taken from the data that should be analyzed.
+
+**PosTag**
+
+The "Part of Speech Tagger" marks tokens with their corresponding word type based on the token itself and the context of the token. A token might have multiple pos tags depending on the token and the context. The OpenNLP POS Tagger uses a probability model to predict the correct pos tag out of the tag set. To limit the possible tags for a token, a tag dictionary can be used, which increases the tagging and runtime of the tagger.
+
+Available models can be found at http://opennlp.sourceforge.net/models-1.5/
