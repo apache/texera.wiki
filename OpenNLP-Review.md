@@ -62,6 +62,16 @@ OpenNLP provides results as offsets. For example, “New York” is a result. On
 
 OpenNLP cannot figure out the abbreviations (contains punctuations) of a location name while Stanford NLP can. For example, OpenNLP doesn’t tag “N.Y.” but Stanford NLP does. Also, Stanford NLP can recognize non-English alphabetical-based words while OpenNLP needs another model to do it. Overall, Stanford CoreNLP tend to be more accurate. 
 
+| OpenNLP | Stanford CoreNLP |
+|:---:|:---:|
+| 150 results | 173 Results |
+
+See results in the following links.
+
+Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3RWNMZWVONFQ4ZW8](https://drive.google.com/open?id=0B-d4eVox97e3RWNMZWVONFQ4ZW8)
+
+OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3NjhCQ0M2QWVTSEk](https://drive.google.com/open?id=0B-d4eVox97e3NjhCQ0M2QWVTSEk)
+
 **Popularity and Activity**
 
 ![](https://docs.google.com/drawings/d/19lHT0woeFTPjTITdBVAYjYnk-Wn7KlEENBgthEKkEk8/pub?w=200640&h=47040)
