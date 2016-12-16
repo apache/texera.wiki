@@ -1,5 +1,6 @@
-## Overview of operators in TextDB
+## Overview of code modules in TextDB
 
+### Operators
 * [Dictionary Matcher](https://github.com/TextDB/textdb/wiki/Dictionary-Based-Matcher)
 * [Join](https://github.com/TextDB/textdb/wiki/Join-Operator)
 * [Keyword Matcher](https://github.com/TextDB/textdb/wiki/Keyword-Match-Operator)
@@ -9,6 +10,8 @@
 * [Regex Matcher] (https://github.com/TextDB/textdb/wiki/Regex-Matcher)
 * [Stanford NLP](https://github.com/TextDB/textdb/wiki/Integrating-Stanford-NLP)
 * [Token based Fuzzy Matcher](https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
+
+### Store
 
 ## TextDB's RESTful API
 
