@@ -8,3 +8,4 @@ Evaluated systems:
 * [Alchemy API (IBM Bluemix Watson)](https://github.com/TextDB/textdb/wiki/AlchemyAPI-(IBM-Bluemix-Watson))
 * [LingPipe](https://github.com/TextDB/textdb/wiki/Evaluating-Lingpipe)
 * [SystemT](https://github.com/TextDB/textdb/wiki/SystemT-Report)
+* [OpenNLP](https://github.com/TextDB/textdb/wiki/OpenNLP-Review)
