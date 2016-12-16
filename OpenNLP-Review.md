@@ -38,7 +38,7 @@ Machine: 2016 MacBook Pro with 8GB RAM and 256GB SSD
 
 Stanford CoreNLP is much more efficient than OpenNLP in POS tagging. It looks like OpenNLP runs faster than Stanford CoreNLP in NER tagging. However, Stanford CoreNLP extracts all NER tags while OpenNLP extracts only location tags.
 
-**_POSTag Results_**
+**POSTag Results**
 
 Most irrelevant results (e.g., punctuations) are eliminated for both packages.
 
@@ -46,16 +46,16 @@ Most irrelevant results (e.g., punctuations) are eliminated for both packages.
 |:---:|:---:|
 | 26360 results | 25919 Results |
  
-The results produced by these two tools are very similar. The difference between the number of results of these tools may be due to their own tokenizer. Stanford CoreNLP tokenizer does a better job on handling punctuations. For example, OpenNLP recognizes [.”] as a token and tags it as coordinating conjunction ("CC"), but Stanford NLP would not tag it. This is the main reason that OpenNLP produces more results than Stanford NLP. Therefore, Stanford CoreNLP may have higher accuracy over OpenNLP because of more accurate tokenization. 
+The results produced by these two tools are very similar. The difference between the number of results of these tools may be due to their own tokenizer. Stanford CoreNLP tokenizer does a better job on handling punctuations. For example, OpenNLP recognizes [.”] as a token and tags it as coordinating conjunction ("CC"), but Stanford NLP would not tag it. This is the main reason that OpenNLP produces more results than Stanford NLP. Therefore, Stanford CoreNLP may have a higher accuracy over OpenNLP because of more accurate tokenization. 
 
-More results are available in the following links.
+More results are available in the following links:
 
 * Stanford CoreNLP: [https://drive.google.com/open?id=0B-d4eVox97e3UXpUMUpfckxSb28](https://drive.google.com/open?id=0B-d4eVox97e3UXpUMUpfckxSb28)
 * OpenNLP: [https://drive.google.com/open?id=0B-d4eVox97e3bnZyT2gzX1dJX3c](https://drive.google.com/open?id=0B-d4eVox97e3bnZyT2gzX1dJX3c)
 
-**_NER Results_**
+**NER Results**
 
-OpenNLP uses the location NER model only, so we only compare the location NER results.OpenNLP provides results as offsets, e.g., “New York” as a result, while Stanford CoreNLP produces “New” and “York.”  For easy comparison, the results of OpenNLP are separated word by word.  OpenNLP cannot figure out abbreviations that contain punctuations of a location name while Stanford NLP can. For example, OpenNLP doesn’t tag “N.Y.” but Stanford NLP does. Also, Stanford NLP can recognize non-English alphabetical-based words, while OpenNLP needs another model to do it. Overall, Stanford CoreNLP tends to be more accurate. 
+OpenNLP uses a location NER model only, so we only compare the location NER results.  OpenNLP provides results as offsets, e.g., “New York” as a result, while Stanford CoreNLP produces “New” and “York.”  For easy comparison, the results of OpenNLP are separated word by word.  OpenNLP cannot figure out abbreviations that contain punctuations of a location name while Stanford NLP can. For example, OpenNLP doesn’t tag “N.Y.” but Stanford NLP does. Also, Stanford NLP can recognize non-English alphabetical-based words, while OpenNLP needs another model to do it. Overall, Stanford CoreNLP tends to be more accurate. 
 
 | OpenNLP | Stanford CoreNLP |
 |:---:|:---:|
