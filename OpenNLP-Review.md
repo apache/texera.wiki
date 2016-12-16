@@ -68,11 +68,12 @@ More results are available in the following links:
 
 
 
-**Popularity and Activity**
+##Popularity of Two Packages
 
 ![](https://docs.google.com/drawings/d/19lHT0woeFTPjTITdBVAYjYnk-Wn7KlEENBgthEKkEk8/pub?w=200640&h=47040)
 ![](https://docs.google.com/drawings/d/1aADOu-JU0FIwUnxG02NHlQpIxW6BQBtlH8rh_ge3oZA/pub?w=188352&h=65472)
 ![](https://docs.google.com/drawings/d/1naVVICKCVe2NhkNjykCqTsk1mDAsnFHtV8pxhZDAHhY/pub?w=176064&h=79104)
-Credit to https://java.libhunt.com/project/corenlp/vs/apache-opennlp
+
+Source: https://java.libhunt.com/project/corenlp/vs/apache-opennlp
 
 
