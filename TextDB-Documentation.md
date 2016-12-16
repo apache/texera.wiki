@@ -12,6 +12,7 @@
 * [Token based Fuzzy Matcher](https://github.com/TextDB/textdb/wiki/Token-based-Fuzzy-Match)
 
 ### Store
+* [PlanStore](https://github.com/TextDB/textdb/wiki/PlanStore)
 
 ## TextDB's RESTful API
 
