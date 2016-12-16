@@ -2,7 +2,7 @@ Author: Hailey Pan
 
 Reviewed by: Chen Li
 
-##Code
+##Example Code
 
 * `sandbox/src/main/java/edu/uci/ics/textdb/sandbox/OpenNLPexample`
 * https://github.com/TextDB/textdb/pull/308
