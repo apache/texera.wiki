@@ -18,4 +18,5 @@ TextDB is a text-centric data management system to support declarative and scala
 
 **Development Tools:**<br>
 
-<a href="http://www.yourkit.com"><img src="https://www.yourkit.com/images/yklogo.png" alt="Yourkit" style="height: 200px;"/></a>
+<a href="https://maven.apache.org/"><img src="https://maven.apache.org/images/maven-logo-black-on-white.png" alt="Maven" height="50" /></a>
+<a href="http://www.yourkit.com"><img src="https://www.yourkit.com/images/yklogo.png" alt="Yourkit" height="50"/></a>
