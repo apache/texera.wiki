@@ -95,6 +95,10 @@ Sink Operators:
 	"index_name" : "name_of_index"
 }
 
+{
+	"operator_type" : "TupleStreamSink"
+}
+
 
 The JSON format representing the operator graph will be:
 {
