@@ -1,7 +1,8 @@
 # Building and Running TextDB Web GUI
 
 1. Clone the TextDB repository onto your computer using:   
-`git clone git@github.com:TextDB/textdb.git` or `git clone https://github.com/TextDB/textdb.git`
+`git clone git@github.com:TextDB/textdb.git` or   
+`git clone https://github.com/TextDB/textdb.git`
 2. Change to the root of the textdb maven project:   
 `cd textdb/textdb/`
 3. Switch to the demo branch:   
