@@ -1,6 +1,8 @@
 [Overview](https://github.com/TextDB/textdb/wiki)
 
-[Getting Started](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
+[Run TextDB GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI)
+
+[Setup Development Envionment](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
 
 [Development Documentation](https://github.com/TextDB/textdb/wiki/TextDB-Documentation)
 
