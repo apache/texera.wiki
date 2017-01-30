@@ -1,4 +1,4 @@
-# Building and Running TextDB Web GUI
+## Building and Running TextDB Web GUI
 
 1. Clone the TextDB repository onto your computer using:   
 `git clone https://github.com/TextDB/textdb.git`  
