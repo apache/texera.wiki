@@ -41,13 +41,15 @@ Matcher operators:
 	"nlp_type" : "one of: [Noun, Verb, Adjective, Adverb, NE_ALL, Number, Location, Person, Organization, Money, Percent, Date, Time] (case insensitive)",
 }
 
+
 {
 	"operator_type" : "Join",
-	"attributes" : "attr_name (join allows only 1 attribute)",
-	"id_attribute" : "id_attr_name",
-	"predicate_type" : "one of [CharacterDistance] (There will be more in the future)",
-	"distance (in the case of CharacterDistance)" : "10"
+	"inner_attribute" : "inner_attr_name",
+        "outer_attribute" : "outer_attr_name",
+	"predicate_type" : "one of [CharacterDistance, SimilarityJoin]",
+	"threshold" : "10"
 }
+notice that join doesn't have attributes, instead, it has inner_attribute and outer_attribute.
 
 {
 	"operator_type" : "Projection",
