@@ -45,7 +45,7 @@ Matcher operators:
 {
 	"operator_type" : "Join",
 	"inner_attribute" : "inner_attr_name",
-        "outer_attribute" : "outer_attr_name",
+	"outer_attribute" : "outer_attr_name",
 	"predicate_type" : "one of [CharacterDistance, SimilarityJoin]",
 	"threshold" : "10"
 }
