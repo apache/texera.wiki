@@ -1,6 +1,6 @@
 [Overview](https://github.com/TextDB/textdb/wiki)
 
-[Demo Video](https://github.com/TextDB/textdb/wiki/Demo-Video)
+[Video](https://github.com/TextDB/textdb/wiki/Video)
 
 [Run TextDB GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI)
 
