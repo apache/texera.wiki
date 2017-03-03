@@ -21,7 +21,8 @@ The server needs to write sample data into a table and initialize the Stanford N
 
 #### using the promed example
 1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
-2. Create a RegexMatcher to find a person using regex `\b(A|a|(an)|(An))[^,.]{0,40} ((woman)|(man))\b` and attribute "content", link the Regex with KeywordSource
+2. Create a RegexMatcher to find a person using regex   
+`\b(A|a|(an)|(An))[^,.]{0,40} ((woman)|(man))\b` and attribute "content", link the Regex with KeywordSource
 3. Create a NlpExtractor to find a location, with "location" and attribute "content", connect the NlpExtractor with KeywordSource
 4. Create a Join with both inner and outer attribute "content", join type "CharacterDistance", and threshold 100, connect Join with RegexMatcher and NlpExtractor
 5. Click "View Results" and link the TupleStreamSink with Join
