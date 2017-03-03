@@ -21,6 +21,7 @@ The server needs to write sample data into a table and initialize the Stanford N
 
 #### using the promed example
 1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
+1. Create a Projection with attribute "_id, content"
 2. Create a RegexMatcher to find a person using regex   
 `\b(A|a|(an)|(An))[^,.]{0,40} ((woman)|(man))\b`  
 and attribute "content", link the Regex with KeywordSource
