@@ -6,7 +6,7 @@ or  `git clone git@github.com:TextDB/textdb.git`
 2. Change to the root of the textdb maven project:   
 `cd textdb/textdb/`
 3. Switch to the demo branch:   
-`git checkout zuozhi-demo-1`
+`git checkout zuozhi-demo-temp`
 4. Run the build command for TextDB:   
 `mvn clean install -DskipTests`  
 This step would take a long time (usually 15-30 minutes, depends on your internet), as it will download lots of packages.
