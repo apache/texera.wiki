@@ -42,6 +42,10 @@ Set of public methods in this module is as follows.
 | HTTP Method | URL | Description |
 | ----------- | --- | ----------- |
 | **POST** |`/planstore` | Adding a plan to the `PlanStore` |
+| **GET** | `/planstore` | Getting all the query plans in the `PlanStore` |
+| **GET** | `/planstore/{plan_name}` | Getting the query plan associated with the URL parameter `plan_name` in the `PlanStore` | 
+| **PUT** | `/planstore/{plan_name}` | Updating the query plan associated with the URL parameter `plan_name` with the information presented in the body of the request |
+| **DELETE** | `/planstore/{plan_name}` | Deleting the query plan associated with the URL parameter `plan_name` in the `PlanStore` | 
 
 ## TODOs
 
