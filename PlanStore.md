@@ -50,4 +50,3 @@ Set of public methods in this module is as follows.
 ## TODOs
 
 * Integrate this module with `textdb-gui`.
-* Create an API for this is the `textdb-web` layer.
