@@ -37,6 +37,12 @@ Set of public methods in this module is as follows.
 * void updatePlan(String planName, String logicalPlanJson) : update the logical plan JSON string of a plan by the given name.
 * void updatePlan(String planName, String description, String logicalPlanJson) : update both the plan object and the description of a plan by the given name
 
+## TextDB Web API endpoints
+
+| HTTP Method | URL | Description |
+| ----------- | --- | ----------- |
+| *POST* |`/planstore` | Adding a plan to the `PlanStore` |
+
 ## TODOs
 
 * Integrate this module with `textdb-gui`.
