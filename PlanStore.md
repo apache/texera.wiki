@@ -41,7 +41,7 @@ Set of public methods in this module is as follows.
 
 | HTTP Method | URL | Description |
 | ----------- | --- | ----------- |
-| *POST* |`/planstore` | Adding a plan to the `PlanStore` |
+| **POST** |`/planstore` | Adding a plan to the `PlanStore` |
 
 ## TODOs
 
