@@ -16,6 +16,7 @@
 
 ## TextDB's RESTful API
 
+[TextDB Web Endpoints](https://github.com/TextDB/textdb/wiki/TextDB-Web-API-Endpoints)
 [Operator Property Specification](https://github.com/TextDB/textdb/wiki/Operator-property-specification)
 
 ## Performance Test
