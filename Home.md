@@ -15,7 +15,8 @@ TextDB is a text-centric data management system to support declarative and scala
 ![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)<br>
 [Diagram Source](https://docs.google.com/drawings/d/1s2tn6_G6gXDzK08ZwBPIZ6nni6mwLB1bpCQhZRL5X_E/edit?usp=sharing)
 
-
+**TextDB GUI Query Plan:**<br>
+![TextDB GUI Query Plan](https://cloud.githubusercontent.com/assets/6490972/23643490/fd1f5d98-02b6-11e7-99cd-c874c5ee01a0.png)
 **Development Tools:**<br>
 
 * Eclipse: <a href="https://eclipse.org/"><img src="https://eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-426x100.png" alt="Eclipse" height="30" /></a>
