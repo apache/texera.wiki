@@ -1,5 +1,4 @@
-## Getting started with TextDB
-author: Zuozhi Wang
+Author: Zuozhi Wang
 
 TextDB is an information extraction system that allows you to do declarative rule-based information extraction using a web GUI. This tutorial will show you how to setup and use TextDB.
 
