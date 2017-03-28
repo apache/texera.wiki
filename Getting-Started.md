@@ -1,2 +1,2 @@
-** Getting started with TextDB
+## Getting started with TextDB
 author: Zuozhi Wang
