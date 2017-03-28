@@ -14,6 +14,10 @@
 ### Store
 * [PlanStore](https://github.com/TextDB/textdb/wiki/PlanStore)
 
+## Programming Style Guidelines
+* [Java Coding Conventions](https://github.com/TextDB/textdb/wiki/Java-Coding-Conventions)
+* [Guidelines for Organizing Data Files](https://github.com/TextDB/textdb/wiki/Guidelines-for-Organizing-Data-Files)
+
 ## TextDB's RESTful API
 
 * [TextDB Web Endpoints](https://github.com/TextDB/textdb/wiki/TextDB-Web-API-Endpoints)
