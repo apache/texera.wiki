@@ -8,15 +8,22 @@ TextDB is a text-centric data management system to support declarative and scala
 * GUI for easy query formulation
 * Declarative query language "TextQL" (under development)
 
+For users, visit [Guide to Use TextDB ](https://github.com/TextDB/textdb/wiki/Using-TextDB).
+
+For developers, visit [Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
+
 ![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
+
 [Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
 
 **Query Execution Flow:**<br>
-![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)<br>
+![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)  
+
 [Diagram Source](https://docs.google.com/drawings/d/1s2tn6_G6gXDzK08ZwBPIZ6nni6mwLB1bpCQhZRL5X_E/edit?usp=sharing)
 
 **Sample TextDB GUI Query Plan:**<br>
 ![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
+
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
 **Development Tools:**<br>
