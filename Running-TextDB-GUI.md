@@ -1,25 +1,23 @@
 ## Building and Running TextDB Web GUI
 
-1. Clone the TextDB repository onto your computer using:   
-`git clone https://github.com/TextDB/textdb.git`  
-or  `git clone git@github.com:TextDB/textdb.git` 
-2. Change to the root of the textdb maven project:   
-`cd textdb/textdb/`
-3. Switch to the demo branch:   
-`git checkout zuozhi-demo-temp`
-4. Run the build command for TextDB:   
+1. If you don't have TextDB repository on your computer, you can follow [this setup guide](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment) to install TextDB.  
+Or if you already have Git, you can do `git clone https://github.com/TextDB/textdb.git`.  
+2. Change to the root of the textdb maven folder (the folder contains textdb sub projects and pom.xml):   
+`cd textdb/textdb/` 
+3. Run the build command for TextDB:   
 `mvn clean install -DskipTests`  
-This step would take a long time (usually 15-30 minutes, depends on your internet), as it will download lots of packages.
-5. Change to the textdb-web module:   
+If it's your first time, it will take a relatively long time to download packages.
+4. Change to the textdb-web module:   
 `cd textdb-web/`
-6. Start the TextDB Web Server using the following command:   
-`java -jar ../textdb-web/target/textdb-web-1.0-SNAPSHOT.jar server ../textdb-web/sample-config.yml` 
-The server needs to write sample data into a table and initialize the Stanford NLP package, so please wait until you see the following message `Stanford NLP successfully initialized`
-7. To open the GUI, open `../textdb-gui/index.html` in your browser
-8. A table called `promed` is available to use. The extracted information is in an attribute called `content`.
+5. Start the TextDB Web Server using the following command:   
+`java -jar ../textdb-web/target/textdb-web-1.0-SNAPSHOT.jar server ../textdb-web/sample-config.yml`  
+Wait until the server is tarted.
+7. To open the GUI, go to `textdb-gui` folder and open `index.html` in your browser
 
 
 #### using the promed example
+A table called `promed` is available to use. The main information is in an attribute called `content`.
+
 1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
 1. Create a Projection with attribute `_id, content`
 2. Create a RegexMatcher to find a person using regex   
