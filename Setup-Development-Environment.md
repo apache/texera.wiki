@@ -30,7 +30,7 @@ We primarily use Git in command line, but you are also welcome to install a Git 
 1. In command line, go to a directory where you want to put TextDB into. 
 2. Clone TextDB's code from GitHub using `git clone https://github.com/TextDB/textdb.git`
 
-# Import Maven Project in Eclipse
+## Import Maven Project in Eclipse
 After cloning TextDB from github, you can import it as an Eclipse project.
 
 1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
