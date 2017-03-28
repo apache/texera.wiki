@@ -2,24 +2,24 @@ Authors: [Akshay Jain](https://github.com/akshaybetala), [Prakul Agarwal](https:
 
 Reviewers: [Chen Li](https://github.com/chenlica)
 
-###Synopsis
+### Synopsis
 
 Implement an operator wrapping Lucene's search capability to support perform keyword and phrase search. 
 
-###Status
+### Status
 As of 5/30/2016: **COMPLETED**
 
-###Modules:
+### Modules:
 ```
 edu.uci.ics.textdb.dataflow.common
 edu.uci.ics.textdb.dataflow.keywordmatch
 ```
 
-###Related Issues:
+### Related Issues:
 
 https://github.com/TextDB/textdb/issues/31
 
-###Description
+### Description
 Keyword Operator performs *Keyword Search* and *Phrase Search*. It implements an iterator-based design, and the `getNextTuple()` function should be used to get the next result.
 
 **Keyword Search**:
@@ -30,7 +30,7 @@ It take as Keyword Predicate as the input with a query type as `KeywordOperator.
 
 It takes as Keyword Predicate as the input with a query type as `KeyWordOperator.PHRASE`. It uses `IndexBasedScanOperator`. Using the results and `Span` information for the `IndexBasedScanOperator`, it extracts the exact text from the document and updates the `Span` information accordingly.
 
-###Performance Test
+### Performance Test
 Machine configuration : MacBook Pro (Early 2011), 2.3 GHz Intel Core i5, 4 GB 1333 MHz DDR3
 * Dataset: 100k medline record
 * Performance results for KeywordMatcher with KeywordOperatorType.BASIC : 
