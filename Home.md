@@ -1,15 +1,28 @@
-TextDB is a data-analysis system to support declarative and GUI-based text processing.  **The motivation is based on the observation that many text analysts need to spend a significant amount of effort on low-level computation** such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  In addition, the developers can **face the long running time and lack of debugging tools**, and need to re-run the program after making just some minor changes.
+# Synopsis
 
-**Features:**
-* Disk-based storage and indexing of text documents
-* Various text-centric operators, e.g., keyword search, regex, dictionary-based lookups, fuzzy search, and NLP
-* Index-based query processing
-* Query engine to execute plans consisting of operators
-* GUI for easy query formulation
-* Declarative query language "TextQL" (under development)
+TextDB is a data-analysis system to support declarative and GUI-based text processing.  
 
+# Motivation and Goal
 
-Our current focus is information extraction, and the solution can be used in a broader domain.
+The motivation is based on the observation that many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  In addition, the developers can face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes.
+
+The vision of TextDB is the following:
+
+* Modularize common computation as basic operators (view them as legos);
+* Provide a GUI for developers to form a workflow plan declaratively without writing code;
+* Allow developers to debug the plan by pausing/resuming the execution, exploring and tracing intermediate results;
+* Support indexing whatever possible to improve the performance;
+* Allow packages in other languages (e.g., Python, R) to be wrapped and integrated.
+
+The goal is to free developers from low-level computation so that they can focus on their main business logic. Our current focus is information extraction, and the solution can be used in a broader domain.
+
+# Sample GUI Plan
+
+The following diagram shows a plan formulated using the TextDB GUI.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
+
+![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
+
+[Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
 For users, visit [Guide to Use TextDB ](https://github.com/TextDB/textdb/wiki/Using-TextDB).
 
@@ -23,11 +36,6 @@ For developers, visit [Guide to Develop TextDB](https://github.com/TextDB/textdb
 ![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)  
 
 [Diagram Source](https://docs.google.com/drawings/d/1s2tn6_G6gXDzK08ZwBPIZ6nni6mwLB1bpCQhZRL5X_E/edit?usp=sharing)
-
-**Sample TextDB GUI Query Plan:**<br>
-![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
-
-[Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
 **Development Tools:**<br>
 
