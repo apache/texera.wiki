@@ -1,4 +1,4 @@
-TextDB is a data-analysis system to support declarative and GUI-based text processing.  The motivation is based on the observation that many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  In addition, the developers often need to face the long running time and lack of tools to debug the program, as well as the long wait to re-run the program after making just some minor changes.
+TextDB is a data-analysis system to support declarative and GUI-based text processing.  **The motivation is based on the observation that many text analysts need to spend a significant amount of effort on low-level computation** such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  In addition, the developers can **face the long running time and lack of debugging tools**, and need to re-run the program after making just some minor changes.
 
 **Features:**
 * Disk-based storage and indexing of text documents
