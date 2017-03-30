@@ -1,4 +1,4 @@
-TextDB is a text-centric data management system to support declarative and scalable text processing, in particular, information extraction.  It can be viewed as a DBMS specifically designed for text.
+TextDB is a data-analysis system to support declarative and GUI-based text processing.  The motivation is based on the observation that many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  In addition, the developers often need to face the long running time and lack of tools to debug the program, as well as the long wait to re-run the program after making just some minor changes.
 
 **Features:**
 * Disk-based storage and indexing of text documents
@@ -7,6 +7,9 @@ TextDB is a text-centric data management system to support declarative and scala
 * Query engine to execute plans consisting of operators
 * GUI for easy query formulation
 * Declarative query language "TextQL" (under development)
+
+
+Our current focus is information extraction, and the solution can be used in a broader domain.
 
 For users, visit [Guide to Use TextDB ](https://github.com/TextDB/textdb/wiki/Using-TextDB).
 
