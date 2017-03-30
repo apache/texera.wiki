@@ -24,6 +24,8 @@ The following figure is a plan formulated using the TextDB GUI.  It consists of 
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
+Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see TextDB in action!
+
 # System Architecture
 
 ![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
