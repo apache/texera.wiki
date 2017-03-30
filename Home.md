@@ -4,9 +4,9 @@ TextDB is a data-analysis system to support declarative and GUI-based text proce
 
 # Motivation and Goal
 
-Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expression matching, dictionary-based extraction, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes.
+Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions, dictionary-based matching, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes.
 
-Our vision:
+Our goal:
 
 * Modularize common computation as basic operators (view them as legos);
 * Provide a GUI for developers to form a workflow plan declaratively without writing code;
@@ -14,7 +14,7 @@ Our vision:
 * Support indexing whatever possible to improve performance;
 * Allow other packages in various languages (e.g., Python, R) to be wrapped and integrated.
 
-The goal is to free developers from low-level computation so that they can focus on their main business logic. Our current focus is information extraction, and will broaden the scope to other domains.
+The vision is to free developers from low-level computation so that they can focus on their main business logic. Our current focus is information extraction, and will broaden the scope to other domains.
 
 # Sample GUI Plan
 
