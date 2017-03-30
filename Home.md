@@ -10,7 +10,7 @@ TextDB is a text-centric data management system to support declarative and scala
 
 For users, visit [Guide to Use TextDB ](https://github.com/TextDB/textdb/wiki/Using-TextDB).
 
-For developers, visit [Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
+For developers, visit [Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB).
 
 ![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
 
