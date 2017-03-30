@@ -33,7 +33,7 @@ Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see TextDB in ac
 [Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
 
 
-# Query Execution Flow:
+# Query Lifecycle
 
 ![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)  
 
