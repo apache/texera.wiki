@@ -19,12 +19,13 @@ Wait until the server is tarted.
 A table called `promed` is available to use. The main information is in an attribute called `content`.
 
 1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
-1. Create a Projection with attribute `_id, content`
-2. Create a RegexMatcher to find a person using regex   
+2. Create a Projection with attribute `_id, content`
+3. Create a RegexMatcher to find a person using regex   
 `\b(A|a|(an)|(An))[^,.]{0,40} ((woman)|(man))\b`  
 and attribute "content", link the Regex with KeywordSource
-3. Create a NlpExtractor to find a location, with "location" and attribute "content", connect the NlpExtractor with KeywordSource
-4. Create a Join with both inner and outer attribute "content", join type "CharacterDistance", and threshold 100, connect Join with RegexMatcher and NlpExtractor
-5. Click "View Results" and link the TupleStreamSink with Join
+4. Create a NlpExtractor to find a location, with "location" and attribute "content", connect the NlpExtractor with KeywordSource
+5. Create a Join with both inner and outer attribute "content", join type "CharacterDistance", and threshold 100, connect Join with RegexMatcher and NlpExtractor
+6. Click "View Results" and link the TupleStreamSink with Join
+7. Click "Run", wait some time to let the engine process the query (about 30 seconds, depends on your machine), then you'll see the results displayed on the webpage.
 
 ![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
