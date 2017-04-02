@@ -2,6 +2,8 @@
 
 [Video](https://github.com/TextDB/textdb/wiki/Video)
 
+[Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB)
+
 [Run TextDB GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI)
 
 [Setup Development Envionment](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
