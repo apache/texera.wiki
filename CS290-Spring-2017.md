@@ -1,38 +1,19 @@
 # CS290: Text Analytics in the Big Data Era  
-Spring 2016, Department of Computer Science, UC Irvine  
+Spring 2017, Department of Computer Science, UC Irvine  
 
 * Instructor: [Prof. Chen Li](http://chenli.ics.uci.edu/)
-* Lecture time: Mondays 4-5:30 pm, DBH 4011
-* Office Hours: Mondays 3-4 pm, DBH 2092 (Email confirmation needed)
+* Lecture time: Wednesday 3:30-5:00 pm, DBH 3011
 
 **Goal**: 
 * Gain hands-on experiences to build a system to manage large amounts of text information
 * Study research challenges related to text and data management
 * Form teams to do a group project; learn tools and skills to manage a software project.
 
-**[Poster Presentation](https://docs.google.com/presentation/d/1W9rm8EL3YgjDcXnuB8Gd5JK5Jf7Mf6zMHi8YExVu_Lo/edit?usp=drive_web)**
-
-**[System Overview](https://github.com/TextDB/textdb/wiki)**
-
-**[Email list (Google Groups)](https://groups.google.com/d/forum/textdbproject)**
-
-**[Management Sheet](https://docs.google.com/spreadsheets/d/1RFv_GUtOuvncSz7Zvcc_OyI2TH6LQwREHBPuS6Lnj6E/edit#gid=1924715222)**
-
-**[Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing)**
-
-
 Schedule
 
 |    No.    | Date           | Topics  |  Todos |
 | ------------- |:-------------:| :-----| :--------| 
-| 01      | 03/28/2016 | Introduction, [SystemT Overview](https://docs.google.com/presentation/d/15XUtm-NBCDyx_Oy9eVDYYcnyYNKGJlWyYOAJ6IyshPo/edit?usp=sharing) (by Instructor and Zuozhi) | Bid on tasks, form teams, github warmup
-| 02      | 04/04/2016 | Task assignments, [Lucene Overview] (https://docs.google.com/presentation/d/1P9HUFFW72ogqdEZf07r5Y7_gM9JK6Wu8UVgH0bGNkF0/edit?usp=sharing) (by team 1) | Lucene sample program, design phase
-| 03      | 04/11/2016 | ScanOperator (team 1), Data Store (team 1), Development environment (team 2), progress report (all teams) | Design phase, operator interface, test cases
-| 04      | 04/18/2016 | [Token-based fuzzy operator](https://docs.google.com/presentation/d/123dmjHnazpfU82TVmlT3OXfcCGlK6o0NgLUWAUGj_ns/edit#slide=id.g12b64ffe2d_0_259) (Team 5), progress report (all teams) | Operator interface, test cases
-| 05      | 04/25/2016 | [Stanford NLP] (https://docs.google.com/presentation/d/1ek18Zr0OqQ0RONj8D7W2aSGs9sz1etnf9bEnWTEA2ag/edit?usp=sharing) (Team 7), progress report (all teams) | Test cases, Implementation
-| 06      | 05/02/2016 | [Regex Matching] (https://docs.google.com/presentation/d/1F3Xboeb_azHSjWbJ2Cl36kGHpIeo_6-lI24XwXjq_hA/edit#slide=id.g12e478a39d_0_10) (Team 3), progress report (all teams) | Implementation
-| 07      | 05/09/2016 | [Fuzzy Tokenizer] (Foobar) (Team 2), progress report (all teams) | Implementation, Documentation
-| 08      | 05/16/2016 | Progress report (all teams) | Finishing Implementation, Starting Documentation
+| 01      | 04/05/2017 | Introduction, Form teams, Task assignments |
 
 
 **Course schedule:**
