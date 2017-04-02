@@ -2,6 +2,8 @@
 
 [Video](https://github.com/TextDB/textdb/wiki/Video)
 
+[CS290 Spring 2017](https://github.com/TextDB/textdb/wiki/CS290-Spring-2017)
+
 [Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB)
 
 [Run TextDB GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI)
