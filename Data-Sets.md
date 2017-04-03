@@ -21,3 +21,20 @@ Authors: Chen Li
    "zipf_score":0.019866847
 }
 ```
+
+
+
+**Prof Zhang's Chinese Data**
+
+* Uploader: Qinhua Huang
+* Data size: 150KB
+* Num of records: N/A
+* Download URL: https://drive.google.com/drive/folders/0B-xzsxV4BxGeQTdNQkRRek4xQ00?usp=sharing
+* Sample records. Records are not strictly structured. Each record roughly contains 5 sections: project title, project source, project duration, project hosts, project description.
+```
+（六）河南黄淮海平原中低产地区农业投资问题研究
+项目来源：中国农科院农业经济研究所
+起止年限：1988-1990年
+主持人：卑圣模、王蕴娴
+该项目系中国农科院农经所“七五”重点科研项目“黄淮海平原中低产地区综合治理开发与农业投资问题研究”的子课题......
+```
