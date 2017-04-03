@@ -30,7 +30,8 @@ Authors: Chen Li
 * Data size: 150KB
 * Num of records: N/A
 * Download URL: https://drive.google.com/drive/folders/0B-xzsxV4BxGeQTdNQkRRek4xQ00?usp=sharing
-* Sample records. Records are not strictly structured. Each record roughly contains 5 sections: project title, project source, project duration, project hosts, project description.
+* Sample records. Records are not strictly structured.  
+Each record roughly contains 5 sections: project title, project source, project duration, project hosts, project description.
 ```
 （六）河南黄淮海平原中低产地区农业投资问题研究
 项目来源：中国农科院农业经济研究所
