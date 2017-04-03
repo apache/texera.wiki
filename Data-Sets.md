@@ -7,7 +7,7 @@ Authors: Chen Li
  * Number of records: 100K docs, 1M docs
  * Download URL: https://drive.google.com/drive/u/0/folders/0Bxp0qxtbSGxYd0s3NXZPQTJtUkE
  * Sample records.  
-Each line is one separate record in JSON format, a sample record is as following:  
+Each line is one separate record in JSON format. A sample record is as following:  
 ```
 {  
    "pmid":"19866847",
@@ -29,7 +29,7 @@ Each line is one separate record in JSON format, a sample record is as following
 * Number of records: 10K tweets, 200K tweets
 * Download URL: https://drive.google.com/drive/folders/0Bxp0qxtbSGxYVWlENVVOTzA3QUE?usp=sharing
 * Sample records:  
-Each line is one tweet and its information in JSON format, a sample record is as following:
+Each line is one tweet and its information in JSON format. A sample record is as following:
 ```
 {
     "created_at": "Tue Nov 17 21:33:18 +0000 2015",
@@ -131,8 +131,8 @@ Each line is one tweet and its information in JSON format, a sample record is as
 * Data size: 150KB
 * Num of records: N/A
 * Download URL: https://drive.google.com/drive/folders/0B-xzsxV4BxGeQTdNQkRRek4xQ00?usp=sharing
-* Sample records. Records are not strictly structured.  
-Each record roughly contains 5 sections: project title, project source, project duration, project hosts, project description.
+* Sample records: 
+Records are not strictly structured. Each record roughly contains 5 sections: project title, project source, project duration, project hosts, project description. A sample record is as following:
 ```
 （六）河南黄淮海平原中低产地区农业投资问题研究
 项目来源：中国农科院农业经济研究所
