@@ -125,7 +125,7 @@ Each line is one tweet and its information in JSON format. A sample record is as
 ```
 
 
-### Prof Zhang's Chinese Data
+### Proposal Data (in Chinese)
 
 * Uploader: Qinhua Huang
 * Data size: 150KB
