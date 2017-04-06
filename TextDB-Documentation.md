@@ -29,3 +29,7 @@
 
 [Performance Test in Summer, 2016](https://github.com/TextDB/textdb/wiki/Performance-Tests)
 
+## Docker Instructions
+
+* Docker Usage, Download and Updating Instructions - (wiki)[https://github.com/TextDB/textdb/wiki/Docker-Image-of-TextDB]
+
