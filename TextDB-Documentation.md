@@ -31,5 +31,5 @@
 
 ## Docker Instructions
 
-* Docker Usage, Download and Updating Instructions - (wiki)[https://github.com/TextDB/textdb/wiki/Docker-Image-of-TextDB]
+* Docker Usage, Download and Updating Instructions - [wiki](https://github.com/TextDB/textdb/wiki/Docker-Image-of-TextDB)
 
