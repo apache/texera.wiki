@@ -13,7 +13,7 @@ Schedule
 
 |    No.    | Date           | Topics  |  Todos |
 | ------------- |:-------------:| :-----| :--------| 
-| 01      | 04/05/2017 | [Running GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI), [Use cases](https://github.com/TextDB/textdb/wiki/Data-Sets), [Task assignments](https://docs.google.com/spreadsheets/d/1kTUK-T_2w5J53YJACxj1WNN7Pc43BF-4q3Rczrv9yA4/edit#gid=803748785) |
+| 01      | 04/05/2017 | [Running GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI), [Use cases](https://github.com/TextDB/textdb/wiki/Data-Sets), [Task assignments](https://docs.google.com/spreadsheets/d/1kTUK-T_2w5J53YJACxj1WNN7Pc43BF-4q3Rczrv9yA4/edit#gid=803748785) | Make GUI work on your data; [Initial Design Google Doc linked on github issue](https://github.com/TextDB/textdb/issues) |
 
 
 **Prerequisites:**
