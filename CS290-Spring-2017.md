@@ -14,6 +14,7 @@ Schedule
 |    No.    | Date           | Topics  |  Todos |
 | ------------- |:-------------:| :-----| :--------| 
 | 01      | 04/05/2017 | [Running GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI), [Use cases](https://github.com/TextDB/textdb/wiki/Data-Sets), [Task assignments](https://docs.google.com/spreadsheets/d/1kTUK-T_2w5J53YJACxj1WNN7Pc43BF-4q3Rczrv9yA4/edit#gid=803748785) | Make GUI work on your data; [Initial Design Google Doc linked on github issue](https://github.com/TextDB/textdb/issues) |
+| 03      | 04/17/2017 | Status update | (1) SmartGui team: implement the autocomplete using the new GUI in the branch of `zuozhi-demo-base`; (2) Medline team: implement the new file-based dictionary using the new engine (already in master); implement a PDF2Text operator; implement a regex operator using earlier labeled entities; (3) Twitter team: implement a NlpSentenceSplitter operator; (4) LegalDoc team: implement a regex operator using earlier labeled entities; (5) ProposalReport team: implement an operator to write results to an Excel file. |
 
 
 **Prerequisites:**
