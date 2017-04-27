@@ -23,11 +23,12 @@ The browser should automatically open with the GUI.
 #### Example of a simple keyword search
 A table called `promed` is available to use. The main information is in an attribute called `content`.
 
-1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
-2. Click "View Results" and link the TupleStreamSink with Join
+1. Drag the `KeywordSource` operator and edit properties with keyword "zika", attribute "content", lucene analyzer and matching type with default values, table name `promed`, and a span list name, for example `zika results`.
+2. Drag the `Result` operator and link `KeywordSource` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
 
-![screen shot 2017-04-01 at 11 41 59 pm](https://cloud.githubusercontent.com/assets/12578068/24584988/d0d25dca-1734-11e7-8dbf-dee26a774816.png)
+![screen shot 2017-04-27 at 4 22 38 pm](https://cloud.githubusercontent.com/assets/12578068/25508281/cf466c68-2b65-11e7-8b9d-aa02522b379b.png)
+
 
 
 #### Example of extracting zika information
