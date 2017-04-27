@@ -14,7 +14,8 @@ If it's your first time, it will take a relatively long time to download package
 Wait until the server is tarted.
 6. To open the GUI, go to `textdb-angular-gui` folder:
 `cd ../textdb-angular-gui`
-7. Start the angular front end using the following command:  
+7. Start the angular front end using the following command:   
+([install npm if you haven't done so](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment#install-nodejs-and-npm))
 `npm install`, then  
 `npm start`  
 The browser should automatically open with the GUI.
