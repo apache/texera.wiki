@@ -24,6 +24,10 @@ If you are not familiar with Git and Github, you can look at [this guide](http:/
 
 We primarily use Git in command line, but you are also welcome to install a Git client, such as [Github Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/)
 
+## Install Node.js and npm
+To use the new GUI written in Angular JS, you need to install Node.js and npm.  
+https://docs.npmjs.com/getting-started/installing-node
+
 # Setup TextDB
 
 ## Clone TextDB using Git
