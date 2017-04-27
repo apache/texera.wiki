@@ -12,10 +12,9 @@ If it's your first time, it will take a relatively long time to download package
 5. Start the TextDB Web Server using the following command:   
 `java -jar ../textdb-web/target/textdb-web-1.0-SNAPSHOT.jar server ../textdb-web/sample-config.yml`  
 Wait until the server is tarted.
-6. To open the GUI, go to `textdb-angular-gui` folder:
-`cd ../textdb-angular-gui`
+6. Open a new tab in the terminal, go to the `textdb-angular-gui` folder.
 7. Start the angular front end using the following command:   
-[you need to install npm if you haven't done so](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment#install-nodejs-and-npm)  
+you need to [install npm](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
 `npm install`, then  
 `npm start`  
 The browser should automatically open with the GUI.
