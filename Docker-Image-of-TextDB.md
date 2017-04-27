@@ -20,7 +20,7 @@ In order to download and run the TextDB Docker container, follow these steps.
   * Ubuntu - Follow Step 2 on this [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
 2. List the images present on your computer by executing the command `docker images` on your command line. If TextDB is listed on the list as `textdb/textdb` skip the next step.
 3. If it is not present in the list when executing the above command, then execute the command `docker pull textdb/textdb`. This should take some time but you will see a progress indicator throughout. 
-4. Once the image has been pulled, run the Docker container for TextDB by executing the command `docker run textdb/textdb`. Once this is done you will have a TextDB instance running locally.
+4. Once the image has been pulled, run the Docker container for TextDB by executing the command `docker run -p 8080:8080 textdb/textdb`. Once this is done you will have a TextDB instance running locally.
 
 ## Pushing Updated Images
 
