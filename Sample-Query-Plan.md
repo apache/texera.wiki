@@ -6,14 +6,18 @@ A table called `twitter` is available to use. The main information (tweets) is i
  - attribute: `text`, 
  - table name: `twitter`,
  - a span list name: `climate change results` or whatever name you prefer;
-
-Click **save**.
+ - Click **save**.
 
 2. Drag the `View Results` operator, click **save** on the sidebar. Then link `KeywordSource` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
 
 ### Example of a simple sentiment analysis
-1. Drag the `Source: Scan` operator and edit properties with: tableName `twitter`. Click **save**.
-2. Drag the `Sentiment Analysis` operator and edit properties with: attribute: `text`, and result attribute that you are free to specify, for example: `sentiment`. Click **save**. Then link `ScanSource` with `NlpSentiment`.
-3. Drag the `View Results` operator, click **save** on the sidebar. Then link `NlpSentiment` with `View Results`. 
+1. Reload the page;
+1. Drag the `Source: Scan` operator and edit properties with: `tableName` = `twitter`. Click **save**.
+2. Drag the `Sentiment Analysis` operator and edit properties with: 
+ - attribute: `text`, 
+ - result attribute: `sentiment` or whatever you prefer 
+ - click **save**. 
+ - link `ScanSource` with `NlpSentiment`.
+3. Drag the `View Results` operator, click **save** on the sidebar, then link `NlpSentiment` with `View Results`. 
 
