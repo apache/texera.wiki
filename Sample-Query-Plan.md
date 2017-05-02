@@ -1,7 +1,14 @@
 A table called `twitter` is available to use. The main information (tweets) is in an attribute called `text`.
 
 #### Example of a simple keyword search
-1. Drag the `Source: Keyword` operator and edit properties with: keyword "climate change", attribute "text", table name `twitter`, and a span list name that you are free to specify, for example: `climate change results`. Click **save**.
+1. Drag the `Source: Keyword` operator and edit properties with: 
+ - keyword "climate change", 
+ - attribute "text", 
+ - table name `twitter`,
+ - a span list name: `climate change results` or whatever name you prefer;
+
+Click **save**.
+
 2. Drag the `View Results` operator, click **save** on the sidebar. Then link `KeywordSource` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
 
