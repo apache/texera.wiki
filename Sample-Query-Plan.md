@@ -8,8 +8,9 @@ A table called `twitter` is available to use. The main information (tweets) is i
  - a span list name: `climate change results` or whatever name you prefer;
  - Click **save**.
 
-2. Drag the `View Results` operator, click **save** on the sidebar. Then link `KeywordSource` with `View Results`. 
-3. Click "Run", you'll see the results displayed on the webpage
+2. Drag the `View Results` operator, click **save** on the sidebar. 
+3. Link `KeywordSource` with `View Results` by clicking the `Output1` of `KeywordSource` first, then click the dashed-line on `Input1` of `View Results`.
+4. Click "Run", you'll see the results displayed on the webpage
 
 ### Example of a simple sentiment analysis
 1. Reload the page;
