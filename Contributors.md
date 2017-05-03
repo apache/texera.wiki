@@ -12,8 +12,8 @@
 | Henry Chen | Hui Zhang | Jinggang Diao | Jun Ma |
 | ![Keshab Sharma](https://docs.google.com/drawings/d/1tSuvzmBCsJUCuODVU1t3issjPYTV-Vdt8UaWf-gwbzo/pub?w=400&h=400) | ![Qinhua Huang](https://docs.google.com/drawings/d/1E7_qk56ODzYsTgeZA0cjku5mhOsVhElvOF-d5f4gNSI/pub?w=400&h=400) | ![Raj Kollimarla](https://docs.google.com/drawings/d/1D7sktTrCTQNFvA_58tXw2aQVNbw9Udr6bDN1uLiJkIo/pub?w=400&h=400) | ![Seungmok Lee](https://docs.google.com/drawings/d/1OPC_Z6gZYQp0XmINL-yrKlBYYAQEC_i15XdThPudCnc/pub?w=400&h=400) |
 | Keshab Sharma | Qinhua Huang | Raj Kollimarla | Seungmok Lee |
-| ![Sindhuri Ramanarayan](https://docs.google.com/drawings/d/11DgRQrdN30zEEEkgniBNdfdu4bjf7ALSbfe0rROqqBE/pub?w=400&h=400) | ![Vinya Bagade](https://docs.google.com/drawings/d/1fP4Sj8i9DGruqtS3stNRx-NraauhZ2OmSlSGI7x84VM/pub?w=400&h=400) | ![Yashaswini Amaresh](https://docs.google.com/drawings/d/1WuWD5DBK02tqLiBCH49B19jBvwShFgWMZDeM06-8rk8/pub?w=400&h=400) | ![Zijia Ke](https://docs.google.com/drawings/d/1qhovSliMSRTP5Bq-6nwD37S-o7ik8jWBk68oISmu62g/pub?w=400&h=400) |
-| Sindhuri Ramanarayan | Vinya Bagade | Yashaswini Amaresh | Zijia Ke |
+| ![Sindhuri Ramanarayan](https://docs.google.com/drawings/d/11DgRQrdN30zEEEkgniBNdfdu4bjf7ALSbfe0rROqqBE/pub?w=400&h=400) | ![Vinay Bagade](https://docs.google.com/drawings/d/1fP4Sj8i9DGruqtS3stNRx-NraauhZ2OmSlSGI7x84VM/pub?w=400&h=400) | ![Yashaswini Amaresh](https://docs.google.com/drawings/d/1WuWD5DBK02tqLiBCH49B19jBvwShFgWMZDeM06-8rk8/pub?w=400&h=400) | ![Zijia Ke](https://docs.google.com/drawings/d/1qhovSliMSRTP5Bq-6nwD37S-o7ik8jWBk68oISmu62g/pub?w=400&h=400) |
+| Sindhuri Ramanarayan | Vinay Bagade | Yashaswini Amaresh | Zijia Ke |
 
 
 # Past
