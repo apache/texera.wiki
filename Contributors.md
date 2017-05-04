@@ -1,4 +1,4 @@
-# Project Lead:
+# Project Lead
 ![Chen Li](https://docs.google.com/drawings/d/1PIQwRDWhX66nWYO1hAGn7DA3T5KnARz5S-FKeiJzHvs/pub?w=200&h=200)  
 [Chen Li](https://github.com/chenlica)  
 
