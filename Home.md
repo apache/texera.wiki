@@ -12,7 +12,8 @@ Our goal:
 * Provide a GUI for developers to form a workflow plan declaratively without writing code;
 * Allow developers to debug the plan by pausing/resuming its execution, exploring and tracing intermediate results;
 * Support indexing whatever possible to improve performance;
-* Allow other packages in various languages (e.g., Python, R) to be wrapped and integrated.
+* Allow other packages in various languages (e.g., Python, R) to be wrapped and integrated;
+* Support text analytics as a Web-based service.
 
 The vision is to free developers from low-level computation so that they can focus on their main business logic. Our current focus is information extraction, and will broaden the scope to other domains.
 
