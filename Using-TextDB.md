@@ -1,1 +1,0 @@
-User guide is under development.
