@@ -5,6 +5,7 @@
 # Talks:
 
 * (6/5/2017) [Prof. Chen Li's Presentation at UC Riverside, June 5, 2017](https://docs.google.com/presentation/d/1PSfPgPIv5uXKCCMRokmwkOX_HTK59X_2yQ8eR-Vmk9s/edit?usp=sharing)
+* (5/19/2017) [ISG Seminar by Chen Li, Jianfeng Jia, and Zuozhi Wang, May 19, 2017](https://docs.google.com/presentation/d/1MhUG--KTY77d_JuZ7bpEiHdjLGoPixEGhNELz0xhYIE/edit?usp=sharing)
 * (9/20/2016) [Prof. Chen Li's Presentation at Northeastern University, China, September 20, 2016](https://drive.google.com/file/d/0B_b7l2bhyZTuWS15Qk80dTMxdXM/view?usp=sharing)
 * (8/25/2016) [Zuozhi Wang's Presentation at UCI CALIT2 SURF-IoT Final Symposium, August 25, 2016, on extracting Zika virus case reports using TextDB](https://drive.google.com/open?id=14OPXRjZYqH3G-3iwmeoaqVs9KR4QrOjPOTSWPq3Sp9Y)
 * (8/2/2016) [Prof. Chen Li's Talk at a UCI CALIT2 SURF-IoT Seminar, August 2, 2016, on using TextDB to analyze Zika data](https://docs.google.com/presentation/d/1Kt8eFyuVRt_VnOpXdW-HQkpRzc4Qhxnm6x4EpvmF4X0/edit#slide=id.p)
