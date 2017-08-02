@@ -1,6 +1,6 @@
 [Overview](https://github.com/TextDB/textdb/wiki)
 
-[Video](https://github.com/TextDB/textdb/wiki/Video)
+[Videos](https://github.com/TextDB/textdb/wiki/Video)
 
 [Pubs, Talks, and Courses](https://github.com/TextDB/textdb/wiki/Pubs,-Talks,-and-Courses)
 
