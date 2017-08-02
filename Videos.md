@@ -1,5 +1,5 @@
 Introduction to TextDB version 2.0 
-
+[![TextDB Demo Video](http://img.youtube.com/vi/EJ49YKV2S_M/maxresdefault.jpg)](https://www.youtube.com/watch?v=67RY2S0pE-o)
 
 Introduction to TextDB version 1.0 
 [![TextDB Demo Video](http://img.youtube.com/vi/EJ49YKV2S_M/maxresdefault.jpg)](https://youtu.be/Gc-tF5dx3Z4)
