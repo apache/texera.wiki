@@ -1,6 +1,6 @@
 # Synopsis
 
-TextDB is a data-analysis system to support declarative and GUI-based text processing.  
+Texera is a data-analysis system to support declarative and GUI-based text processing.  
 
 # Motivation and Goal
 
@@ -17,17 +17,17 @@ The vision is to free developers from low-level computation so that they can foc
 
 # Sample GUI Plan
 
-The following figure is a plan formulated using the TextDB GUI.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
+The following figure is a plan formulated using the Texera GUI.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
 
-![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
+![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
-Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see TextDB in action!
+Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see Texera in action!
 
 # System Architecture
 
-![TextDB architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
+![Texera architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
 
 [Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
 
@@ -40,8 +40,8 @@ Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see TextDB in ac
 
 # Getting Started
 
-* For users, visit [Guide to Use TextDB](https://github.com/TextDB/textdb/wiki/Using-TextDB).
-* For developers, visit [Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB).
+* For users, visit [Guide to Use Texera](https://github.com/TextDB/textdb/wiki/Using-TextDB).
+* For developers, visit [Guide to Develop Texera](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB).
 
 # Development Tools
 
@@ -49,3 +49,7 @@ Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see TextDB in ac
 * Lucene: <a href="http://lucene.apache.org/"><img src="http://lucene.apache.org/images/lucene_logo_green_300.png" alt="Lucene" height="30"/></a>
 * Maven: <a href="https://maven.apache.org/"><img src="https://maven.apache.org/images/maven-logo-black-on-white.png" alt="Maven" height="30" /></a>
 * Yourkit: <a href="http://www.yourkit.com"><img src="https://www.yourkit.com/images/yklogo.png" alt="Yourkit" height="30"/></a>
+
+# Miscellaneous
+
+Texera is formally known as TextDB. The name is changed on August 28, 2017.
