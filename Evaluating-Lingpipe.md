@@ -9,8 +9,8 @@ LingPipe is a tool kit for processing text using computational linguistics.  It 
 
 The JAR is available for download at http://alias-i.com/lingpipe/web/download.html.
 
-LingPipe uses statistically trained models to do extraction for a given query. One trained model can only focus on one kind of extraction. We wrote an example program to use Lingpipe to extract information from a sample data set of MEDLINE abstracts using an English genes model trained for Named-entity recognition. This example can be found in the TextDB code under the folder (subject to change) 
-`textdb/textdb/textdb-sandbox/src/main/java/edu/uci/ics/textdb/sandbox/lingpipeexample/LingpipeExample.java`
+LingPipe uses statistically trained models to do extraction for a given query. One trained model can only focus on one kind of extraction. We wrote an example program to use Lingpipe to extract information from a sample data set of MEDLINE abstracts using an English genes model trained for Named-entity recognition. This example can be found in the Texera code under the folder (subject to change) 
+`texera/texera/texera-sandbox/src/main/java/edu/uci/ics/texera/sandbox/lingpipeexample/LingpipeExample.java`
 
 This model can only recognize the names of genes, so it tags every chunk from the dataset as GENE. The following is the output:
 
