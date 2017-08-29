@@ -1,20 +1,20 @@
-## Building and Running TextDB Web GUI
+## Building and Running Texera Web GUI
 
-1. If you don't have TextDB repository on your computer, you can follow [this setup guide](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment) to install TextDB.  
-Or if you already have Git, you can do `git clone https://github.com/TextDB/textdb.git`.  
-2. Change to the root of the textdb maven folder (the folder contains textdb sub projects and pom.xml):   
-`cd textdb/textdb/` 
-3. Run the build command for TextDB:   
+1. If you don't have Texera repository on your computer, you can follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install Texera.  
+Or if you already have Git, you can do `git clone https://github.com/Texera/texera.git`.  
+2. Change to the root of the texera maven folder (the folder contains texera sub projects and pom.xml):   
+`cd texera/texera/` 
+3. Run the build command for Texera:   
 `mvn clean install -DskipTests`  
 If it's your first time, it will take a relatively long time to download packages.
-4. Change to the textdb-web module:   
-`cd textdb-web/`
-5. Start the TextDB Web Server using the following command:   
-`java -jar ../textdb-web/target/textdb-web-1.0-SNAPSHOT.jar server ../textdb-web/sample-config.yml`  
+4. Change to the texera-web module:   
+`cd texera-web/`
+5. Start the Texera Web Server using the following command:   
+`java -jar ../texera-web/target/texera-web-1.0-SNAPSHOT.jar server ../texera-web/sample-config.yml`  
 Wait until the server is tarted.
-6. Open a new tab in the terminal, go to the `textdb-angular-gui` folder.
+6. Open a new tab in the terminal, go to the `texera-angular-gui` folder.
 7. Start the angular front end using the following command:   
-you need to [install npm](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
+you need to [install npm](https://github.com/Texera/texera/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
 `npm install`, then  
 `npm start`  
 The browser should automatically open with the GUI.
@@ -43,4 +43,4 @@ and attribute "content", link the Regex with KeywordSource
 6. Click "View Results" and link the TupleStreamSink with Join
 7. Click "Run", wait some time to let the engine process the query (about 30 seconds, depends on your machine), then you'll see the results displayed on the webpage.
 
-![TextDB GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
+![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
