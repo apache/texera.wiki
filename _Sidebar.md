@@ -1,19 +1,19 @@
-[Overview](https://github.com/TextDB/textdb/wiki)
+[Overview](https://github.com/Texera/texera/wiki)
 
-[Videos](https://github.com/TextDB/textdb/wiki/Videos)
+[Videos](https://github.com/Texera/texera/wiki/Videos)
 
-[Pubs, Talks, and Courses](https://github.com/TextDB/textdb/wiki/Pubs,-Talks,-and-Courses)
+[Pubs, Talks, and Courses](https://github.com/Texera/texera/wiki/Pubs,-Talks,-and-Courses)
 
-[CS290 Spring 2017](https://github.com/TextDB/textdb/wiki/CS290-Spring-2017)
+[CS290 Spring 2017](https://github.com/Texera/texera/wiki/CS290-Spring-2017)
 
-[Guide to Develop TextDB](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB)
+[Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-to-Develop-Texera)
 
-[Run TextDB GUI](https://github.com/TextDB/textdb/wiki/Running-TextDB-GUI)
+[Run Texera GUI](https://github.com/Texera/texera/wiki/Running-Texera-GUI)
 
-[Setup Development Environment](https://github.com/TextDB/textdb/wiki/Setup-Development-Environment)
+[Setup Development Environment](https://github.com/Texera/texera/wiki/Setup-Development-Environment)
 
-[Development Documentation](https://github.com/TextDB/textdb/wiki/TextDB-Documentation)
+[Development Documentation](https://github.com/Texera/texera/wiki/Texera-Documentation)
 
-[Evaluation of Other Systems](https://github.com/TextDB/textdb/wiki/Evaluation-of-Other-Systems)
+[Evaluation of Other Systems](https://github.com/Texera/texera/wiki/Evaluation-of-Other-Systems)
 
-[Contributors](https://github.com/TextDB/textdb/wiki/Contributors)
+[Contributors](https://github.com/Texera/texera/wiki/Contributors)
