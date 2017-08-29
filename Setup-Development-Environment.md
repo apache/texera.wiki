@@ -5,7 +5,7 @@ Reviewer(s): [Shiladitya Sen](http://www.github.com/shiladityasen) (shiladitya.s
 
 # Install packages
 ## Install Java
-TextDB requires Java 1.8. If you are not familiar with Java or you are not sure which Java version you have on your machine, please follow this [Java 8 Installation Guide](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) to install the latest version of Java.
+Texera requires Java 1.8. If you are not familiar with Java or you are not sure which Java version you have on your machine, please follow this [Java 8 Installation Guide](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) to install the latest version of Java.
 
 ## Install an IDE
 An IDE is necessary for Java development. You can choose to [install Eclipse](https://www.eclipse.org/downloads/eclipse-packages/?show_instructions=TRUE) or [install IntelliJ](https://www.jetbrains.com/help/idea/2017.1/installing-and-launching.html), both are good choices. Be sure to install the latest version.
@@ -28,19 +28,19 @@ We primarily use Git in command line, but you are also welcome to install a Git 
 To use the new GUI written in Angular JS, you need to install Node.js and npm.  
 https://docs.npmjs.com/getting-started/installing-node
 
-# Setup TextDB
+# Setup Texera
 
-## Clone TextDB using Git
-1. In command line, go to a directory where you want to put TextDB into. 
-2. Clone TextDB's code from GitHub using `git clone https://github.com/TextDB/textdb.git`
+## Clone Texera using Git
+1. In command line, go to a directory where you want to put Texera into. 
+2. Clone Texera's code from GitHub using `git clone https://github.com/Texera/texera.git`
 
 ## Import Maven Project in Eclipse
-After cloning TextDB from github, you can import it as an Eclipse project.
+After cloning Texera from github, you can import it as an Eclipse project.
 
 1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
 2. Select **Maven -> Existing Maven Projects** (be sure to choose this, NOT java project, NOT git project).
 ![Eclipse Maven Window](https://docs.google.com/drawings/d/11ayMD9vbKqxT698B4qzAA2vYfLbbHyLtjD9Q-q71aE0/pub?w=688&h=729)
-3. In the next window choose the path of the repository (textdb folder you just cloned) in the RootDirectory field.
+3. In the next window choose the path of the repository (texera folder you just cloned) in the RootDirectory field.
 ![Eclipse Maven Window 2](https://docs.google.com/drawings/d/1LlkgHdGq1p2vVfZ85YBzGE_kmSZIi4TQ0ayv9cFOsYY/pub?w=728&h=719)
 4. Click finish to import the projects.
 5. Wait for Maven to download all the dependencies and build the project. It may take a long time for the first time.
