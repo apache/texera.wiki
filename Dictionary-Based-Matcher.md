@@ -11,11 +11,11 @@ The purpose of the Dictionary Matcher is to enable users to perform multiple phr
 As of 5/25/2016: COMPLETED
 
 ## Modules
-`edu.uci.ics.textdb.dataflow.dictionarymatcher`
+`edu.uci.ics.texera.dataflow.dictionarymatcher`
 
-`edu.uci.ics.textdb.dataflow.common`
+`edu.uci.ics.texera.dataflow.common`
 
-`edu.uci.ics.textdb.dataflow.keywordmatch`
+`edu.uci.ics.texera.dataflow.keywordmatch`
 
 ## Related Issues
 [Issue #90] (Team -1) - Add Keyword based and Phrase Based Dictionary Matcher
