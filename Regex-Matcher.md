@@ -13,13 +13,13 @@ As of 6/14/2016: **FINISHED**
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.regexmatch
+edu.uci.ics.texera.dataflow.regexmatch
 com.google.re2j
 ```
 
 ## Related Issues
 
-https://github.com/TextDB/textdb/issues/30 and https://github.com/TextDB/textdb/issues/99
+https://github.com/Texera/texera/issues/30 and https://github.com/Texera/texera/issues/99
 
 ## Description
 
@@ -58,6 +58,6 @@ Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 
 
 ## TODOs
 
-* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/TextDB/textdb/pull/127 **FINISHED**
+* Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/Texera/texera/pull/127 **FINISHED**
 * Use token position information to generate a more selective query to reduce the number of candidate documents.
 

@@ -1,4 +1,4 @@
-This document describes the properties for each operator in TextDB. It serves as the communication API of the operators and query plans between `TextDB-GUI` and `TextDB-Web`.
+This document describes the properties for each operator in Texera. It serves as the communication API of the operators and query plans between `Texera-GUI` and `Texera-Web`.
 
 Author: Zuozhi Wang, Kishore Narendran
 

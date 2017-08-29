@@ -1,4 +1,4 @@
-This page provides a few sample workflows that helps you get started with using TextDB GUI.
+This page provides a few sample workflows that helps you get started with using Texera GUI.
 
 ### Example of a simple keyword search
 A table called `twitter` is available to use. The main information (tweet) is in the `text` attribute.

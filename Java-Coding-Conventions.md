@@ -1,6 +1,6 @@
 Author: Zuozhi Wang
 
-This document specifies the coding conventions in TextDB project.
+This document specifies the coding conventions in Texera project.
 
 1. Use **spaces** instead of tabs. Configure your IDE or text editor to use 4 spaces instead of tabs.  
 [In Eclipse](http://stackoverflow.com/questions/407929/how-do-i-change-eclipse-to-use-spaces-instead-of-tabs)  

@@ -13,12 +13,12 @@ As of 8/29/2016: **FINISHED**
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.projection
+edu.uci.ics.texera.dataflow.projection
 ```
 
 ## Related Issues and Pull Requests
 
-https://github.com/TextDB/textdb/pull/209
+https://github.com/Texera/texera/pull/209
 
 
 

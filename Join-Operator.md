@@ -8,11 +8,11 @@ As of 9/25/2016: **COMPLETED**
 
 ## Modules
 ```java
-edu.uci.ics.textdb.dataflow.common
-edu.uci.ics.textdb.dataflow.join
+edu.uci.ics.texera.dataflow.common
+edu.uci.ics.texera.dataflow.join
 ```
 ## Related Issues
-https://github.com/TextDB/textdb/issues/111
+https://github.com/Texera/texera/issues/111
 
 ## Description
 Join Operator performs the join of a certain field of the results of two other operators passed to it based on constraints specified in a join predicate. The field to join upon and the constraints to be satisfied are specified using `JoinPredicate`. The `getNextTuple()` method is used to get the next result of the operator.

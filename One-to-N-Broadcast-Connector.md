@@ -13,7 +13,7 @@ As of 8/29/2016: **TO BE REVIEWED**
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.connector
+edu.uci.ics.texera.dataflow.connector
 ```
 
 ## Related Issues and Pull Requests

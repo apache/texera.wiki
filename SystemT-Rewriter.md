@@ -1,6 +1,6 @@
 **Authors:** Qing Tang (qingt AT uci dot edu), Jinggang Diao (diaojinggang AT gmail dot edu), Flavio Bayer (flaviorbayer AT gmail dot edu).
 
-Status: As of July 2, 2016, this task was not completed due to the complexity of the SystemT language and our limited amount of time. We will do a separate task to translate a SystemT query to a TextDB plan.
+Status: As of July 2, 2016, this task was not completed due to the complexity of the SystemT language and our limited amount of time. We will do a separate task to translate a SystemT query to a Texera plan.
 
 **Progress:**
 
@@ -36,7 +36,7 @@ _Union List: [DateUnion, (, DateUnion, (]     <= This part is under consideratio
 ============================================================================================================================
 [SystemT](http://researcher.watson.ibm.com/researcher/view_group.php?id=1264) is a software package developed by IBM to support powerful information extraction.
 
-The purpose of this task is to write a parser for the SystemT language so that we can translate a SystemT query to a query that can be answered efficiently by our TextDB system that utilize its available indexing and query-processing capabilities.
+The purpose of this task is to write a parser for the SystemT language so that we can translate a SystemT query to a query that can be answered efficiently by our Texera system that utilize its available indexing and query-processing capabilities.
 
 **Resources:** 
 

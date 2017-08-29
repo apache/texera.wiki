@@ -14,16 +14,16 @@ As of 12/16/2016: **FINISHED**
 ## Modules
 
 ```
-edu.uci.ics.textdb.planstore
+edu.uci.ics.texera.planstore
 ```
 
 ## Related Issues
 
-https://github.com/TextDB/textdb/issues/256
+https://github.com/Texera/texera/issues/256
 
 ## Description
 
-A table called `plan` is used in this module. The table has three attributes; `name`, `description`, and `planJson`, all of which are self-explanatory except `planJson`. The `planJson` attribute is the logical plan stored as a JSON string. This is how the `textdb-web` module receives query plans. The description for how this JSON should look can be found in [this wiki page](https://github.com/TextDB/textdb/wiki/Operator-property-specification). This module deals with managing plan records and storing the Query Plans as JSON strings. 
+A table called `plan` is used in this module. The table has three attributes; `name`, `description`, and `planJson`, all of which are self-explanatory except `planJson`. The `planJson` attribute is the logical plan stored as a JSON string. This is how the `texera-web` module receives query plans. The description for how this JSON should look can be found in [this wiki page](https://github.com/Texera/texera/wiki/Operator-property-specification). This module deals with managing plan records and storing the Query Plans as JSON strings. 
 
 Set of public methods in this module is as follows.
 * void getInstance() : get the singleton instance of a plan store.
@@ -37,7 +37,7 @@ Set of public methods in this module is as follows.
 * void updatePlan(String planName, String logicalPlanJson) : update the logical plan JSON string of a plan by the given name.
 * void updatePlan(String planName, String description, String logicalPlanJson) : update both the plan object and the description of a plan by the given name
 
-## TextDB Web API endpoints
+## Texera Web API endpoints
 
 | HTTP Method | URL | Description |
 | ----------- | --- | ----------- |
@@ -49,4 +49,4 @@ Set of public methods in this module is as follows.
 
 ## TODOs
 
-* Integrate this module with `textdb-gui`.
+* Integrate this module with `texera-gui`.

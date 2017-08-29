@@ -4,8 +4,8 @@ Reviewed by: Chen Li
 
 ##Example Code
 
-* `sandbox/src/main/java/edu/uci/ics/textdb/sandbox/OpenNLPexample`
-* https://github.com/TextDB/textdb/pull/308
+* `sandbox/src/main/java/edu/uci/ics/texera/sandbox/OpenNLPexample`
+* https://github.com/Texera/texera/pull/308
 
 ##Introduction
 

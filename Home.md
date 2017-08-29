@@ -23,7 +23,7 @@ The following figure is a plan formulated using the Texera GUI.  It consists of 
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
-Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see Texera in action!
+Check a [video](https://github.com/Texera/texera/wiki/Video) to see Texera in action!
 
 # System Architecture
 
@@ -40,8 +40,8 @@ Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see Texera in ac
 
 # Getting Started
 
-* For users, visit [Guide to Use Texera](https://github.com/TextDB/textdb/wiki/Using-TextDB).
-* For developers, visit [Guide to Develop Texera](https://github.com/TextDB/textdb/wiki/Guide-to-Develop-TextDB).
+* For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Using-Texera).
+* For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-to-Develop-Texera).
 
 # Development Tools
 
@@ -52,4 +52,4 @@ Check a [video](https://github.com/TextDB/textdb/wiki/Video) to see Texera in ac
 
 # Miscellaneous
 
-Texera is formally known as TextDB. The name is changed on August 28, 2017.
+Texera is formally known as Texera. The name is changed on August 28, 2017.

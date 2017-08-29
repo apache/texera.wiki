@@ -12,9 +12,9 @@ Spring 2016, Department of Computer Science, UC Irvine
 
 **[Poster Presentation](https://docs.google.com/presentation/d/1W9rm8EL3YgjDcXnuB8Gd5JK5Jf7Mf6zMHi8YExVu_Lo/edit?usp=drive_web)**
 
-**[System Overview](https://github.com/TextDB/textdb/wiki)**
+**[System Overview](https://github.com/Texera/texera/wiki)**
 
-**[Email list (Google Groups)](https://groups.google.com/d/forum/textdbproject)**
+**[Email list (Google Groups)](https://groups.google.com/d/forum/texeraproject)**
 
 **[Management Sheet](https://docs.google.com/spreadsheets/d/1RFv_GUtOuvncSz7Zvcc_OyI2TH6LQwREHBPuS6Lnj6E/edit#gid=1924715222)**
 
@@ -68,7 +68,7 @@ Schedule
 * Support fuzzy search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Support regex search with gram index (using [Lucene](https://github.com/apache/lucene-solr/tree/master/lucene))
 * Develop a query processor
-* Write a parser and translator from a SystemT query to a TextDB query
+* Write a parser and translator from a SystemT query to a Texera query
 * (Optional) Design a declarative query language TextSQL and write a parser
 * (Optional) Include an embedded DB ([Derby](https://db.apache.org/derby/)) and store query results
 
@@ -92,9 +92,9 @@ Schedule
 * Write high-quality code.
 * Do high-quality peer reviews.
 * Write good documentations using github wiki. Each wiki page has authors and reviewers with email address.
-* Drawing diagrams: Use Google Drawings. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "textdbproject AT gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/textdb/wiki/Design-and-Architecture).
+* Drawing diagrams: Use Google Drawings. Add diagram source files to [Google Drive](https://drive.google.com/folderview?id=0B_b7l2bhyZTuNzN1UlM2WjRiZlE&usp=sharing) and change the ownership to "texeraproject AT gmail.com".  Add authors to each diagram, and include the source file link on the wiki.  Here is an [example](https://github.com/chenlica/texera/wiki/Design-and-Architecture).
 * Use the "sandbox/" folder on git for your only experiments.  Use the format of "[firstname]-[lastname]" (all lower case) for the name of your folder under "sandbox/".
-* Use [Github Issues](https://github.com/chenlica/textdb/issues) to manage tasks and bugs.
+* Use [Github Issues](https://github.com/chenlica/texera/issues) to manage tasks and bugs.
 
 # Project Lead:
 ![Chen Li](https://docs.google.com/drawings/d/1PIQwRDWhX66nWYO1hAGn7DA3T5KnARz5S-FKeiJzHvs/pub?w=200&h=200)  

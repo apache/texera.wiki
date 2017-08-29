@@ -10,17 +10,17 @@ As of 6/13/2016: **FINISHED**
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.nlpextractor
+edu.uci.ics.texera.dataflow.nlpextractor
 ```
 
 ## Related Issues
-https://github.com/TextDB/textdb/issues/33
+https://github.com/Texera/texera/issues/33
 
 ##Stanford NLP package
 
 Stanford NLP is a set of natural language analysis tools written in Java, which annotate raw human language tokens and output forms of words, their part of speech (whether they are names of companies, people, location, etc.). The package includes a POS tagger, a syntactic parser, and a named entity recognizer. Its analyses provide the foundational building blocks for higher-level and domain-specific text-understanding applications. 
 
-The purpose of this project is to implement Stanford NLP as an extractor in TextDB. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
+The purpose of this project is to implement Stanford NLP as an extractor in Texera. We allow users to specify the NLP constant including 7 Named Entity classes and 4 types of Part of Speech entity: Number, Location, Person, Organization, Money, Percent, Date, Time, Adjective, Adverb, Noun, Verb.
 
 * Common usage of Stanford NLP package:
 

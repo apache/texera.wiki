@@ -10,7 +10,7 @@ As of 5/23/2016: ["COMPLETED" OR "IN PROGRESS"]
 ## Modules
 
 ```
-edu.uci.ics.textdb.dataflow.nlpextrator
+edu.uci.ics.texera.dataflow.nlpextrator
 ...
 ```
 

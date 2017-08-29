@@ -11,13 +11,13 @@ As of 5/30/2016: **COMPLETED**
 
 ### Modules:
 ```
-edu.uci.ics.textdb.dataflow.common
-edu.uci.ics.textdb.dataflow.keywordmatch
+edu.uci.ics.texera.dataflow.common
+edu.uci.ics.texera.dataflow.keywordmatch
 ```
 
 ### Related Issues:
 
-https://github.com/TextDB/textdb/issues/31
+https://github.com/Texera/texera/issues/31
 
 ### Description
 Keyword Operator performs *Keyword Search* and *Phrase Search*. It implements an iterator-based design, and the `getNextTuple()` function should be used to get the next result.

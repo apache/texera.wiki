@@ -1,2 +1,2 @@
 
-Moved to **[System Overview](https://github.com/TextDB/textdb/wiki)**
+Moved to **[System Overview](https://github.com/Texera/texera/wiki)**

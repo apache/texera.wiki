@@ -77,7 +77,7 @@ alchemyapi = AlchemyAPI()
 
 ## Features Provided
 
-Here we only include information about the function used in the pull request https://github.com/TextDB/textdb/pull/269 .
+Here we only include information about the function used in the pull request https://github.com/Texera/texera/pull/269 .
 More functions can be found here: http://www.ibm.com/watson/developercloud/doc/alchemylanguage/
 
 **Concepts** - They identify concepts with which the input text is associated, based on other concepts and entities that are present in that text. Concept-related API functions understand how concepts relate, and can identify concepts that are not directly referenced in the text. For example, if an article mentions CERN and the Higgs boson, the Concepts API functions will identify Large Hadron Collider as a concept, even if that term is not mentioned explicitly in the page. Concept tagging enables higher-level analysis of input content than just basic keyword identification.
