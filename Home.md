@@ -1,6 +1,6 @@
 # Synopsis
 
-Texera is a data-analysis system to support declarative and GUI-based text processing.  
+Texera is a system to support cloud-based text analytics using declarative and GUI-based workflows.  
 
 # Motivation and Goal
 
