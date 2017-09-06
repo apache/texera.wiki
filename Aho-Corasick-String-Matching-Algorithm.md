@@ -8,8 +8,12 @@ Given all the dictionary entries as the input, Dictionary Matcher firstly prepro
 The automaton starts with a prefix trie of all the words to be matched. 
 ![](http://www.geeksforgeeks.org/wp-content/uploads/aho-corasick1.png)    
 
-Then three main functions including success transactions, failure transactions and output matching words for each trie node will be set up using BFS traversal on the trie:    
-The success transactions follows the edges of the trie to find the next continuous trie node.    
-The failure transactions set up links between failed string matches to the nodes on other branches which share the longest common prefix.     
+Then three main functions including success transactions, failure transactions and output matching words for each trie node will be set up using bread first search traversal on the trie:    
+The success transactions follows the edges in the trie to find the children of current trie node.    
+The failure transactions set up links between failed string matches and the nodes on other branches which share the longest common suffix.     
 The output list stores all the words ending at current node and its failure node.
-![](http://www.geeksforgeeks.org/wp-content/uploads/aho-corasick2.png)
+![](http://www.geeksforgeeks.org/wp-content/uploads/aho-corasick2.png)        
+
+When executing on the input text, the algorithm traverse the graph by firstly following the success transactions to the child node, if it doesn't exist, then following the failure transactions to its proper suffix node.        
+ 
+When the algorithm reaches a node with a non-empty output keyword list, it outputs all the matched dictionary entires that ends at current character position in the input text.
