@@ -23,7 +23,7 @@ The following figure is a plan formulated using the Texera GUI.  It consists of 
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
-Check a [video](https://github.com/Texera/texera/wiki/Videos) to see Texera in action!
+Check [videos](https://github.com/Texera/texera/wiki/Videos) to see Texera in action!
 
 # System Architecture
 
