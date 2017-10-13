@@ -20,5 +20,5 @@ updated color of first version [PR #366](https://github.com/Texera/texera/pull/3
 
 ### 11/28/2016: 
 first version in plain JS [PR #301](https://github.com/Texera/texera/pull/301)
-![11/28/2016](https://cloud.githubusercontent.com/assets/18473185/20681410/59743476-b558-11e6-94a7-37ea883fd3a7.png***
+![11/28/2016](https://cloud.githubusercontent.com/assets/18473185/20681410/59743476-b558-11e6-94a7-37ea883fd3a7.png
 )
