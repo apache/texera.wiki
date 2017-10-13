@@ -1,5 +1,5 @@
 5/30/2017 initial autocomplete feature [PR #505](https://github.com/Texera/texera/pull/505)
-[5/30/2017](https://cloud.githubusercontent.com/assets/5235579/26606669/a40d9cf0-4547-11e7-89b4-5a356553a1d6.png)
+![5/30/2017](https://cloud.githubusercontent.com/assets/5235579/26606669/a40d9cf0-4547-11e7-89b4-5a356553a1d6.png)
 
 5/7/2017 updated color of second version [PR #481](https://github.com/Texera/texera/pull/481)
 ![5/7/2017](https://cloud.githubusercontent.com/assets/12578068/25729791/90951104-30ec-11e7-9273-439d0131e665.png)
