@@ -9,4 +9,4 @@ Evaluated systems:
 * [LingPipe](https://github.com/Texera/texera/wiki/Evaluating-Lingpipe)
 * [SystemT](https://github.com/Texera/texera/wiki/SystemT-Report)
 * [OpenNLP](https://github.com/Texera/texera/wiki/Evaluating-OpenNLP)
-* [RapidMiner] (https://github.com/Texera/texera/wiki/RapidMiner)
+* [RapidMiner](https://github.com/Texera/texera/wiki/RapidMiner)
