@@ -2,18 +2,18 @@
 
 Texera is a system to support cloud-based text analytics using declarative and GUI-based workflows.  
 
-# Motivation and Goal
+# Motivation
 
-Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions, dictionary-based matching, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes.
+ * Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions, dictionary-based matching, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes. 
+ * At the same time, cloud-based services and technologies have emerged and advanced significantly in the past decade.   
 
-Our goal:
+# Goals
 
+* Provide text analytics as cloud services so users do not need to download software and do periodic updates and patches. Plus sharing becomes much easier;
 * Modularize common computation as basic operators (view them as legos);
-* Provide a GUI for developers to form a workflow plan declaratively without writing code;
-* Support text analytics as a Web-based service.
-* Support indexing whatever possible to improve performance;
+* Provide a browser-based GUI for developers to form a workflow plan declaratively without writing code;
 
-The vision is to free developers from low-level computation so that they can focus on their main business logic. Our current focus is information extraction.
+Our current focus is text extraction.
 
 # Sample GUI Plan
 
