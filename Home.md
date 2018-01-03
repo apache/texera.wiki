@@ -12,8 +12,8 @@ Texera is a system to support cloud-based text analytics using declarative and G
 * Provide text analytics as cloud services so users do not need to download software and do periodic updates and patches. Plus sharing becomes much easier;
 * Modularize common computation as basic operators (view them as legos);
 * Provide a browser-based GUI for developers to form a workflow plan declaratively without writing code;
-
-Our current focus is text extraction.
+* Enable advanced functionalities to analyze text using the interface.
+* Our current focus is text extraction.
 
 # Sample GUI Plan
 
