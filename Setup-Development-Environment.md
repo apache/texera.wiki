@@ -32,7 +32,9 @@ https://docs.npmjs.com/getting-started/installing-node
 
 ## Clone Texera using Git
 1. In command line, go to a directory where you want to put Texera into. 
-2. Clone Texera's code from GitHub using `git clone https://github.com/Texera/texera.git`
+2. Clone Texera's code from GitHub using 
+
+`git clone https://github.com/Texera/texera.git`
 
 ## Import Maven Project in Eclipse
 After cloning Texera from github, you can import it as an Eclipse project.
