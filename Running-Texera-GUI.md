@@ -10,7 +10,7 @@ If it's your first time, it will take a relatively long time to download package
 4. Change to the texera-web module:   
 `cd web/`
 5. Start the Texera Web Server using the following command:   
-`java -jar ../web/target/web-1.0.jar server ../web/sample-config.yml`  
+`java -jar ../web/target/web-0.1.0.jar server ../web/sample-config.yml`  
 Wait until the server is tarted.
 6. Open a new tab in the terminal, go to the `gui` folder.
 7. Start the angular front end using the following command:   
