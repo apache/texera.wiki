@@ -8,11 +8,11 @@ Or if you already have Git, you can do `git clone https://github.com/Texera/texe
 `mvn clean install -DskipTests`  
 If it's your first time, it will take a relatively long time to download packages.
 4. Change to the texera-web module:   
-`cd texera-web/`
+`cd web/`
 5. Start the Texera Web Server using the following command:   
-`java -jar ../texera-web/target/texera-web-1.0-SNAPSHOT.jar server ../texera-web/sample-config.yml`  
+`java -jar ../web/target/texera-web-1.0-SNAPSHOT.jar server ../web/sample-config.yml`  
 Wait until the server is tarted.
-6. Open a new tab in the terminal, go to the `texera-angular-gui` folder.
+6. Open a new tab in the terminal, go to the `gui` folder.
 7. Start the angular front end using the following command:   
 you need to [install npm](https://github.com/Texera/texera/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
 `npm install`, then  
