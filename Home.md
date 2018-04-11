@@ -52,4 +52,4 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 
 # Miscellaneous
 
-Texera is formally known as Texera. The name is changed on August 28, 2017.
+Texera is formally known as "TextDB" (before August 28, 2017).
