@@ -10,6 +10,7 @@
 * (8/25/2016) [Zuozhi Wang's Presentation at UCI CALIT2 SURF-IoT Final Symposium, August 25, 2016, on extracting Zika virus case reports using Texera](https://drive.google.com/open?id=14OPXRjZYqH3G-3iwmeoaqVs9KR4QrOjPOTSWPq3Sp9Y)
 * (8/2/2016) [Prof. Chen Li's Talk at a UCI CALIT2 SURF-IoT Seminar, August 2, 2016, on using Texera to analyze Zika data](https://docs.google.com/presentation/d/1Kt8eFyuVRt_VnOpXdW-HQkpRzc4Qhxnm6x4EpvmF4X0/edit#slide=id.p)
 * (7/21/2016) [Prof. Chen Li's Talk at IBM Almaden, July 21, 2016](https://docs.google.com/presentation/d/1hidPB6ubWjfVe_wYolDz22etyNz8zQXxYhPicRtTpVo/edit#slide=id.p)
+* (5/11/2018) [Prof. Chen Li organized the SoCal Social Analytics Workshop](https://sites.google.com/view/socalsocial2018/home)
 
 # Courses:
 * (Spring, 2017) [CS290: "Text Analytics in the Big Data Era", Spring 2017, UC Irvine](https://github.com/Texera/texera/wiki/CS290-Spring-2017)
