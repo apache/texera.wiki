@@ -31,6 +31,8 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 
 [Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
 
+[Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit)
+
 
 # Query Lifecycle
 
