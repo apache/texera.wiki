@@ -1,6 +1,6 @@
 # Synopsis
 
-Texera is a system to support text analytics using declarative workflows, Its mission is to support text analytics as a Web-based service.
+Texera is a system to support text analytics as a Web-based service by using declarative GUI-based workflows. 
 
 # Motivation
 
