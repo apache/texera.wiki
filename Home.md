@@ -18,7 +18,7 @@ Texera is a system to support text analytics as a Web-based service by using dec
 
 # Sample Workflow Plan
 
-The following figure is a plan formulated using the Texera GUI in a Web browser.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
+The following is a workflow formulated using the Texera GUI in a Web browser.  It consists of a workflow of basic operators, such as keyword search, sentiment analysis, and NLP.
 
 ![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
 
