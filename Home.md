@@ -1,11 +1,11 @@
 # Synopsis
 
-Texera is a system to support cloud-based text analytics using declarative and GUI-based workflows.  
+Texera is a system to support text analytics using declarative workflows, Its mission is to support text analytics as a Web-based service.
 
 # Motivation
 
  * Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions, dictionary-based matching, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes. 
- * At the same time, cloud-based services and technologies have emerged and advanced significantly in the past decade.   
+ * At the same time, cloud-based services and technologies have emerged and advanced significantly in the past decade. 
 
 # Goals
 
@@ -13,17 +13,18 @@ Texera is a system to support cloud-based text analytics using declarative and G
 * Modularize common computation as basic operators (view them as legos);
 * Provide a browser-based GUI for developers to form a workflow plan declaratively without writing code;
 * Enable advanced functionalities to analyze text using the interface.
-* Our current focus is text extraction.
+* Allow non-IT people to do text anlytics.
+* Increase productivity of text analytics.
 
-# Sample GUI Plan
+# Sample Workflow Plan
 
-The following figure is a plan formulated using the Texera GUI.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
+The following figure is a plan formulated using the Texera GUI in a Web browser.  It consists of a workflow of basic operators, such as keyword search, regex, NLP, and join, to extract Zika-related information from a collection of news articles.
 
 ![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
-Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in action!
+Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in action!  (Texera was formally known as "TextDB" before August 28, 2017.)
 
 # System Architecture
 
@@ -48,7 +49,3 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 * Lucene: <a href="http://lucene.apache.org/"><img src="http://lucene.apache.org/images/lucene_logo_green_300.png" alt="Lucene" height="30"/></a>
 * Maven: <a href="https://maven.apache.org/"><img src="https://maven.apache.org/images/maven-logo-black-on-white.png" alt="Maven" height="30" /></a>
 * [Yourkit](https://www.yourkit.com/): <a href="http://www.yourkit.com"><img src="https://www.yourkit.com/images/yklogo.png" alt="Yourkit" height="30"/></a>
-
-# Miscellaneous
-
-Texera is formally known as "TextDB" (before August 28, 2017).
