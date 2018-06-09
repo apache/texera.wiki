@@ -4,6 +4,15 @@
 
 # Talks:
 
+* (5/13/2017) Prof. Li presented Texera at a seminar at the [https://sites.google.com/view/socalsocial2018/home SoCal Social Analytics Workshop] at UCI. The team also presented a demo and a poster at the event.
+* (4/13/2017) Prof. Li presented Texera at a seminar at the University of Utah in Salt Lake City;
+* (9/20/2017) Prof. Li presented Texera at a seminar at Amazon in Seattle;
+* (9/11/2017) Prof. Li presented Texera at a seminar at Children's Hospital of Orange County (CHOC);
+* (9/77/2017) Prof. Li presented Texera at a seminar at MSR in Seattle;
+* (8/3/2017) Prof. Li presented Texera at a UCI Calit2 seminar;
+* (7/13/2017), Prof. Li presented Texera at a seminar at Google in the bay area;
+* (7/12/2017), Prof. Li presented Texera at a seminar at Teradata in the bay area;
+* (7/11/2017), Prof. Li presented Texera at a seminar at Huawei in the bay area;
 * (6/5/2017) [Prof. Chen Li's Presentation at UC Riverside, June 5, 2017](https://docs.google.com/presentation/d/1PSfPgPIv5uXKCCMRokmwkOX_HTK59X_2yQ8eR-Vmk9s/edit?usp=sharing)
 * (5/19/2017) [ISG Seminar by Chen Li, Jianfeng Jia, and Zuozhi Wang, May 19, 2017](https://docs.google.com/presentation/d/1MhUG--KTY77d_JuZ7bpEiHdjLGoPixEGhNELz0xhYIE/edit?usp=sharing)
 * (9/20/2016) [Prof. Chen Li's Presentation at Northeastern University, China, September 20, 2016](https://drive.google.com/file/d/0B_b7l2bhyZTuWS15Qk80dTMxdXM/view?usp=sharing)
