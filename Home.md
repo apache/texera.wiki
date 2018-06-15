@@ -50,4 +50,4 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 
 # Acknowledgements
 
-This project is supported by the [http://www.nsf.gov/ National Science Foundation] under the grant III 1745673.
+This project is supported by the [National Science Foundation](http://www.nsf.gov/) under the grant III 1745673.
