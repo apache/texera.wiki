@@ -11,8 +11,8 @@ If it's your first time, it will take a relatively long time to download package
 `cd web/`
 5. Start the Texera Web Server using the following command:   
 `java -jar ../web/target/web-0.1.0.jar server ../web/sample-config.yml`  
-Wait until the server is tarted.
-If you want to run server in debug mode, use `java -Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8587,server=y,suspend=n -jar target/web-0.1.0.jar server sample-config.yml`
+Wait until the server is started.     
+(If you want to run server in debug mode, use `java -Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8587,server=y,suspend=n -jar target/web-0.1.0.jar server sample-config.yml`)
 6. Open a new tab in the terminal, go to the `gui` folder.
 7. Start the angular front end using the following command:   
 you need to [install npm](https://github.com/Texera/texera/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
