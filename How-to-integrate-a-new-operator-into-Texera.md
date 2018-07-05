@@ -14,4 +14,5 @@ Here we only talk about operator that does operation on retrieved data from sour
 4. This class should have a `open` method, which sets our inputSchema to be the inputOperator's ourputSchema and transforms our inputSchema into appropriate outputSchema. Then method `open` sets the cursor to `OPENED`.
 5. This class should have a `getNextTuple` method, which calls `getNextTuple` of the inputOperator to get data from previous step; does operation on this data; adds generated field to the end if necessary; and returns the tuple.
 6. This class should have a `close` method to set the cursor to `CLOSED`.
+7. This class should have a `transformToOutputSchema` method, which takes inputSchema, modifies it, and returns the outputSchema.
 ## What to do on frontend
