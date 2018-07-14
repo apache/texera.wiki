@@ -16,4 +16,6 @@
 
 [Evaluation of Other Systems](https://github.com/Texera/texera/wiki/Evaluation-of-Other-Systems)
 
+[Interesting and Important reads](https://github.com/Texera/texera/wiki/Interesting-and-Important-reads)
+
 [Contributors](https://github.com/Texera/texera/wiki/Contributors)
