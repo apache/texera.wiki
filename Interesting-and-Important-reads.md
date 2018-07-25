@@ -10,3 +10,7 @@
 * [Testing RxJS Code with Marble Diagrams](https://github.com/ReactiveX/rxjs/blob/master/doc/marble-testing.md)
 * [RxJS Marble Testing: RTFM](https://blog.angularindepth.com/rxjs-marble-testing-rtfm-a9a6cd3db758)
 * [Tasks, microtasks, queues, schedules](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/)
+
+#### Actor Model
+* [Channel 9 video with Carl Hewitt](https://channel9.msdn.com/Shows/Going+Deep/Hewitt-Meijer-and-Szyperski-The-Actor-Model-everything-you-wanted-to-know-but-were-afraid-to-ask)
+* [Actor model paper by Carl](https://arxiv.org/ftp/arxiv/papers/1008/1008.1459.pdf)
