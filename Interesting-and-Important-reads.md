@@ -14,3 +14,9 @@
 #### Actor Model
 * [Channel 9 video with Carl Hewitt](https://channel9.msdn.com/Shows/Going+Deep/Hewitt-Meijer-and-Szyperski-The-Actor-Model-everything-you-wanted-to-know-but-were-afraid-to-ask)
 * [Actor model paper by Carl](https://arxiv.org/ftp/arxiv/papers/1008/1008.1459.pdf)
+
+#### C# and asynchronous programming in .NET
+* [Ways of starting threads in dotnet](https://www.markheath.net/post/starting-threads-in-dotnet)
+* [Best practices in C# async programming](https://msdn.microsoft.com/en-us/magazine/jj991977.aspx)
+* [Async programming with async and await](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/)
+* [Why is Synchronization Context not in ASP.NET core](https://blog.stephencleary.com/2017/03/aspnetcore-synchronization-context.html)
