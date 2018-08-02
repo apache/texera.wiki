@@ -16,7 +16,8 @@
 * [Actor model paper by Carl](https://arxiv.org/ftp/arxiv/papers/1008/1008.1459.pdf)
 
 #### C# and asynchronous programming in .NET
-* [Ways of starting threads in dotnet](https://www.markheath.net/post/starting-threads-in-dotnet)
-* [Best practices in C# async programming](https://msdn.microsoft.com/en-us/magazine/jj991977.aspx)
 * [Async programming with async and await](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/)
+* [Ways of starting threads in dotnet](https://www.markheath.net/post/starting-threads-in-dotnet)
+* [There is no thread by Stephen Cleary](https://blog.stephencleary.com/2013/11/there-is-no-thread.html)
+* [Best practices in C# async programming](https://msdn.microsoft.com/en-us/magazine/jj991977.aspx)
 * [Why is Synchronization Context not in ASP.NET core](https://blog.stephencleary.com/2017/03/aspnetcore-synchronization-context.html)
