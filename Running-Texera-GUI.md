@@ -19,6 +19,7 @@ Wait until the server is started.
 
 #### For Texera GUI Developers
 When developing the Texera GUI, we need to frequently change the code and run the GUI. Manually run `ng build --prod` every time would be troublesome. 
+
 Angular provides a convenient command `ng serve` to actively detect the changes and automatically reload the webpage every time you save the changes. `ng serve` will be the primary way to do GUI development. The development webpage for `ng serve` is `localhost:4200`.
 
 ## Using Texera GUI to run a workflow
