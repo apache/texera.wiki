@@ -25,8 +25,12 @@ If you are not familiar with Git and Github, you can look at [this guide](http:/
 We primarily use Git in command line, but you are also welcome to install a Git client, such as [Github Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/)
 
 ## Install Node.js and npm
-To use the new GUI written in Angular JS, you need to install Node.js and npm.  
+To use the new GUI written in Angular, you need to install Node.js and npm. Install the latest stable version of NodeJS (Node 8 as of 8/2018).
 https://docs.npmjs.com/getting-started/installing-node
+
+## Install Angular CLI
+After you install NodeJS and npm, you need to install Angular CLI to build and run the new GUI. Install the latest version.
+https://cli.angular.io/
 
 # Setup Texera
 
@@ -36,7 +40,7 @@ https://docs.npmjs.com/getting-started/installing-node
 
 `git clone https://github.com/Texera/texera.git`
 
-## Import Maven Project in Eclipse
+## For backend and engine: Import Maven Project in Eclipse
 After cloning Texera from github, you can import it as an Eclipse project.
 
 1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
@@ -47,4 +51,6 @@ After cloning Texera from github, you can import it as an Eclipse project.
 4. Click finish to import the projects.
 5. Wait for Maven to download all the dependencies and build the project. It may take a long time for the first time.
 
+## For frontend:
+We use VSCode for GUI Development. Install VSCode, then open the GUI folder in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
 
