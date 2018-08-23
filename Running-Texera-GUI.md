@@ -1,9 +1,8 @@
 ## Building and Running Texera Web GUI
 
-1. If you don't have Texera repository on your computer, you can follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install Texera.  
-Or if you already have Git, you can do `git clone https://github.com/Texera/texera.git`.  
-2. Change to the root of the texera maven folder (the folder contains texera sub projects and pom.xml):   
-`cd texera/texera/` 
+1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
+2. `cd` to the root of the texer folder (the folder contains texera sub projects and pom.xml):   
+`cd texera/core/` 
 3. Run the build command for Texera:   
 `mvn clean install -DskipTests`  
 If it's your first time, it will take a relatively long time to download packages.
@@ -13,12 +12,15 @@ If it's your first time, it will take a relatively long time to download package
 `java -jar ../web/target/web-0.1.0.jar server ../web/sample-config.yml`  
 Wait until the server is started.     
 (If you want to run server in debug mode, use `java -Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8587,server=y,suspend=n -jar target/web-0.1.0.jar server sample-config.yml` and use your IDE to connect to debug process at 8587.)
-6. Open a new tab in the terminal, go to the `new-gui` folder. (For the old gui, go to the `gui` folder instead.)
-7. Start the angular front end using the following command:   
-you need to [install npm](https://github.com/Texera/texera/wiki/Setup-Development-Environment#install-nodejs-and-npm) if you haven't done so.
-`npm install`, then  
-`npm start`  
-The browser should automatically open with the GUI.
+6. Open a new tab in the terminal, go to the `new-gui` folder.
+7. You should already have NodeJS, npm, and Angular CLI installed. First do `npm install`, this will also take relatively long time. Then do `ng build --prod`.
+8. Now open `localhost:8080` and you should be able to see the Texera Webpage.
+
+
+## For Texera GUI Developers
+ When developing the Texera GUI, we need to frequently change the code and run the GUI. Manually run `ng build --prod` every time would be troublesome. 
+Angular provides a convenient command `ng serve` to actively detect the changes and automatically reload the webpage every time you save the changes. `ng serve` will be the primary way to do GUI development. The development webpage for `ng serve` is `localhost:4200`.
+
 
 
 #### Example of a simple keyword search
@@ -29,7 +31,6 @@ A table called `promed` is available to use. The main information is in an attri
 3. Click "Run", you'll see the results displayed on the webpage
 
 ![screen shot 2017-04-27 at 4 22 38 pm](https://cloud.githubusercontent.com/assets/12578068/25508281/cf466c68-2b65-11e7-8b9d-aa02522b379b.png)
-
 
 
 #### Example of extracting zika information
@@ -45,3 +46,4 @@ and attribute "content", link the Regex with KeywordSource
 7. Click "Run", wait some time to let the engine process the query (about 30 seconds, depends on your machine), then you'll see the results displayed on the webpage.
 
 ![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
+
