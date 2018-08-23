@@ -18,7 +18,7 @@ If you are using mac, you can [install Homebrew](https://brew.sh/) first, and th
 If you are using Ubuntu, you can do `apt-get install maven`.
 
 ## Install Git
-We use Git and Github as our version control tool. Follow this [Git Installation Guide]. Again if you are using Mac, you can use Homebrew and do `brew install git`.  
+We use Git and Github as our version control tool. Install Git to your machine. Again if you are using Mac, you can use Homebrew and do `brew install git`.  
 
 If you are not familiar with Git and Github, you can look at [this guide](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) to learn them.  
 
