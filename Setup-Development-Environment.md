@@ -40,7 +40,12 @@ https://cli.angular.io/
 
 `git clone https://github.com/Texera/texera.git`
 
-## For backend and engine: Import Maven Project in Eclipse
+
+## Setup Frontend Development Environment: Use VSCode
+We use VSCode for GUI Development. Install VSCode, then open the GUI folder in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
+
+
+## Setup Backend Development: Import Maven Project in Eclipse
 After cloning Texera from github, you can import it as an Eclipse project.
 
 1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
@@ -50,7 +55,4 @@ After cloning Texera from github, you can import it as an Eclipse project.
 ![Eclipse Maven Window 2](https://docs.google.com/drawings/d/1LlkgHdGq1p2vVfZ85YBzGE_kmSZIi4TQ0ayv9cFOsYY/pub?w=728&h=719)
 4. Click finish to import the projects.
 5. Wait for Maven to download all the dependencies and build the project. It may take a long time for the first time.
-
-## For frontend:
-We use VSCode for GUI Development. Install VSCode, then open the GUI folder in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
 
