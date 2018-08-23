@@ -22,7 +22,7 @@ We use Git and Github as our version control tool. Install Git to your machine. 
 
 If you are not familiar with Git and Github, you can look at [this guide](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) to learn them.  
 
-We primarily use Git in command line, but you are also welcome to install a Git client, such as [Github Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/)
+We primarily use Git in command line. Optionally, there are also desktop applications for Git such as [Github Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/).
 
 ## Install Node.js and npm
 To use the new GUI written in Angular, you need to install Node.js and npm. Install the latest stable version of NodeJS (Node 8 as of 8/2018).
