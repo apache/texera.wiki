@@ -1,11 +1,14 @@
 # Synopsis
 
-Texera is a system to support text analytics as a Web-based service by using declarative GUI-based workflows. 
+Texera is a system to support big text analytics as a Web-based service by using declarative GUI-based interactive workflows. 
 
 # Motivation
 
- * Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions, dictionary-based matching, and natural language processing (NLP).  They can also face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes. 
- * At the same time, cloud-based services and technologies have emerged and advanced significantly in the past decade. 
+ * Many text analysts need to spend a significant amount of effort on low-level computation such as keyword search, regular expressions and dictionary-based matching.  and natural language processing (NLP). There are new ML and NLP algorithms and packages available for text analysis, resulting in a higher demand
+for analysts to use these techniques in their domain. These tasks are especially tough for non-IT community due to their lack of IT background, limited programming skills, and no knowledge to set up and maintain a computing infrastructure for large-scale text analytics. 
+
+* The available workflow based analysis systems are not scalable. They are mostly softwares that run on a single machine and their architecture doesn't support huge data. Also, the existing systems support little or no interaction during the execution of the workflow. They face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes. 
+ * Cloud-based services and technologies have emerged and advanced significantly in the past decade. Emerging browser-based techniques including Javascript and its libraries such as Angular and JQuery make it possible to develop powerful browser-based interfaces, which also benefit from high-speed networks.
 
 # Goals
 
@@ -13,6 +16,8 @@ Texera is a system to support text analytics as a Web-based service by using dec
 * Provide a browser-based GUI for developers to form a workflow plan declaratively without writing code;
 * Allow non-IT people to do text anlytics.
 * Increase productivity of text analytics.
+* Support huge volumes of data efficiently.
+* Allow users to interact with the workflow, pause/resume and debug it during the execution.
 
 # Sample Workflow Plan
 
@@ -26,9 +31,9 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 
 # System Architecture
 
-![Texera architecture](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/pub?h=450)
+![Texera architecture](https://docs.google.com/drawings/d/e/2PACX-1vRMo8Tpft38snh5KhQ62P1_7lD_W-3o1pk7xp3RoAEtNmt5k9ang7DxsDvrB0FZAhIlvn8IumMGDmR_/pub?w=576&h=768)
 
-[Diagram Source](https://docs.google.com/drawings/d/1XeI8x10F5a37YXakTjCh5TyGwO_qqF67tGCipl_25-U/edit?usp=sharing)
+[Diagram Source](https://docs.google.com/drawings/d/1laR-zKGGUScnqFXGAZyaP-7A_SHlfunMLyjKon59XX8/edit?usp=sharing)
 
 # Query Lifecycle
 
