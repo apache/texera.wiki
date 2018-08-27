@@ -35,12 +35,6 @@ Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in
 
 [Diagram Source](https://docs.google.com/drawings/d/1laR-zKGGUScnqFXGAZyaP-7A_SHlfunMLyjKon59XX8/edit?usp=sharing)
 
-# Query Lifecycle
-
-![Query Execution Flow](https://docs.google.com/drawings/d/e/2PACX-1vSyBYv8el98ngXZZZO-XOy5De_l7hTaZ8rriktMVYReql7TYuktDbmmUGFp-SbqaYu3K68TAKy4_met/pub?w=493&h=517)  
-
-[Diagram Source](https://docs.google.com/drawings/d/1s2tn6_G6gXDzK08ZwBPIZ6nni6mwLB1bpCQhZRL5X_E/edit?usp=sharing)
-
 # Getting Started
 
 * For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Using-Texera).
