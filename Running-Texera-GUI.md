@@ -2,19 +2,10 @@
 
 1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
 2. `cd` to the root of the texer folder (the folder contains texera sub projects and pom.xml):   
-`cd texera/core/` 
-3. Run the build command for Texera:   
-`mvn clean install -DskipTests`  
-If it's your first time, it will take a relatively long time to download packages.
-4. Change to the texera-web module:   
-`cd web/`
-5. Start the Texera Web Server using the following command:   
-`java -jar ../web/target/web-0.1.0.jar server ../web/sample-config.yml`  
-Wait until the server is started.     
-(If you want to run server in debug mode, use `java -Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8587,server=y,suspend=n -jar target/web-0.1.0.jar server sample-config.yml` and use your IDE to connect to debug process at 8587.)
-6. Open a new tab in the terminal, go to the `new-gui` folder.
-7. You should already have NodeJS, npm, and Angular CLI installed. First do `npm install`, this will also take relatively long time. Then do `ng build --prod`.
-8. Now open `localhost:8080` and you should be able to see the Texera Webpage.
+`cd texera/core/`
+3. run `./scripts/build.sh` to build the frontend and backend code. It will take  a relatively long time to download packages for the first time.
+4. run `./scripts/server.sh` to start the Texera Web Server, wait until the server is started.
+5. Now open `localhost:8080` and you should be able to see the Texera Webpage.
 
 
 #### For Texera GUI Developers
