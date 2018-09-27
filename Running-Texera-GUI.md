@@ -9,7 +9,7 @@
 4. For Windows Users:
   - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
   - go to the `gui` folder `cd gui`, then run `npm install`, then run `npm run compile` These steps will build the frontend code.
-  - go back to the `core` folder `cd ..`. then run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` This will start the Texera Web Server
+  - go back to the `core` folder `cd ..` then run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` This will start the Texera Web Server
 5. Now open `localhost:8080` in your browser and you should be able to see the Texera Webpage.
 
 
