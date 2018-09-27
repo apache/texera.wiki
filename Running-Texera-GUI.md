@@ -3,8 +3,13 @@
 1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
 2. `cd` to the root of the texer folder (the folder contains texera sub projects and pom.xml):   
 `cd texera/core/`
-3. run `./scripts/build.sh` to build the frontend and backend code. It will take  a relatively long time to download packages for the first time.
-4. run `./scripts/server.sh` to start the Texera Web Server, wait until the server is started.
+3. For Mac/Linux Users:
+  - run `./scripts/build.sh` This will build the frontend and backend code. It will take a relatively long time to download packages for the first time.
+  - run `./scripts/server.sh` This will start the Texera Web Server. Wait until the server is started.
+4. For Windows Users:
+  - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
+  - go to the `gui` folder `cd gui`, then run `npm install`, then run `npm run compile` These steps would build the frontend code.
+  - go back to the `core` folder `cd ..`. then run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` This will start the Texera Web Server
 5. Now open `localhost:8080` and you should be able to see the Texera Webpage.
 
 
