@@ -1,7 +1,7 @@
 ## Building and Running Texera Web GUI
 
 1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
-2. `cd` to the root of the texer folder (the folder contains texera sub projects and pom.xml):   
+2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
 `cd texera/core/`
 3. For Mac/Linux Users:
   - run `./scripts/build.sh` This will build the frontend and backend code. It will take a relatively long time to download packages for the first time.
