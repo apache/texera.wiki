@@ -1,3 +1,5 @@
+**Author: Yinan Zhou**
+
 # Introduction:
   If you are new to Texera Front-End Development team or have little front-end experience using angular framework (version 6), this read intends to provide you with a simple guide of how to get started.
 
@@ -44,4 +46,3 @@ useful tips that you should know how:
 # Unit testing:
 Don’t worry about unit testing at the beginning. Finish the feature first and then write unit tests for it.
 
-Author: Yinan Zhou
