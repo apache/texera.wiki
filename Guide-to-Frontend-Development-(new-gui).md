@@ -45,4 +45,3 @@ useful tips that you should know how:
 
 # Unit testing:
 Don’t worry about unit testing at the beginning. Finish the feature first and then write unit tests for it.
-
