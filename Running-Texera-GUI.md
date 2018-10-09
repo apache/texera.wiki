@@ -1,4 +1,4 @@
-## Building and Running Texera Web GUI
+## Building and Running New Texera Web GUI
 
 #### Instructions for the new GUI (Recommended):
 
@@ -9,20 +9,6 @@
 4. go to the `new-gui` folder by typing `cd new-gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng serve` to run the front-end server. These steps will build the front-end code.
 5. open another terminal / CMD and navigate to the texera folder `cd texera/core/`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
 6. Now open `localhost:4200` in your browser and you should be able to see the new Texera Webpage.
-
-#### Instructions for the OLD GUI (not recommended):
-
-1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
-2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
-`cd texera/core/`
-3. For Mac/Linux Users:
-  - run `./scripts/build.sh` This will build the frontend and backend code. It will take a relatively long time to download packages for the first time.
-  - run `./scripts/server.sh` This will start the Texera Web Server. Wait until the server is started.
-4. For Windows Users:
-  - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
-  - go to the `gui` folder by typing `cd gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng run compile`. These steps will build the front-end code.
-  - Now, go back to the `core` folder `cd ..`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
-5. Now open `localhost:8080` in your browser and you should be able to see the Texera Webpage.
 
 
 #### For Texera GUI Developers
@@ -35,11 +21,13 @@ Angular provides a convenient command `ng serve` to actively detect the changes 
 #### Example of a simple keyword search
 A table called `promed` is available to use. The main information is in an attribute called `content`.
 
-1. Drag the `KeywordSource` operator and edit properties with keyword "zika", attribute "content", lucene analyzer and matching type with default values, table name `promed`, and a span list name, for example `zika results`.
-2. Drag the `Result` operator and link `KeywordSource` with `View Results`. 
+1. Drag the `Source:Scan` operator from the `Source` section on the left and edit properties with table name `twitter_sample`.
+2. Drag the `View Results` operator from the `View Results` section and link `Source:Scan` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
 
 ![screen shot 2017-04-27 at 4 22 38 pm](https://cloud.githubusercontent.com/assets/12578068/25508281/cf466c68-2b65-11e7-8b9d-aa02522b379b.png)
+
+
 
 
 #### Example of extracting zika information
@@ -56,3 +44,17 @@ and attribute "content", link the Regex with KeywordSource
 
 ![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
 
+## Building and Running Old Texera Web GUI
+#### Instructions for the OLD GUI (not recommended):
+
+1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
+2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
+`cd texera/core/`
+3. For Mac/Linux Users:
+  - run `./scripts/build.sh` This will build the frontend and backend code. It will take a relatively long time to download packages for the first time.
+  - run `./scripts/server.sh` This will start the Texera Web Server. Wait until the server is started.
+4. For Windows Users:
+  - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
+  - go to the `gui` folder by typing `cd gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng run compile`. These steps will build the front-end code.
+  - Now, go back to the `core` folder `cd ..`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
+5. Now open `localhost:8080` in your browser and you should be able to see the Texera Webpage.
