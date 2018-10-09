@@ -8,7 +8,7 @@
   - run `./scripts/server.sh` This will start the Texera Web Server. Wait until the server is started.
 4. For Windows Users:
   - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
-  - go to the `gui` folder by typing `cd gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng run compile` to run the front-end server. These steps will build the front-end code.
+  - go to the `gui` folder by typing `cd gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng run compile`. These steps will build the front-end code.
   - Now, go back to the `core` folder `cd ..`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
 5. Now open `localhost:8080` in your browser and you should be able to see the Texera Webpage.
 
@@ -17,6 +17,13 @@
 When developing the Texera GUI, we need to frequently change the code and run the GUI. Manually run `ng build --prod` every time would be troublesome. 
 
 Angular provides a convenient command `ng serve` to actively detect the changes and automatically reload the webpage every time you save the changes. `ng serve` will be the primary way to do GUI development. The development webpage for `ng serve` is `localhost:4200`.
+
+The instructions for running the new Texera GUI:
+1. `cd` to the root of texera folder
+2. run `mvn clean install -DskipTests` to build the backend code.
+3. go to the `new-gui` folder by typing `cd new-gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng serve` to run the front-end server. These steps will build the front-end code.
+4. open another terminal / CMD and navigate to the texera folder `cd texera/core/`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
+5. Now open `localhost:4200` in your browser and you should be able to see the new Texera Webpage.
 
 ## Using Texera GUI to run a workflow
 
