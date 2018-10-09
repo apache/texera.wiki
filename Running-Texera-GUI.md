@@ -8,9 +8,9 @@
   - run `./scripts/server.sh` This will start the Texera Web Server. Wait until the server is started.
 4. For Windows Users:
   - run `mvn clean install -DskipTests` This will build the backend code. It will take a relatively long time to download packages for the first time.
-  - go to the `new-gui` folder by typing `cd new-gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng serve` to run the front-end server. These steps will build the front-end code.
-  - Now, open another command line tool and go back to the `core` folder `cd texera/core/`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
-5. Now open `localhost:4200` in your browser and you should be able to see the Texera Webpage.
+  - go to the `gui` folder by typing `cd gui`, then run `npm install` to install the npm packages. After the packages are installed, run `ng run compile` to run the front-end server. These steps will build the front-end code.
+  - Now, go back to the `core` folder `cd ..`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
+5. Now open `localhost:8080` in your browser and you should be able to see the Texera Webpage.
 
 
 #### For Texera GUI Developers
