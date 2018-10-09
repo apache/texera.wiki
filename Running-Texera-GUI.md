@@ -28,6 +28,7 @@ A table called `promed` is available to use. The main information is in an attri
 ![screen shot 2017-04-27 at 4 22 38 pm](https://cloud.githubusercontent.com/assets/12578068/25508281/cf466c68-2b65-11e7-8b9d-aa02522b379b.png)
 
 
+
 #### Example of extracting zika information
 
 1. Create a KeywordSourceOperator with keyword "zika", data source "promed", matching type "conjunction" and attribute "content"
