@@ -1,6 +1,7 @@
 ## Building and Running Texera Web GUI
 
-#### The instructions for running the new Texera GUI:
+#### Instructions for the new GUI (Recommended):
+
 1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
 2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
 `cd texera/core/`
@@ -9,7 +10,8 @@
 5. open another terminal / CMD and navigate to the texera folder `cd texera/core/`. Then, run `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web Server.
 6. Now open `localhost:4200` in your browser and you should be able to see the new Texera Webpage.
 
-#### The instructions for running the old Texera GUI:
+#### Instructions for the OLD GUI (not recommended):
+
 1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
 2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
 `cd texera/core/`
