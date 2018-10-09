@@ -23,9 +23,11 @@ A table called `twitter_sample` is available to use.
 
 1. Drag the `Source:Scan` operator from the `Source` section on the left and edit properties with table name `twitter_sample`.
 2. Drag the `Keyword Search` operator from the `Search` section on the left and edit the properties with query `trump`, attributes `text`, matching type `scan`.
-2. Drag the `View Results` operator from the `View Results` section and link `Source:Scan` with `View Results`. 
-3. Click "Run", you'll see the results displayed on the webpage.
-4. You can also click the button next to `Run` button to start a tutorial that helps you get familiar with how to use the new Texera GUI.
+2. Drag the `View Results` operator from the `View Results` section.
+3. Link `Source:Scan` with `Keyword Search`
+4. Link `Keyword Search` with `View Results` 
+5. Click "Run", you'll see the results displayed on the webpage.
+6. You can also click the `?` icon next to `Run` button to start a tutorial that helps you get familiar with how to use the new Texera GUI.
 
 #### Example of extracting zika information
 
