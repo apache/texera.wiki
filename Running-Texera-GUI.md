@@ -24,10 +24,7 @@ A table called `promed` is available to use. The main information is in an attri
 1. Drag the `Source:Scan` operator from the `Source` section on the left and edit properties with table name `twitter_sample`.
 2. Drag the `View Results` operator from the `View Results` section and link `Source:Scan` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
-
-![screen shot 2017-04-27 at 4 22 38 pm](https://cloud.githubusercontent.com/assets/12578068/25508281/cf466c68-2b65-11e7-8b9d-aa02522b379b.png)
-
-
+4. You can also click the button next to `Run` button to start a tutorial that helps you get familiar with how to use new GUI.
 
 #### Example of extracting zika information
 
