@@ -19,12 +19,12 @@ Angular provides a convenient command `ng serve` to actively detect the changes 
 ## Using Texera GUI to run a workflow
 
 #### Example of a simple keyword search
-A table called `promed` is available to use. The main information is in an attribute called `content`.
+A table called `twitter_sample` is available to use.
 
 1. Drag the `Source:Scan` operator from the `Source` section on the left and edit properties with table name `twitter_sample`.
 2. Drag the `View Results` operator from the `View Results` section and link `Source:Scan` with `View Results`. 
 3. Click "Run", you'll see the results displayed on the webpage
-4. You can also click the button next to `Run` button to start a tutorial that helps you get familiar with how to use new GUI.
+4. You can also click the button next to `Run` button to start a tutorial that helps you get familiar with how to use the new Texera GUI.
 
 #### Example of extracting zika information
 
