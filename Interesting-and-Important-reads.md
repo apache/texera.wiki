@@ -21,3 +21,6 @@
 * [There is no thread by Stephen Cleary](https://blog.stephencleary.com/2013/11/there-is-no-thread.html)
 * [Best practices in C# async programming](https://msdn.microsoft.com/en-us/magazine/jj991977.aspx)
 * [Why is Synchronization Context not in ASP.NET core](https://blog.stephencleary.com/2017/03/aspnetcore-synchronization-context.html)
+
+#### Practices in Data Processing (batch and stream)
+* [Article series by LinkedIn's Kartik Paramasivam](https://engineering.linkedin.com/blog/2016/06/stream-processing-hard-problems-part-1-killing-lambda)
