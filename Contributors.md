@@ -5,9 +5,9 @@
 
 # Current
 
-| ![Zuozhi Wang](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=400&h=400) | ![Henry Chen](https://docs.google.com/drawings/d/1ynzpj77A54O6oBIQlaHzDWqS0PLHcKXgJn_B-jZNfpY/pub?w=400&h=400) | ![Avinash Kumar](https://docs.google.com/drawings/d/e/2PACX-1vR1kFhUF_NzcOJV9j97hpln5YH1geZXtkUYAlgG5wCbL-y6BlgkI8IxWDKRvNvsEqdQ20MZdHqeUvJD/pub?w=400&h=400) | ![]() |
+| ![Zuozhi Wang](https://docs.google.com/drawings/d/1n2j62Mxc4vkP0Qw70aiDwhi6rtmSX34GA4E_HY1I_BU/pub?w=400&h=400) | ![Avinash Kumar](https://docs.google.com/drawings/d/e/2PACX-1vR1kFhUF_NzcOJV9j97hpln5YH1geZXtkUYAlgG5wCbL-y6BlgkI8IxWDKRvNvsEqdQ20MZdHqeUvJD/pub?w=400&h=400) | ![Henry Chen](https://docs.google.com/drawings/d/1ynzpj77A54O6oBIQlaHzDWqS0PLHcKXgJn_B-jZNfpY/pub?w=400&h=400) | ![]() |
 |:--:|:--:|:--:|:--:|
-| Zuozhi Wang | Henry Chen | Avinash Kumar | To Be Added |  |
+| Zuozhi Wang | Avinash Kumar | Henry Chen | To Be Added |  |
 
 # Past
 | ![Akshay Jain](https://docs.google.com/drawings/d/17b06T0YmrHdlT3mfaq0G1FzYQZnh3tiFgqtqaWCczN0/pub?w=400&h=400) | ![Bhushan Pagariya](https://docs.google.com/drawings/d/14rst5QeXX-0ZQCZmFuMiCbzZv-rge7qfhpjUXhKtab8/pub?w=400&h=400) | ![Bruce Tan](https://docs.google.com/drawings/d/1QvCItNVPkgeH9N2Cgv_UyQ-N09AE9d_lGBMUlZhJBO4/pub?w=400&h=400) | ![Chang Liu](https://docs.google.com/drawings/d/1tLnKaQ6Bi8tANeAsPgHCuMCMBq5qOg7HR71qBRzAiy0/pub?w=400&h=400) |
