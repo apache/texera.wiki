@@ -15,6 +15,9 @@
 * [Channel 9 video with Carl Hewitt](https://channel9.msdn.com/Shows/Going+Deep/Hewitt-Meijer-and-Szyperski-The-Actor-Model-everything-you-wanted-to-know-but-were-afraid-to-ask)
 * [Actor model paper by Carl](https://arxiv.org/ftp/arxiv/papers/1008/1008.1459.pdf)
 
+#### Distributed Systems basics
+* [Distributed systems theory for the distributed systems engineer](https://www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/)
+
 #### C# and ASP.NET basics
 * [Passing of parameters in C#](http://jonskeet.uk/csharp/parameters.html)
 
