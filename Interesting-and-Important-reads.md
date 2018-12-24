@@ -16,7 +16,7 @@
 * [Actor model paper by Carl](https://arxiv.org/ftp/arxiv/papers/1008/1008.1459.pdf)
 
 #### C# and ASP.NET basics
-* [Passing of parameters in C#](http://jonskeet.uk/csharp/references.html)
+* [Passing of parameters in C#](http://jonskeet.uk/csharp/parameters.html)
 
 #### C# and asynchronous programming in .NET
 * [Async programming with async and await](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/)
