@@ -18,6 +18,9 @@
 #### Distributed Systems basics
 * [Distributed systems theory for the distributed systems engineer](https://www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/)
 
+#### Orleans
+* [Orleans design patterns] (https://github.com/OrleansContrib/DesignPatterns)
+
 #### C# and ASP.NET basics
 * [Passing of parameters in C#](http://jonskeet.uk/csharp/parameters.html)
 
