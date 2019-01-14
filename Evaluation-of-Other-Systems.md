@@ -10,3 +10,4 @@ Evaluated systems:
 * [SystemT](https://github.com/Texera/texera/wiki/SystemT-Report)
 * [OpenNLP](https://github.com/Texera/texera/wiki/Evaluating-OpenNLP)
 * [RapidMiner](https://github.com/Texera/texera/wiki/RapidMiner)
+* [Apache Spark](https://github.com/Texera/texera/wiki/Evaluation-of-Spark)
