@@ -10,6 +10,6 @@
 8. After confirming that these are the changes you made, run `git add .` to add the changes to a stack. Then, run `git commit -m "commit message"` to label the changes on the stack.
 9. Then, execute `git push` to push this commit to the Github so that other developers can pull your code down and test it.
 10. Repeat step 7 - 9 if you make changes to your branch.
-11. To change a branch, execute `git checkout master`
+11. To change a branch, execute `git checkout "branch_name"`
 12. If someone other than yourself update your current branch, in order to receive the update, run `git pull` command to pull the new changes to your local repository.
 13. If you are merging your branch with other branch, run `git pull origin "branch_to_pull_from"`.
