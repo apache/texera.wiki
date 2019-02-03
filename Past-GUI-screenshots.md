@@ -1,3 +1,7 @@
+### 2/3/2019
+third version of Texera GUI written in Angular CLI, with more modularized code base. [PR #678](https://github.com/Texera/texera/pull/678)
+![2019feb2texeracapture](https://user-images.githubusercontent.com/19577058/52175328-e8ec9400-2756-11e9-806a-3faee9e9e4e9.PNG)
+
 ### 8/31/2017 
 adding result bar, operator icon, and dropdown menu to second version. [PR #554](https://github.com/Texera/texera/pull/554)
 ![8/31/2017](https://user-images.githubusercontent.com/12578068/31568109-8ef48fcc-b027-11e7-8932-f17ed740713a.png)
