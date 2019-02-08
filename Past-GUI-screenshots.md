@@ -1,35 +1,42 @@
 ### 2/3/2019
 Version 0.3.0
+
 third version of Texera GUI written in Angular CLI, with more modularized code base. [PR #678](https://github.com/Texera/texera/pull/678)
 ![2019feb2texeracapture](https://user-images.githubusercontent.com/19577058/52175328-e8ec9400-2756-11e9-806a-3faee9e9e4e9.PNG)
 
 ### 8/31/2017 
 Version 0.2.3
+
 adding result bar, operator icon, and dropdown menu to second version. [PR #554](https://github.com/Texera/texera/pull/554)
 ![8/31/2017](https://user-images.githubusercontent.com/12578068/31568109-8ef48fcc-b027-11e7-8932-f17ed740713a.png)
 
 ### 5/30/2017 
 Version 0.2.2
+
 initial autocomplete feature [PR #505](https://github.com/Texera/texera/pull/505)
 ![5/30/2017](https://cloud.githubusercontent.com/assets/5235579/26606669/a40d9cf0-4547-11e7-89b4-5a356553a1d6.png)
 
 ### 5/7/2017 
 Version 0.2.1
+
 updated color of second version [PR #481](https://github.com/Texera/texera/pull/481)
 ![5/7/2017](https://cloud.githubusercontent.com/assets/12578068/25729791/90951104-30ec-11e7-9273-439d0131e665.png)
 
 ### 4/27/2017 
 Version 0.2.0
+
 second version written in Angular [Issue #327](https://github.com/Texera/texera/issues/327)
 ![4/27/2017](https://user-images.githubusercontent.com/12578068/31567788-ffdd771e-b025-11e7-95b5-89d582fd04ac.png)
 
 ### 2/6/2017 
 Version 0.1.1
+
 updated color of first version [PR #366](https://github.com/Texera/texera/pull/366)
 ![2/6/2017](https://cloud.githubusercontent.com/assets/19577058/22314448/46da714a-e316-11e6-9e7f-6ee1a7d7347c.PNG)
 
 ### 11/28/2016: 
 Version 0.1.0
+
 first version in plain JS [PR #301](https://github.com/Texera/texera/pull/301)
 ![11/28/2016](https://cloud.githubusercontent.com/assets/18473185/20681410/59743476-b558-11e6-94a7-37ea883fd3a7.png
 )
