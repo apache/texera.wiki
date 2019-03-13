@@ -1,7 +1,7 @@
 ### 2/3/2019
 Version 0.3.0
 
-third version of Texera GUI written in Angular CLI, with more modularized code base. [PR #678](https://github.com/Texera/texera/pull/678)
+third version of Texera GUI written in Angular CLI, with more modularized code base. [Issue #603](https://github.com/Texera/texera/issues/603)
 ![2019feb2texeracapture](https://user-images.githubusercontent.com/19577058/52175328-e8ec9400-2756-11e9-806a-3faee9e9e4e9.PNG)
 
 ### 8/31/2017 
