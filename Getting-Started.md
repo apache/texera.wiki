@@ -31,16 +31,15 @@ Please follow the following video on how to use the system:
 [https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be](https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be)
 
 ### The following are the detailed instructions.
-1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name. /Users/yinanzhou/Desktop/Picture1.png 
-
+1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name. ![Picture1](https://user-images.githubusercontent.com/29085090/60057477-7f373d00-9699-11e9-9c16-4365b94a2061.png)
 The operator is red currently because it’s incomplete. As we finish its property and connect it with another operator, the red warning will be gone.
 
 2. Drag other operators to filter the data coming from the source operator. Click the “_Search_” tab, then drag the “_Keyword Search_” operator. Connect the link from “_Source: Scan_” to “_Keyword Search_”. Put “_trump_” in the _query_ field, select “_text_” in the _attribute list_, select “_scan_” in _matching type_, and type in “trump result” in _span list name_. You can either leave the _lucene analyzer_ field empty, or type in “_standard_”.
 There are many other operators that the user can use to filter out / analyze the data. Some popular ones are “_Projection_” operator to filter out the columns or “_Sentiment Analysis_” to compute the sentiment of the data.
+![Picture1](https://user-images.githubusercontent.com/29085090/60057522-bc9bca80-9699-11e9-905b-66a7cb414531.png)
 
-3. To complete the workflow, click “View Results” tab, drag the “_View Result_” operator, and connect it to the output of the last operator in the workflow. Then run the workflow by clicking **Run** on the top-right-hand corner in the browser. After the execution has been completed, your result will be available at the result panel on the bottom. 
-
-The user can also click on each of the rows inside the result panel to view the detail of the execution result.
+3. To complete the workflow, click “View Results” tab, drag the “_View Result_” operator, and connect it to the output of the last operator in the workflow. Then run the workflow by clicking **Run** on the top-right-hand corner in the browser. After the execution has been completed, your result will be available at the result panel on the bottom. ![Picture1](https://user-images.githubusercontent.com/29085090/60057562-e1903d80-9699-11e9-90db-2a9852a543da.png)
+The user can also click on each of the rows inside the result panel to view the detail of the execution result. ![Picture1](https://user-images.githubusercontent.com/29085090/60057610-0edceb80-969a-11e9-848f-967cb909d25c.png)
 
 4. If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
@@ -48,6 +47,5 @@ The user can also click on each of the rows inside the result panel to view the 
 Texera Project: [https://github.com/Texera/texera](https://github.com/Texera/texera)
 
 Texera Wiki: [https://github.com/Texera/texera/wiki](https://github.com/Texera/texera/wiki)
-
 
 ![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
