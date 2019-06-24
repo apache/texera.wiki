@@ -31,9 +31,7 @@ Please follow the following video on how to use the system:
 [https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be](https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be)
 
 ### The following are the detailed instructions.
-1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name.
-
-
+1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name. /Users/yinanzhou/Desktop/Picture1.png 
 
 The operator is red currently because it’s incomplete. As we finish its property and connect it with another operator, the red warning will be gone.
 
