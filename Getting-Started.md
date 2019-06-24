@@ -1,3 +1,4 @@
+# Texera Documentation
 [https://github.com/Texera/texera](https://github.com/Texera/texera)
 
 June 2019
