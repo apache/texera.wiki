@@ -47,5 +47,3 @@ The user can also click on each of the rows inside the result panel to view the 
 Texera Project: [https://github.com/Texera/texera](https://github.com/Texera/texera)
 
 Texera Wiki: [https://github.com/Texera/texera/wiki](https://github.com/Texera/texera/wiki)
-
-![Texera GUI Query Plan](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/pub?w=931&h=361)
