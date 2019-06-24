@@ -1,8 +1,6 @@
 ## Building and Running New Texera Web GUI
 
-#### Instructions for the new GUI (Recommended):
-
-1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
+#### Instructions for the new GUI (Recomme1. If you don't have Texera repository on your computer, follow [this setup guide](https://github.com/Texera/texera/wiki/Setup-Development-Environment) to install and set Texera.  
 2. `cd` to the root of the texera folder (the folder contains texera sub projects and pom.xml):   
 `cd texera/core/`
 3. run `mvn clean install -DskipTests` to build the backend code.
