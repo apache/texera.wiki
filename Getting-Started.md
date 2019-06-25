@@ -11,12 +11,15 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * On Mac, first install Homebrew, then execute `brew install maven` in the terminal.
 * On Ubuntu, execute `apt-get install maven`.
-3. Install `Git` for installing the package from Github
+3. Install `Git`.
+* On Windows, install the software from https://gitforwindows.org/
+* On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 4. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 10.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ## 2. Install:
-1. Open a shell terminal and navigate to a directory where you want to install the Texera project.
+1. Open a command line and navigate to a directory where you want to install the Texera project.
+On windows, `Git Bash` is available after installing git.
 2. Clone the project from GitHub by executing 
 ```console
 git clone https://github.com/Texera/texera.git
