@@ -21,9 +21,37 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 
 ## 3. Start Texera:
 1. Open a command line and navigate to the cloned repository.
-2. Execute `cd core/` to navigate to the `core` directory and execute `mvn clean install -DskipTests` to build the project backend. This could take around 2 minutes to 6 minutes.
-3. In the core folder, execute `cd new-gui/` to navigate to the `core/new-gui` directory and execute `npm install` to install all the packages for the frontend. Then execute `npm run build` to build the frontend. This could take some time, roughly about 5 minutes.
-4. Execute `cd ..` to navigate back to the `core` directory and execute `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web server.
+
+2. Navigate to the `core` directory
+```
+cd core
+```
+Then build the project backend. 
+```
+mvn clean install -DskipTests
+```
+This could take around 2 minutes to 6 minutes.
+
+3. In the core folder, navigate to the `core/new-gui` directory.
+```
+cd new-gui/
+```
+Then build the project frontend by executing the following two commands.
+```
+npm install
+npm run build
+```
+This could take some time, roughly about 5 minutes.
+
+4. Navigate back to the `core` directory.
+```
+cd ..
+```
+Start the Texera Web server.
+```
+java -jar web/target/web-0.1.0.jar server web/sample-config.yml
+```
+
 5. Open a browser and access `http://localhost:8080`.
 
 ## 4. Use Texera:
