@@ -23,32 +23,32 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 1. Open a command line and navigate to the cloned repository.
 
 2. Navigate to the `core` directory
-```
+```Shell
 cd core
 ```
 Then build the project backend. 
-```
+```Shell
 mvn clean install -DskipTests
 ```
 This could take around 2 minutes to 6 minutes.
 
 3. In the core folder, navigate to the `core/new-gui` directory.
-```
-cd new-gui/
+```Shell
+cd new-gui
 ```
 Then build the project frontend by executing the following two commands.
-```
+```Shell
 npm install
 npm run build
 ```
 This could take some time, roughly about 5 minutes.
 
 4. Navigate back to the `core` directory.
-```
+```Shell
 cd ..
 ```
 Start the Texera Web server.
-```
+```Shell
 java -jar web/target/web-0.1.0.jar server web/sample-config.yml
 ```
 
