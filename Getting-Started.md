@@ -17,7 +17,10 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 
 ## 2. Install:
 1. Open a shell terminal and navigate to a directory where you want to install the Texera project.
-2. Clone the project from GitHub by executing `git clone https://github.com/Texera/texera.git`
+2. Clone the project from GitHub by executing 
+```
+git clone https://github.com/Texera/texera.git
+```
 
 ## 3. Start Texera:
 1. Open a command line and navigate to the cloned repository.
