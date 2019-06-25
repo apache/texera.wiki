@@ -8,7 +8,7 @@
 
 [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-to-Develop-Texera)
 
-[Run Texera GUI](https://github.com/Texera/texera/wiki/Running-Texera-GUI)
+[Getting Started](https://github.com/Texera/texera/wiki/Getting-Started)
 
 [Setup Development Environment](https://github.com/Texera/texera/wiki/Setup-Development-Environment)
 
