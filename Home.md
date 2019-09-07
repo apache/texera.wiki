@@ -27,7 +27,7 @@ The following is a workflow formulated using the Texera GUI in a Web browser.  I
 
 [Diagram Source](https://docs.google.com/drawings/d/1v58nQgdSbeuzrpS3C5BZ2N_mwNHRMGWHeaMUedmXr8o/edit?usp=sharing)
 
-Check this [video](https://www.youtube.com/watch?v=67RY2S0pE-o) to see Texera in action!  (Texera was formally known as "TextDB" before August 28, 2017.)
+Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in action!  (Texera was formally known as "TextDB" before August 28, 2017.)
 
 # System Architecture
 
