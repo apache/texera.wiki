@@ -49,5 +49,5 @@ Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in
 
 # Acknowledgements
 
-This project is supported by the <a href="http://www.nsf.gov">National Science Foundation<img src="https://www.nsf.gov/images/logos/NSF_4-Color_bitmap_Logo.png" alt="NSF" height="30"/></a> under the grant [III 1745673](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745673).
+This project is supported by the <a href="http://www.nsf.gov">National Science Foundation<img src="https://www.nsf.gov/images/logos/NSF_4-Color_bitmap_Logo.png" alt="NSF" height="30"/></a> under the grant [III 1745673](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745673), AWS Research Credits, and Google Cloud Platform Education Programs.
 
