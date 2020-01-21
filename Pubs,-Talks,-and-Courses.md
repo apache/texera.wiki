@@ -5,7 +5,7 @@
 
 # Talks:
 
-* (Summer 2019) Prof. Li presented Texera at Workday in San Mateo, Megagon labs in Mountain View, WeWork in Palo Alto, Renmin University, and Fudan University, China.
+* (Summer 2019) Prof. Li presented Texera at Workday in San Mateo, Megagon Labs in Mountain View, WeWork in Palo Alto, Renmin University in Beijing, and Fudan University in Shanghai.
 * (8/3/2018) Prof. Li presented Texera at a seminar at Alibaba in Seattle.
 * (5/13/2018) Prof. Li presented Texera at a seminar at the [SoCal Social Analytics Workshop](https://sites.google.com/view/socalsocial2018/home) at UCI. The team also presented a demo and a poster at the event.
 * (4/13/2018) Prof. Li presented Texera at a seminar at the University of Utah in Salt Lake City;
