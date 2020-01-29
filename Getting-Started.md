@@ -77,7 +77,65 @@ The user can also click on each of the rows inside the result panel to view the 
 
 4. If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
-## 5. Related Links:
+
+## 5. Developing Frontend.
+This is for developers that work on the frontend part of the project. 
+### Install Angular CLI
+You need to install Angular CLI to build and run the new GUI. Install the latest version.
+https://cli.angular.io/
+### Start the frontend development server
+Navigate to the `core/new-gui` directory and start the frontend development server:
+```
+ng serve
+```
+Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`.
+In order for the frontend to work properly, you also need to start the backend server, see the instructions in the next section.
+### Develop Frontend using VS Code
+We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
+
+Difference between `ng serve` and `npm run build`
+`ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
+`npm run build` is the command for users. It will optimize the frontend code so that it can run much faster. However, it won't refresh the pages when you change the code.
+Thus, `ng serve` is recommended when you are developing Texera frontend.
+
+### Testing the frontend. 
+Before merging your code to the master branch, you need to pass the previous unit tests first.
+1. Open a command line and navigate to the repository.
+2. Navigate to the `core/new-gui` directory
+3. start the test
+```
+ng test
+```
+4. wait for some time and the test will get started.
+You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
+The unit tests should be written inside `.spec.ts` file.
+
+## 6. Setup Backend Development.
+
+### Building and Running the backend server. 
+1. Navigate to the `core` directory.
+2. If you have changed the code in the backend, then you should rebuild the backend. You can skip this if you don't make changes to the frontend.
+```
+mvn clean install
+```
+3. To start the backend server, run:
+```
+java -jar web/target/web-0.1.0.jar server web/sample-config.yml
+```
+
+### Use IntelliJ or Eclipse to develop backend.
+
+Here are the instructions to import the backend project into Eclipse. Importing it into IntelliJ is very similar.
+1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
+2. Select **Maven -> Existing Maven Projects** (be sure to choose this, NOT java project, NOT git project).
+![Eclipse Maven Window](https://docs.google.com/drawings/d/11ayMD9vbKqxT698B4qzAA2vYfLbbHyLtjD9Q-q71aE0/pub?w=688&h=729)
+3. In the next window choose the path of the repository (texera folder you just cloned) in the RootDirectory field.
+![Eclipse Maven Window 2](https://docs.google.com/drawings/d/1LlkgHdGq1p2vVfZ85YBzGE_kmSZIi4TQ0ayv9cFOsYY/pub?w=728&h=719)
+4. Click finish to import the projects.
+5. Wait for Maven to download all the dependencies and build the project. It may take a long time for the first time.
+
+
+## 7. Related Links:
 Texera Project: [https://github.com/Texera/texera](https://github.com/Texera/texera)
 
 Texera Wiki: [https://github.com/Texera/texera/wiki](https://github.com/Texera/texera/wiki)
