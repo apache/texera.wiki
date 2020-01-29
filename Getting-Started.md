@@ -14,7 +14,7 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 3. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-4. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 10.x)     
+4. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 12.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ## 2. Install:
