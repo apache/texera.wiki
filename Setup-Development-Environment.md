@@ -25,7 +25,8 @@ If you are not familiar with Git and Github, you can look at [this guide](http:/
 We primarily use Git in command line. Optionally, there are also desktop applications for Git such as [Github Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/).
 
 ## Install Node.js and npm
-To use the new GUI written in Angular, you need to install Node.js and npm. Install the latest stable version of NodeJS (Node 8 as of 8/2018).
+To use the new GUI written in Angular, you need to install Node.js and npm. Install the latest stable version of NodeJS (Node 12 LTS as of 01/2020).
+https://nodejs.org/en/
 https://docs.npmjs.com/getting-started/installing-node
 
 ## Install Angular CLI
@@ -42,7 +43,7 @@ https://cli.angular.io/
 
 
 ## Setup Frontend Development Environment: Use VSCode
-We use VSCode for GUI Development. Install VSCode, then open the GUI folder in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
+We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
 
 
 ## Setup Backend Development: Import Maven Project in Eclipse
