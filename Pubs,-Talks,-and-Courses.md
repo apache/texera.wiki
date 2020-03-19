@@ -5,7 +5,7 @@
 
 # UCI Technical Reports:
 
-* (3/2020) Supporting Schema Propagation and Frame-Based Data Transfer in Texera, Ran Duan, [PDF](https://drive.google.com/file/d/1YAwx6o8uhu2QJekpOSs1s-M5c9SvhYSu/view?usp=sharing)
+* (3/2020) Supporting Schema Propagation and Frame-Based Data Transfer in Texera, Ran Duan, ICS Honors Project [PDF](https://drive.google.com/file/d/1YAwx6o8uhu2QJekpOSs1s-M5c9SvhYSu/view?usp=sharing)
 
 # Talks:
 
