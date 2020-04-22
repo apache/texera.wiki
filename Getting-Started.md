@@ -55,7 +55,7 @@ cd ..
 ```
 Start the Texera Web server.
 ```console
-java -jar web/target/web-0.1.0.jar server web/sample-config.yml
+java -jar web/target/web-0.1.0.jar server conf/web-config.yml
 ```
 
 5. Open a browser and access `http://localhost:8080`.
