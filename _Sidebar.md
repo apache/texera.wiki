@@ -10,8 +10,6 @@
 
 [Getting Started](https://github.com/Texera/texera/wiki/Getting-Started)
 
-[Setup Development Environment](https://github.com/Texera/texera/wiki/Setup-Development-Environment)
-
 [Development Documentation](https://github.com/Texera/texera/wiki/Texera-Documentation)
 
 [Evaluation of Other Systems](https://github.com/Texera/texera/wiki/Evaluation-of-Other-Systems)
