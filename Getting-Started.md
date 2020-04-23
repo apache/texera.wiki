@@ -26,36 +26,22 @@ git clone https://github.com/Texera/texera.git
 ```
 
 ## 3. Start Texera:
-1. Open a command line and navigate to the cloned repository.
+1. Open a command line and navigate to the cloned repository. If you are on Windows, you can use [Git Bash](https://gitforwindows.org/) as a Linux bash shell.
 
 2. Navigate to the `core` directory
 ```console
 cd core
 ```
-Then build the project backend. 
+Then build the project. 
 ```console
-mvn clean install -DskipTests
+./scripts/build.sh
 ```
 This could take around 2 minutes to 6 minutes.
 
-3. In the core folder, navigate to the `core/new-gui` directory.
-```console
-cd new-gui
-```
-Then build the project frontend by executing the following two commands.
-```console
-npm install
-npm run build
-```
-This could take some time, roughly about 5 minutes.
-
-4. Navigate back to the `core` directory.
-```console
-cd ..
-```
+3. In the `core` directory.
 Start the Texera Web server.
 ```console
-java -jar web/target/web-0.1.0.jar server conf/web-config.yml
+./scripts/server.sh
 ```
 
 5. Open a browser and access `http://localhost:8080`.
