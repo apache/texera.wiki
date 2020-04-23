@@ -4,8 +4,6 @@
 
 [Pubs, Talks, and Courses](https://github.com/Texera/texera/wiki/Pubs,-Talks,-and-Courses)
 
-[Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-to-Develop-Texera)
-
 [Getting Started](https://github.com/Texera/texera/wiki/Getting-Started)
 
 [Development Documentation](https://github.com/Texera/texera/wiki/Texera-Documentation)
