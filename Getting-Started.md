@@ -26,7 +26,7 @@ git clone https://github.com/Texera/texera.git
 ```
 
 ## 3. Start Texera:
-1. Open a command line and navigate to the cloned repository. If you are on Windows, you can use [Git Bash](https://gitforwindows.org/) as a Linux bash shell.
+1. Open a command line and navigate to the cloned repository. If you are on Windows, you need to use [Git Bash](https://gitforwindows.org/) as a Linux bash shell in order to run shell scripts.
 
 2. Navigate to the `core` directory
 ```console
