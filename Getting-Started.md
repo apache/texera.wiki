@@ -98,7 +98,33 @@ ng test
 You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
 The unit tests should be written inside `.spec.ts` file.
 
-## 6. Setup Backend Development.
+
+## 6. Setup Backend Development (Amber Engine).
+
+### Importing the Amber proejct into IntelliJ
+Open the `core/amber` folder inside IntelliJ, IntelliJ should automatically detect it's a Scala project. When IntelliJ prompts "Scalafmt configuration detected in this project", select "Use scalafmt formatter".
+
+
+### Run the backend engine in IntelliJ
+Amber is a distributed engine. We need to run the controller process, and at least one worker process.
+
+1. To run the controller (with the web server) process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
+2. To run the worker process, add a new run configuration, as shown below.
+<img width="374" alt="Screen Shot 2020-08-21 at 1 22 12 AM" src="https://user-images.githubusercontent.com/12578068/90946009-d344cb00-e3dd-11ea-866f-67811aa3d01e.png">
+Then in the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip`. To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. 
+<img width="1063" alt="Screen Shot 2020-08-21 at 1 22 40 AM" src="https://user-images.githubusercontent.com/12578068/90946061-37678f00-e3de-11ea-9fd1-f77c24e9551e.png">
+
+After you run both the controller process, and the worker process, wait for them to connect to the same cluster. If you see the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
+```
+---------Now we have 1 nodes in the cluster---------
+``` 
+
+### Run the backend engine in sbt
+
+
+
+
+## 7. Setup Backend Development (Old Java Engine, Deprecated).
 
 ### Building and Running the backend server. 
 1. Navigate to the `core` directory.
