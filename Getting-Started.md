@@ -102,6 +102,7 @@ The unit tests should be written inside `.spec.ts` file.
 ## 6. Setup Backend Development (Amber Engine).
 
 ### Importing the Amber proejct into IntelliJ
+Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
 Open the `core/amber` folder inside IntelliJ, IntelliJ should automatically detect it's a Scala project. When IntelliJ prompts "Scalafmt configuration detected in this project", select "Use scalafmt formatter".
 
 
