@@ -112,7 +112,7 @@ The easiest way to run the web server is in IntelliJ. Amber is a distributed eng
 1. To run the controller (with the web server) process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
 2. To run the worker process, add a new run configuration, as shown below.
 <img width="374" alt="Screen Shot 2020-08-21 at 1 22 12 AM" src="https://user-images.githubusercontent.com/12578068/90946009-d344cb00-e3dd-11ea-866f-67811aa3d01e.png">
-Then in the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip_address`. To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. 
+Then in the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip_address`. To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. After configuration, run the `main` function in App.scala to start the worker process.
 <img width="1063" alt="Screen Shot 2020-08-21 at 1 22 40 AM" src="https://user-images.githubusercontent.com/12578068/90946061-37678f00-e3de-11ea-9fd1-f77c24e9551e.png">
 
 After you run both the controller process, and the worker process, wait for them to connect to the same cluster. If you see the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
