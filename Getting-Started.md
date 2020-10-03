@@ -6,7 +6,7 @@ June 2019
 Texera is an open-source system that allows users to formulate a data-analysis job as a workflow using a Web-based graphical user interface (GUI). 
 
 ## 1. Install packages:
-1. Install `Java 8 (JDK Java Development Kit)` for running the backend engine of Texera
+1. Install `Java JDK 8 (Java Development Kit)` for running the backend engine of Texera
 2. Install `Maven` for managing the imported packages and building the project
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * On Mac, first install Homebrew, then execute `brew install maven` in the terminal.
@@ -106,7 +106,7 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 
 1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `amber` folder inside `core`. 
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
-3. In the next window, make sure `Project JDK` is set to Java 1.8. Click OK. 
+3. In the next window, make sure `Project JDK` is set. Click OK. 
 4. IntelliJ should import and build this Scala project. 
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatter".
 
@@ -114,23 +114,38 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 ### Run the backend engine in IntelliJ
 The easiest way to run the web server is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
 
-1. To run the controller (with the web server) process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
-2. To run the worker process, add a new run configuration, as shown below.
+
+To run the controller process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
+Wait for the process to start up. If you can find the following messages, then the controller process is succesfully started. 
+- `[main] [akka.remote.Remoting] Remoting now listens on addresses:`
+- `org.eclipse.jetty.server.Server: Started`
+
+Then, to run the worker process: 
+1. add a new run configuration as shown below.
 <img width="374" alt="Screen Shot 2020-08-21 at 1 22 12 AM" src="https://user-images.githubusercontent.com/12578068/90946009-d344cb00-e3dd-11ea-866f-67811aa3d01e.png">
-Then in the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip_address`. To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. After configuration, run the `main` function in App.scala to start the worker process.
+
+![image](https://user-images.githubusercontent.com/12578068/94982841-dfe73380-04f2-11eb-9749-7ed7d9f5b660.png)
+
+2. Fill in the configuration as the screenshot below. 
+
+In the `program arguments` section, fill in `--main-node-addr your_local_ip_address`. Check the previous message `[main] [akka.remote.Remoting] Remoting now listens on addresses:`for your local IP address. For example, if the log message is `[akka.tcp://Amber@192.168.1.2:2552]`, your `program arguments` should be `--main-node-addr 192.168.1.2`.
+
 <img width="1063" alt="Screen Shot 2020-08-21 at 1 22 40 AM" src="https://user-images.githubusercontent.com/12578068/90946061-37678f00-e3de-11ea-9fd1-f77c24e9551e.png">
 
-After you run both the controller process, and the worker process, wait for them to connect to the same cluster. If you see the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
+In the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip_address`. 
+To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. 
+
+3. After complete the configuration, click OK. Then run the new `AppWorker` configuration to start the worker process. Wait for them to connect to the same cluster. If you see the the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
+
 ```
 ---------Now we have 1 nodes in the cluster---------
 ``` 
 
 ### Run the backend engine in sbt
-Alternative to running in IntelliJ, you can also run the controller and worker process in command line using `sbt`. You should install `sbt` first https://www.scala-sbt.org/.
+This is an alternative method to run the server without IntelliJ. You can also run the controller and worker process in command line using `sbt`. You should install `sbt` first https://www.scala-sbt.org/.
 
 1. To run the controller process: inside `amber` folder, type in `sbt`, in the sbt console, type in `runMain  web.TexeraWebApplication`
 2. To run the worker process: in a new terminal window, inside `amber` folder, type in `sbt`, in the sbt console, type in `runMain App --main-node-addr your_local_ip_address`. 
-
 
 
 ## 7. Setup Backend Development (Old Java Engine, Deprecated).
