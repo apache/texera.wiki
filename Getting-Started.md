@@ -7,14 +7,15 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 
 ## 1. Install packages:
 1. Install `Java JDK 8 (Java Development Kit)` for running the backend engine of Texera
-2. Install `Maven` for managing the imported packages and building the project
+2. Install `Maven` for building the project
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
-* On Mac, first install Homebrew, then execute `brew install maven` in the terminal.
+* On Mac, install Homebrew, then execute `brew install maven` in the terminal.
 * On Ubuntu, execute `apt-get install maven`.
-3. Install `Git`.
+3. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html
+4. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-4. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 12.x)     
+5. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 12.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ## 2. Install:
@@ -27,9 +28,7 @@ git clone https://github.com/Texera/texera.git
 
 ## 3. Start Texera:
 1. Open a command line and navigate to the cloned repository. If you are on Windows, you need to use [Git Bash](https://gitforwindows.org/) as a Linux bash shell in order to run shell scripts.
-```console
-mintty
-```
+
 2. Navigate to the `core` directory
 ```console
 cd core
@@ -40,11 +39,17 @@ Then build the project.
 ```
 This could take around 2 minutes to 6 minutes.
 
-3. In the `core` directory.
-Start the Texera Web server.
+3. Start the Texera Web server. In the `core` directory:
 ```console
 ./scripts/server.sh
 ```
+Wait until you see the message `org.eclipse.jetty.server.Server: Started`
+
+4. Start the Texera worker process. Open a new terminal window. In the `core` directory:
+```console
+./scripts/worker.sh
+```
+Wait until you see the message `---------Now we have 1 nodes in the cluster---------`
 
 5. Open a browser and access `http://localhost:8080`.
 
