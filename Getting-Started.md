@@ -134,8 +134,8 @@ To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`,
 ### Run the backend engine in sbt
 This is an alternative method to run the server without IntelliJ. You can also run the controller and worker process in command line using `sbt`. You should install `sbt` first https://www.scala-sbt.org/.
 
-1. To run the controller process: inside `amber` folder, type in `sbt`, in the sbt console, type in `runMain  web.TexeraWebApplication`
-2. To run the worker process: in a new terminal window, inside `amber` folder, type in `sbt`, in the sbt console, type in `runMain App --main-node-addr your_local_ip_address`. 
+1. To run the controller process: inside `amber` folder, type in `sbt "runMain web.TexeraWebApplication"`
+2. To run the worker process: in a new terminal window, inside `amber` folder, type in `sbt "runMain web.TexeraRunWorker"`. 
 
 
 ## 7. Setup Backend Development (Old Java Engine, Deprecated).
