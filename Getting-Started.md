@@ -125,22 +125,7 @@ Wait for the process to start up. If you can find the following messages, then t
 - `[main] [akka.remote.Remoting] Remoting now listens on addresses:`
 - `org.eclipse.jetty.server.Server: Started`
 
-Then, to run the worker process: 
-1. add a new run configuration as shown below.
-<img width="374" alt="Screen Shot 2020-08-21 at 1 22 12 AM" src="https://user-images.githubusercontent.com/12578068/90946009-d344cb00-e3dd-11ea-866f-67811aa3d01e.png">
-
-![image](https://user-images.githubusercontent.com/12578068/94982841-dfe73380-04f2-11eb-9749-7ed7d9f5b660.png)
-
-2. Fill in the configuration as the screenshot below. 
-
-In the `program arguments` section, fill in `--main-node-addr your_local_ip_address`. Check the previous message `[main] [akka.remote.Remoting] Remoting now listens on addresses:`for your local IP address. For example, if the log message is `[akka.tcp://Amber@192.168.1.2:2552]`, your `program arguments` should be `--main-node-addr 192.168.1.2`.
-
-<img width="1063" alt="Screen Shot 2020-08-21 at 1 22 40 AM" src="https://user-images.githubusercontent.com/12578068/90946061-37678f00-e3de-11ea-9fd1-f77c24e9551e.png">
-
-In the new window, create a new configuration for the `App` class with program arguments `--main-node-addr your_local_ip_address`. 
-To find out what's your local IP address, in Mac/Linux, use `ifconfig` in terminal, in Windows, use `ipconfig` in command prompt, and look for your LAN address. Note that `localhost` or `127.0.0.1` will not work. 
-
-3. After complete the configuration, click OK. Then run the new `AppWorker` configuration to start the worker process. Wait for them to connect to the same cluster. If you see the the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
+To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
 
 ```
 ---------Now we have 1 nodes in the cluster---------
