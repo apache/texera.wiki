@@ -25,7 +25,7 @@ tuple1.get(0) // 1
 
 In this dataset, we have 2 columns, id with integer type, and tweet with string type. This information is called a `Schema`.
 A `schema` contains a list of `attibutes`, each `attribute` has an `name` (name of the column), and a `type` (data type of the column)
-```
+```scala
 schema = tuple.getSchema()
 schema.getAttributes().get(0) // Attribute("id", AttributeType.Integer)
 schema.getAttributes().get(1) // Attribute("tweet", AttributeType.String)
@@ -40,7 +40,7 @@ In other words, the regular expression operator is a kind of `filter()` operatio
 To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short.
 The following code is part of `RegexOpDesc`.
 
-```
+```scala
 class RegexOpDesc extends FilterOpDesc {
 
   @JsonProperty(value = "attribute", required = true)
@@ -57,7 +57,7 @@ The regular expression operator needs to take 2 properties from the user, `attri
 
 
 This operator descriptor also needs to provide information about this operator, including a user friendly name, operator description, the group it belongs to, and number of input/output ports.
-```
+```scala
   override def operatorInfo: OperatorInfo =
     OperatorInfo(
       userFriendlyName = "Regular Expression",
@@ -70,7 +70,7 @@ This operator descriptor also needs to provide information about this operator, 
 
 Finally, the operator descriptor needs to specify the operator executor corresponds to it. An `OperatorExecutor`, or `OpExec` for short, contains the actual implementation of the transformation logic. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, it is one type of operator executor configuration that should be used in most of the cases. 
 
-```
+```scala
   override def operatorExecutor: OneToOneOpExecConfig = {
     new OneToOneOpExecConfig(this.operatorIdentifier, () => new RegexOpExec(this))
   }
@@ -78,7 +78,7 @@ Finally, the operator descriptor needs to specify the operator executor correspo
 
 The implementation of the regular expression operator executor is rather simple. Since this operator is a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
 
-```
+```scala
 class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
   val pattern: Pattern = Pattern.compile(opDesc.regex)
   this.setFilterFunc(this.matchRegex)
@@ -92,7 +92,7 @@ class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
 
 Finally, this operator needs to be registered to let the system know it exists. In `OperatorDescriptor` class, we need to add a new entry, which specifies its operator descriptor class, and a unique operator name.
 
-```
+```scala
 @JsonSubTypes(
   Array(
     new Type(value = classOf[RegexOpDesc], name = "Regex"),
@@ -120,7 +120,7 @@ id		tweet					sentiment
 
 The following code is the implementaion of `SentimentAnalysisOpDesc` written in Java.
 
-```
+```java
 public class SentimentAnalysisOpDesc extends MapOpDesc {
 
     @JsonProperty(value = "attribute", required = true)
@@ -174,7 +174,7 @@ To implement an operator, you can first check if your operator can be implemente
 ### Low-level OperatorExecutor API
 For more complicated operators, they cannot be implemented using these operations, then you need to implement `OperatorExecutor` using the following low-level interface.
 
-```
+```scala
 trait IOperatorExecutor {
 
   def open(): Unit
