@@ -53,7 +53,10 @@ class RegexOpDesc extends FilterOpDesc {
 }
 ```
 
-The regular expression operator needs to take 2 properties from the user, `attribute` (the name of the column to search regex on), and `regex` (the regular expression itself). The `@JsonProperty` annotation will let the system know that this property needs to come from user input, and it will automatically generate the corresponding input form in the frontend. Inside `@JsonProperty`, `value = "attribute"` indicates the name of this property, and `required = true` will tell the frontend that this property is required from the user. A detailed description of the property can be written inside `@JsonPropertyDescription` annotation.
+The regular expression operator needs to take 2 properties from the user, `attribute` (the name of the column to search regex on), and `regex` (the regular expression itself). 
+
+The `@JsonProperty` annotation will let the system know that this property needs to come from user input, and it will automatically generate the corresponding input form in the frontend. 
+Inside `@JsonProperty`, `value = "attribute"` indicates the name of this property, and `required = true` will tell the frontend that this property is required from the user. A detailed description of the property can be written inside `@JsonPropertyDescription` annotation.
 
 
 This operator descriptor also needs to provide information about this operator, including a user friendly name, operator description, the group it belongs to, and number of input/output ports.
@@ -157,6 +160,7 @@ public class SentimentAnalysisOpDesc extends MapOpDesc {
 ```
 
 You'll notice that this operator implements a new function, `getOutputSchema`. This is because this operator adds a new column, "sentiment" to the dataset. `getOutputSchema` describes the output schema produced by this operator given an input schema. 
+
 In this implementation, `resultAttribute` is the new column name given by the user (default value is "sentiment"), if the value is empty, we return null to indicate that the output schema cannot be produced. The result schema is all attributes from the input schema, plus a new attribute with type string.
 Previously, the regular expression operator does not implement this function because a "filter()" operation does not add or remove any columns. 
 
