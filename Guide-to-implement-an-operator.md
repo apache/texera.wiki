@@ -104,7 +104,7 @@ abstract class OperatorDescriptor extends Serializable {
 
 We have gone through the steps to implement a simple regular expression operator. This operator is a type of `filter()` operation. So it's built on top of a set of pre-defined classes, `FilterOpDesc`, `FilterOpExec`, and `FilterOpExecConfig`. 
 
-# Example: Sentiment Analysis operator
+### Example: Sentiment Analysis operator
 
 A `map()` operation transforms one input tuple to exactly one output tuple. 
 Next, we'll briefly explain the `map()` type of operators using the Sentiment Analysis operator as an example.
