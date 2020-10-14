@@ -1,6 +1,5 @@
-## Developer's guide to implement an operator in Texera
 
-In this wiki page, we'll explain the basic concepts in Texera and use examples to show how to implement an operator.
+In this page, we'll explain the basic concepts in Texera and use examples to show how to implement an operator.
 
 ### Basic concepts:
 
