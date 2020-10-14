@@ -112,9 +112,9 @@ The sentiment analysis operator uses the Stanford NLP package to analyze the sen
 
 Given the example dataset above, the output of this operator might look like this:
 ```
-id		tweet							sentiment
+id		tweet					sentiment
 1		"today is a good day"			"positive"
-2		"weather is bad during the day"	"negative"
+2		"weather is bad during the day"		"negative"
 ```
 
 
