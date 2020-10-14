@@ -34,7 +34,7 @@ schema.getAttributes().get(1) // Attribute("tweet", AttributeType.String)
 ```
 
 
-### Example: Regular Expression (regex) operator
+### Example 1: Regular Expression (regex) operator
 
 A regular expression operator matches a regular expression (regex) on each input tuple. For example, if we search the regex "weather" on the `tweet` attribute, then only tuple 2 will be the result. In other words, the regular expression operator is a kind of `filter()` operation in many programming languages.
 
@@ -78,7 +78,7 @@ Finally, the operator descriptor needs to specify its corresponding operator exe
   }
 ```
 
-The implementation of the regular expression operator executor is rather simple. Since this operator is a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
+The implementation of the regular expression operator executor is rather simple. Since this operator doing a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
 
 ```scala
 class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
@@ -92,7 +92,7 @@ class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
 }
 ```
 
-Finally, this operator needs to be registered to let the system know it exists. In `OperatorDescriptor` class, we need to add a new entry, which specifies its operator descriptor class, and a unique operator name.
+Finally, this operator needs to be registered to let the system know its existence. In the `OperatorDescriptor` class, we need to add a new entry, which specifies its operator descriptor class and a unique operator name.
 
 ```scala
 @JsonSubTypes(
@@ -104,15 +104,13 @@ abstract class OperatorDescriptor extends Serializable {
 }
 ```
 
-We have gone through the steps to implement a simple regular expression operator. This operator is a type of `filter()` operation. So it's built on top of a set of pre-defined classes, `FilterOpDesc`, `FilterOpExec`, and `FilterOpExecConfig`. 
+Summary: we have gone through the steps to implement a simple regular expression operator. This operator is a type of `filter()` operation. So it's built on top of a set of pre-defined classes, `FilterOpDesc`, `FilterOpExec`, and `FilterOpExecConfig`. 
 
-### Example: Sentiment Analysis operator
+### Example 2: Sentiment Analysis operator
 
-A `map()` operation transforms one input tuple to exactly one output tuple. 
-Next, we'll briefly explain the `map()` type of operators using the Sentiment Analysis operator as an example.
-The sentiment analysis operator uses the Stanford NLP package to analyze the sentiment of a text. 
+A `map()` operation transforms one input tuple to exactly one output tuple.  Next, we'll briefly explain the `map()` type of operators using the Sentiment Analysis operator as an example.
 
-Given the example dataset above, the output of this operator might look like this:
+The sentiment analysis operator uses the Stanford NLP package to analyze the sentiment of a text.  Given the example dataset above, the output of this operator looks like this:
 ```
 id		tweet					sentiment
 1		"today is a good day"			"positive"
@@ -120,7 +118,7 @@ id		tweet					sentiment
 ```
 
 
-The following code is the implementaion of `SentimentAnalysisOpDesc` written in Java.
+The following code is the implementation of `SentimentAnalysisOpDesc` in Java.
 
 ```java
 public class SentimentAnalysisOpDesc extends MapOpDesc {
@@ -158,24 +156,26 @@ public class SentimentAnalysisOpDesc extends MapOpDesc {
 }
 ```
 
-You'll notice that this operator implements a new function, `getOutputSchema`. This is because this operator adds a new column, "sentiment" to the dataset. `getOutputSchema` describes the output schema produced by this operator given an input schema. 
+You'll notice that this operator implements a new function, `getOutputSchema`. This is because this operator adds a new column called `sentiment`. The function `getOutputSchema` returns the output schema produced by this operator given an input schema. 
 
-In this implementation, `resultAttribute` is the new column name given by the user (default value is "sentiment"), if the value is empty, we return null to indicate that the output schema cannot be produced. The result schema is all attributes from the input schema, plus a new attribute with type string.
-Previously, the regular expression operator does not implement this function because a "filter()" operation does not add or remove any columns. 
+In this implementation, `resultAttribute` is the new column name given by the user (default value is "sentiment"). If the value is empty, we return a null value to indicate that the output schema cannot be produced. The result schema includes all the attributes from the input schema, plus a new attribute of  type string.
+
+The the regular expression operator does not implement this function because a `filter()` operation does not add or remove any columns. 
 
 The implementation of `SentimentAnalysisOpExec` extends `MapOpExec` and provides a map function. You can check the implementation in the codebase.
 
 ### Generic operations
-In texera, we have 4 pre-defined operations you can extend your operation on.
-  - `filter()`: filters out any input tuple if it doesn't satisfy a condition
-  - `map()`: for each input tuple, transforms to exactly one output tuple. 
-  - `flatmap()`: for each input tuple, transforms to a list of output tuples. 
+
+In Texera, currently we have 4 pre-defined operations you can extend.
+  - `filter()`: filters out any input tuple if it doesn't satisfy a condition.
+  - `map()`: for each input tuple, transforms it to exactly one output tuple. 
+  - `flatmap()`: for each input tuple, transforms it to a list of output tuples. 
   - `aggregate()`: performs an aggregation, such as sum, count, average, etc. 
 
-To implement an operator, you can first check if your operator can be implemented using the 4 pre-defined operations: `filter()`, `map()`, `flatMap()`, and `aggregate()`. You can find these pre-defined operations under `texera/workflow/common/operators`. Your own operator implementation should be in `texera/workflow/operators/youroperator`.
+To implement an operator, you can first check if your operator can be implemented using the 4 pre-defined operations. You can find these pre-defined operations under `texera/workflow/common/operators`. Your own operator implementation should be in `texera/workflow/operators/youroperator`.
 
 ### Low-level OperatorExecutor API
-For more complicated operators, they cannot be implemented using these operations, then you need to implement `OperatorExecutor` using the following low-level interface.
+For more complicated operators, if they cannot be implemented using these operations, then you need to implement `OperatorExecutor` using the following low-level interface.
 
 ```scala
 trait IOperatorExecutor {
@@ -189,7 +189,7 @@ trait IOperatorExecutor {
 }
 ``` 
 
-`open()`, `close()` allows you to initialize and dispose any resources (such as opened files), it will be called once before and after the whole execution by the engine. The important function is `processTuple`, where the processing logic of the operator is implemented. 
+The `open()` and `close()` functions allow you to initialize and dispose any resources (such as opened files), respectively. They will be called once before and after the whole execution by the engine. The important function is `processTuple`, which implements the processing logic inside the operator. 
 
-`processTuple` takes two parameters: `tuple` and `input`. Since an operator might have multiple inputs, `input: Int` indicates which input operator the current tuple is coming from. `tuple` is either a `Tuple` or an `InputExhausted` signal, indicating all data from an input operator has been exhausted. It returns an `Iterator[Tuple]`, which means zero or more number of output tuples can be produced following this input. `processTuple` will be called every time when a new input tuple arrives, and called once if the input is exhausted per input oeprator. 
+The `processTuple` function takes two parameters: `tuple` and `input`. Since an operator can have multiple inputs, `input: Int` indicates which input operator the current tuple is coming from. The parameter `tuple` is either a `Tuple` or an `InputExhausted` signal, indicating all data from an input operator has been exhausted. It returns an `Iterator[Tuple]`, which means zero or more output tuples can be produced following this input. `processTuple` will be called every time when a new input tuple arrives, and called once if the input is exhausted per input operator. 
 
