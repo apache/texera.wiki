@@ -13,10 +13,7 @@ id		tweet
 2		"weather is bad during the day"
 ```
 
-In Texera, each row is called a `Tuple`, and each column is called a `Field`.
-
-In this dataset, we have 2 columns, namely `id` of the integer type and `tweet` of the string type. This information is called a `Schema`.
-A `schema` contains a list of `attributes`, and each `attribute` has an `name` (name of the column) and a `type` (data type of the column)
+Each row is called a `Tuple`, and each column is called a `Field`.
 
 ```scala
 // get the value of a field by column name
@@ -27,6 +24,8 @@ tuple1.getField("tweet") // result: "today is a good day"
 tuple1.get(0) // result: 1
 ```
 
+In this dataset, we have 2 columns, namely `id` of the integer type and `tweet` of the string type. This information is called a `Schema`.
+A `schema` contains a list of `attributes`, and each `attribute` has an `name` (name of the column) and a `type` (data type of the column).
 
 ```scala
 schema = tuple.getSchema()
@@ -37,12 +36,9 @@ schema.getAttributes().get(1) // Attribute("tweet", AttributeType.String)
 
 ### Example: Regular Expression (regex) operator
 
-An regular expression operator matches a regular expression (regex) on each input tuple.
-For example, if we search the regex "weather" on the "tweet" attribute, then only tuple with id 2 will remain in the output result.
-In other words, the regular expression operator is a kind of `filter()` operation in many programming languages.
+A regular expression operator matches a regular expression (regex) on each input tuple. For example, if we search the regex "weather" on the `tweet` attribute, then only tuple 2 will be the result. In other words, the regular expression operator is a kind of `filter()` operation in many programming languages.
 
-To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short.
-The following code is part of `RegexOpDesc`.
+To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short. The following code is part of `RegexOpDesc`.
 
 ```scala
 class RegexOpDesc extends FilterOpDesc {
@@ -57,13 +53,12 @@ class RegexOpDesc extends FilterOpDesc {
 }
 ```
 
-The regular expression operator needs to take 2 properties from the user, `attribute` (the name of the column to search regex on), and `regex` (the regular expression itself). 
+The regular expression operator needs to take 2 properties from the user, namely `attribute` (the name of the column to search on) and `regex` (the regular expression itself). 
 
-The `@JsonProperty` annotation will let the system know that this property needs to come from user input, and it will automatically generate the corresponding input form in the frontend. 
-Inside `@JsonProperty`, `value = "attribute"` indicates the name of this property, and `required = true` will tell the frontend that this property is required from the user. A detailed description of the property can be written inside `@JsonPropertyDescription` annotation.
+The `@JsonProperty` annotation will let the system know that this property needs to come from the user input, and it will automatically generate the corresponding input form in the frontend. 
+Inside `@JsonProperty`, `value = "attribute"` indicates the name of this property, and `required = true` tells the frontend that this property is required from the user. A detailed description of the property can be written inside `@JsonPropertyDescription` annotation.
 
-
-This operator descriptor also needs to provide information about this operator, including a user friendly name, operator description, the group it belongs to, and number of input/output ports.
+This operator descriptor also needs to provide information about this operator, including a user friendly name, description, the group it belongs to, and number of input/output ports.
 ```scala
   override def operatorInfo: OperatorInfo =
     OperatorInfo(
@@ -75,7 +70,7 @@ This operator descriptor also needs to provide information about this operator, 
     )
 ```
 
-Finally, the operator descriptor needs to specify the operator executor corresponds to it. An `OperatorExecutor`, or `OpExec` for short, contains the actual implementation of the transformation logic. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, it is one type of operator executor configuration that should be used in most of the cases. 
+Finally, the operator descriptor needs to specify its corresponding operator executor. An `OperatorExecutor`, or `OpExec` for short, contains the implementation of the transformation logic in the operator. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, which is one type of operator executor configuration that should be used in most cases. 
 
 ```scala
   override def operatorExecutor: OneToOneOpExecConfig = {
