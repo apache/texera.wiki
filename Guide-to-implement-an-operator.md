@@ -168,10 +168,10 @@ The implementation of `SentimentAnalysisOpExec` extends `MapOpExec` and provides
 
 ### Generic operations
 In texera, we have 4 pre-defined operations you can extend your operation on.
-	-`filter()`: filters out any input tuple if it doesn't satisfy a condition
-	-`map()`: for each input tuple, transforms to exactly one output tuple. 
-	-`flatmap()`: for each input tuple, transforms to a list of output tuples. 
-	-`aggregate()`: performs an aggregation, such as sum, count, average, etc. 
+  - `filter()`: filters out any input tuple if it doesn't satisfy a condition
+  - `map()`: for each input tuple, transforms to exactly one output tuple. 
+  - `flatmap()`: for each input tuple, transforms to a list of output tuples. 
+  - `aggregate()`: performs an aggregation, such as sum, count, average, etc. 
 
 To implement an operator, you can first check if your operator can be implemented using the 4 pre-defined operations: `filter()`, `map()`, `flatMap()`, and `aggregate()`. You can find these pre-defined operations under `texera/workflow/common/operators`. Your own operator implementation should be in `texera/workflow/operators/youroperator`.
 
