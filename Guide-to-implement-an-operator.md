@@ -37,7 +37,7 @@ schema.getAttributes().get(1) // Attribute("tweet", AttributeType.String)
 
 A regular expression operator matches a regular expression (regex) on each input tuple. For example, if we search the regex "weather" on the `tweet` attribute, then only tuple 2 will be the result. In other words, the regular expression operator is a kind of `filter()` operation in many programming languages.
 
-To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short. The following code is part of `RegexOpDesc`.
+To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short. The following code is part of class [`RegexOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/regex/RegexOpDesc.scala) .
 
 ```scala
 class RegexOpDesc extends FilterOpDesc {
@@ -69,7 +69,7 @@ This operator descriptor also needs to provide information about this operator, 
     )
 ```
 
-Finally, the operator descriptor needs to specify its corresponding operator executor. An `OperatorExecutor`, or `OpExec` for short, contains the implementation of the transformation logic in the operator. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, which is one type of operator executor configuration that should be used in most cases. 
+Finally, the operator descriptor needs to specify its corresponding operator executor. An `OperatorExecutor`, or `OpExec` for short, contains the implementation of the processing logic in the operator. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, which is one type of operator executor configuration that should be used in most cases. 
 
 ```scala
   override def operatorExecutor: OneToOneOpExecConfig = {
@@ -107,7 +107,7 @@ Summary: we have gone through the steps to implement a simple regular expression
 
 ### Example 2: Sentiment Analysis operator
 
-A `map()` operation transforms one input tuple to exactly one output tuple.  Next, we'll briefly explain the `map()` type of operators using the Sentiment Analysis operator as an example.
+A `map()` operation processes one input tuple and produces exactly one output tuple.  Next, we'll briefly explain the `map()` type of operators using the Sentiment Analysis operator as an example.
 
 The sentiment analysis operator uses the Stanford NLP package to analyze the sentiment of a text.  Given the example dataset above, the output of this operator looks like this:
 ```
@@ -117,7 +117,7 @@ id		tweet					sentiment
 ```
 
 
-The following code is the implementation of `SentimentAnalysisOpDesc` in Java.
+The following code is the implementation of class [`SentimentAnalysisOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/sentiment/SentimentAnalysisOpDesc.java) in Java.
 
 ```java
 public class SentimentAnalysisOpDesc extends MapOpDesc {
@@ -171,7 +171,7 @@ In Texera, currently we have 4 pre-defined operations you can extend.
   - `flatmap()`: for each input tuple, transforms it to a list of output tuples. 
   - `aggregate()`: performs an aggregation, such as sum, count, average, etc. 
 
-To implement an operator, you can first check if your operator can be implemented using the 4 pre-defined operations. You can find these pre-defined operations under `texera/workflow/common/operators`. Your own operator implementation should be in `texera/workflow/operators/youroperator`.
+To implement an operator, you can first check if your operator can be implemented using the 4 pre-defined operations. You can find these pre-defined operations under [`texera/workflow/common/operators`](https://github.com/Texera/texera/tree/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/common/operators). Your own operator implementation should be in [`texera/workflow/operators/youroperator`](https://github.com/Texera/texera/tree/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators).
 
 ### Low-level OperatorExecutor API
 For more complicated operators, if they cannot be implemented using these operations, then you need to implement `OperatorExecutor` using the following low-level interface.
@@ -190,5 +190,5 @@ trait IOperatorExecutor {
 
 The `open()` and `close()` functions allow you to initialize and dispose any resources (such as opened files), respectively. They will be called once before and after the whole execution by the engine. The important function is `processTuple`, which implements the processing logic inside the operator. 
 
-The `processTuple` function takes two parameters: `tuple` and `input`. Since an operator can have multiple inputs, `input: Int` indicates which input operator the current tuple is coming from. The parameter `tuple` is either a `Tuple` or an `InputExhausted` signal, indicating all data from an input operator has been exhausted. It returns an `Iterator[Tuple]`, which means zero or more output tuples can be produced following this input. `processTuple` will be called every time when a new input tuple arrives, and called once if the input is exhausted per input operator. 
+The `processTuple` function takes two parameters: `tuple` and `input`. Since an operator can have multiple inputs, `input: Int` indicates which input operator the current tuple is coming from. The parameter `tuple` is either a `Tuple` type or an `InputExhausted` type, indicating all data from an input operator has been exhausted. It returns an `Iterator[Tuple]`, which means zero or more output tuples can be produced following this input. `processTuple` will be called every time when a new input tuple arrives, and called once if the input is exhausted per input operator. 
 
