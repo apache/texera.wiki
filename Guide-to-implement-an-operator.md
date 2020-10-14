@@ -15,16 +15,16 @@ id		tweet
 
 In Texera, each row is called a `Tuple`, and each column is called a `Field`.
 ```
-// you can get the value of a field by column name
-tuple1.getField("id") // 1
-tuple1.getField("tweet") // "today is a good day"
+// get the value of a field by column name
+tuple1.getField("id") // result: 1
+tuple1.getField("tweet") // result: "today is a good day"
 
-// you can also get the value by column index
-tuple1.get(0) // 1
+// get the value by column index
+tuple1.get(0) // result: 1
 ```
 
-In this dataset, we have 2 columns, id with integer type, and tweet with string type. This information is called a `Schema`.
-A `schema` contains a list of `attibutes`, each `attribute` has an `name` (name of the column), and a `type` (data type of the column)
+In this dataset, we have 2 columns, namely `id` of the integer type and `tweet` of the string type. This information is called a `Schema`.
+A `schema` contains a list of `attributes`, and each `attribute` has an `name` (name of the column) and a `type` (data type of the column)
 ```scala
 schema = tuple.getSchema()
 schema.getAttributes().get(0) // Attribute("id", AttributeType.Integer)
