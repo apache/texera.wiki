@@ -4,16 +4,16 @@ In this wiki page, we'll explain the basic concepts in Texera and use examples t
 
 ### Basic concepts:
 
-In texera, the user construct a workflow using the frontend, which consists of many operators. Each operator takes the input data from the previous operator, does some transformations, and outputs the data to the next operator. 
+A Texera user constructs a workflow using the frontend, which consists of many operators. Each operator take input data from its previous operator(s), does some computation, and outputs the results to the next operator(s). 
 
-Suppose we have the following data from twitter, each row has an ID and a tweet.
+Suppose we have the following sample records, each of which has an ID and a tweet.
 ```
 id		tweet
 1		"today is a good day"
 2		"weather is bad during the day"
 ```
 
-In Texera, each row is called a `Tuple`, each value in a cell is called a "Field".
+In Texera, each row is called a `Tuple`, and each column is called a `Field`.
 ```
 // you can get the value of a field by column name
 tuple1.getField("id") // 1
