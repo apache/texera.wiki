@@ -1,6 +1,6 @@
 # Synopsis
 
-Texera is a system to support big data analytics as a Web-based service by using declarative GUI-based interactive workflows. 
+Texera is a system to support collaborative data analytics as a Web-based service using declarative GUI-based workflows. 
 
 # Motivation
 
