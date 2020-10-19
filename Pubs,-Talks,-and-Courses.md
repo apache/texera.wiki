@@ -11,7 +11,8 @@ Distributed Dataflows in Texera, Zuozhi Wang, Avinash Kumar, Shengquan Ni, Chen 
 
 # Talks:
 
-* (Oct. 2020) Prof. Li presented Texera at the NDBC conference 2020.  Here are the [slides](https://docs.google.com/presentation/d/1XbKkzNgfH_5Fmpy_2f9CSUI1eHvfMJc4tMjAGzPCBCY/edit#slide=id.g1b3bc34c57_0_0)
+* (Oct. 2020) Prof. Li presented Texera at the NDBC conference 2020.  The title is "Collaborative Interdisciplinary ML-Centric 
+Data Analytics at Scale". Here are the [slides].(https://docs.google.com/presentation/d/1XbKkzNgfH_5Fmpy_2f9CSUI1eHvfMJc4tMjAGzPCBCY/edit#slide=id.g1b3bc34c57_0_0)
 * (Summer 2019) Prof. Li presented Texera at Workday in San Mateo, Megagon Labs in Mountain View, WeWork in Palo Alto, Renmin University in Beijing, and Fudan University in Shanghai.
 * (8/3/2018) Prof. Li presented Texera at a seminar at Alibaba in Seattle.
 * (5/13/2018) Prof. Li presented Texera at a seminar at the [SoCal Social Analytics Workshop](https://sites.google.com/view/socalsocial2018/home) at UCI. The team also presented a demo and a poster at the event.
