@@ -51,6 +51,8 @@ Wait until you see the message `org.eclipse.jetty.server.Server: Started`
 ```
 Wait until you see the message `---------Now we have 1 nodes in the cluster---------`
 
+Note: (if `./scripts/worker.sh` gives permission denied error, just do `chmod 755 scripts/worker.sh` to grant execute permission to the file)
+
 5. Open a browser and access `http://localhost:8080`.
 
 ## 4. Use Texera:
