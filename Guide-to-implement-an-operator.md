@@ -105,7 +105,9 @@ abstract class OperatorDescriptor extends Serializable {
 
 Now this operator will be automatically available in the frontend. We can now start the system and test this operator.
 
-To add an image for this operator, go to `core/new-gui/src/assets/operator_images`, then add an image with the same name as what's specified in the operator registration. For example, for the regex operator, the code `new Type(value = classOf[RegexOpDesc], name = "Regex")` specified a name `Regex`, then the image name should be `Regex.png`. The image file should be in `png` format, with a transparent background, and should be square. 
+To add an image for this operator, go to `core/new-gui/src/assets/operator_images`, then add an image with the same name as what's specified in the operator registration. The image file should be in `png` format, with a transparent background, and should be square. 
+
+For example, for the regex operator, the code `new Type(value = classOf[RegexOpDesc], name = "Regex")` specified a name `Regex`, then the image file name should be `Regex.png`. 
 
 
 Summary: we have gone through the steps to implement a simple regular expression operator. This operator is a type of `filter()` operation. So it's built on top of a set of pre-defined classes, `FilterOpDesc`, `FilterOpExec`, and `FilterOpExecConfig`. 
