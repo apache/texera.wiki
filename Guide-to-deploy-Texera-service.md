@@ -41,8 +41,8 @@ then `sudo vi` to open the config file
 add reverse proxy for http and websocket, use the port number specified in step 2. Notice that `wsapi` entry needs to be on the top
 
 ```
-ProxyPass /twitter /wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
-ProxyPassReverse /twitter /wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
+ProxyPass /twitter/wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
+ProxyPassReverse /twitter/wsapi/ /wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
 
 ProxyPass /twitter http://texera.ics.uci.edu:8300/twitter
 ProxyPassReverse /twitter http://texera.ics.uci.edu:8300/twitter
