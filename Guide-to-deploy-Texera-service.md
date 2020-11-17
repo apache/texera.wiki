@@ -2,7 +2,8 @@
 
 guide to deploy texera service
 
-prerequisites: all packages are properly installed, following https://github.com/Texera/texera/wiki/Getting-Started
+prerequisites: 
+- install all required packages, following https://github.com/Texera/texera/wiki/Getting-Started
 
 ### 1. choose a url name
 for example, `texera.ics.uci.edu/twitter`, then the url name is `/twitter`
@@ -33,12 +34,17 @@ ng build --prod  --deploy-url=/twitter/ --base-href=/twitter/
 - open a new tab in screen, then run `./scripts/worker.sh`
 
 ### 6. set up apache reverse proxy
-apache server must be set up properly, including adding plugins for reverse proxy and websocket reverse proxy
+apache server must be set up properly, including adding modules for reverse proxy and websocket reverse proxy
+
+- install apache2 server, for ubuntu, check https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04-quickstart
+- enable reverse proxy modules on apache2 server, for ubuntu, follow instructions here: https://www.serverlab.ca/tutorials/linux/web-servers-linux/how-to-reverse-proxy-websockets-with-apache-2-4/
+
 
 `cd /etc/apache2/sites-enabled`
 then `sudo vi` to open the config file
 
-add reverse proxy for http and websocket, use the port number specified in step 2. Notice that `wsapi` entry needs to be on the top
+Add reverse proxy for http and websocket, use the port number specified in step 2. Add the following config in between `<VirtualHost *:80> </VirtualHost>`. Notice that `wsapi` entry needs to be on the top
+
 
 ```
 ProxyPass /twitter/wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
@@ -47,6 +53,9 @@ ProxyPassReverse /twitter/wsapi/ ws://texera.ics.uci.edu:8300/twitter/wsapi/
 ProxyPass /twitter http://texera.ics.uci.edu:8300/twitter
 ProxyPassReverse /twitter http://texera.ics.uci.edu:8300/twitter
 ```
+
+- replace first `/twitter` after `ProxyPass` and `ProxyPassReverse` with your own name
+- replace the url afterwards with your own url and ports
 
 restart apache service
 `sudo service apache2 restart`
