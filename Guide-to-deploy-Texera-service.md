@@ -4,10 +4,10 @@ guide to deploy texera service
 
 prerequisites: all packages are properly installed, following https://github.com/Texera/texera/wiki/Getting-Started
 
-### 1. choose a url name, 
+### 1. choose a url name
 for example, `texera.ics.uci.edu/twitter`, then the url name is `/twitter`
 
-### 2. change backend config,
+### 2. change backend config
 - open  `conf/web-config.yml` 
 - under `applicationContextPath`, put in the url name, `applicationContextPath: /twitter`
 - under `applicationConnectors` and `adminConnectors`, change port numbers if multiple texera instances are running. 
@@ -20,7 +20,7 @@ sbt clean
 sbt compile
 ```
 
-### 4. build frontend, 
+### 4. build frontend
 notice the extra options in ng build, "/" is needed both before and after the url name in both options
 ```
 cd new-gui
