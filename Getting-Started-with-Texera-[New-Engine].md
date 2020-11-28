@@ -1,4 +1,4 @@
-Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the Country Sales Data. The sales data has been downloaded from eforexcel.com and has 100 rows of data.
+Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the [Country Sales Data](https://github.com/Texera/texera/files/5610224/CountrySalesData.csv.txt). The sales data has been downloaded from eforexcel.com and has 100 rows of data.
 
 In particular we will be creating a workflow on Texera Web UI to - 1) reading data out of the file, 2) filtering relevant data using a keyword search, 3) doing the aggregation.
 
