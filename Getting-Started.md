@@ -56,21 +56,26 @@ Note: (if `./scripts/worker.sh` gives permission denied error, just do `chmod 75
 5. Open a browser and access `http://localhost:8080`.
 
 ## 4. Use Texera:
-Please follow the following video on how to use the system: 
-[https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be](https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be)
+Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the [Country Sales Data](https://github.com/Texera/texera/files/5609884/CountrySalesData.txt). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
 
-### The following are the detailed instructions.
-1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name. ![Picture1](https://user-images.githubusercontent.com/29085090/60057477-7f373d00-9699-11e9-9c16-4365b94a2061.png)
-The operator is red currently because it’s incomplete. As we finish its property and connect it with another operator, the red warning will be gone.
+ In particular we will be creating a workflow on Texera Web UI to - 1) reading data out of the file, 2) filtering relevant data using a keyword search, 3) doing the aggregation.
 
-2. Drag other operators to filter the data coming from the source operator. Click the “_Search_” tab, then drag the “_Keyword Search_” operator. Connect the link from “_Source: Scan_” to “_Keyword Search_”. Put “_trump_” in the _query_ field, select “_text_” in the _attribute list_, select “_scan_” in _matching type_, and type in “trump result” in _span list name_. You can either leave the _lucene analyzer_ field empty, or type in “_standard_”.
-There are many other operators that the user can use to filter out / analyze the data. Some popular ones are “_Projection_” operator to filter out the columns or “_Sentiment Analysis_” to compute the sentiment of the data.
-![Picture1](https://user-images.githubusercontent.com/29085090/60057522-bc9bca80-9699-11e9-905b-66a7cb414531.png)
+**1. Read Data** - Drag and drop the `CSV File Scan` operator from the `Source` operator type, onto the canvas. On the right hand side, the `Properties Editor Panel` for the `CSV File Scan` operator appears. Fill in the absolute file path of the downloaded `Sales Data` file on your system. The delimiter has been set to `,` by default for the user's ease. Check the `header` option to tell the system that the file has a header row at the top. At this point, your canvas looks like below.
+![Screen Shot 2020-11-27 at 4 57 18 PM](https://user-images.githubusercontent.com/3867317/100490656-bea95a80-30d1-11eb-82e0-961ae4db07b6.png)
 
-3. To complete the workflow, click “View Results” tab, drag the “_View Result_” operator, and connect it to the output of the last operator in the workflow. Then run the workflow by clicking **Run** on the top-right-hand corner in the browser. After the execution has been completed, your result will be available at the result panel on the bottom. ![Picture1](https://user-images.githubusercontent.com/29085090/60057562-e1903d80-9699-11e9-90db-2a9852a543da.png)
-The user can also click on each of the rows inside the result panel to view the detail of the execution result. ![Picture1](https://user-images.githubusercontent.com/29085090/60057610-0edceb80-969a-11e9-848f-967cb909d25c.png)
+**2. Filter Relevant Data** - Add a `Regular Expression` operator from the `Search` operator type and add it next to the `CSV File Scan` operator. The two operators should get connected automatically. If not, please connect them. The connection signifies flow of data from the `CSV File Scan` operator to `Regular Experssion` operator. 
 
-4. If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
+Now, let's edit the properties of the `Regular Expression` operator using the panel on the right. Set the data column on which you want to perform search, as the `Attribute`. The `Regex` property is the expression that you want to search. For our sales data analysis task, `Attribute` is `Region` and `Regex` is Europe. Check the `Case Insensitive` box for a case insensitive search. The canvas now looks like below. 
+![Screen Shot 2020-11-27 at 5 09 35 PM](https://user-images.githubusercontent.com/3867317/100490811-578ca580-30d3-11eb-8209-65c25329686c.png)
+
+**3. Aggregation** - Add an `Aggregate` operator from the `Utilities` type and connect it to the `Regular Expression` operator.  On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. The data column to be averaged is `Units Sold` and is set in the `Attribute` property. We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and select `Item Type` from the drop down. The canvas looks like below. 
+![Screen Shot 2020-11-27 at 5 16 32 PM](https://user-images.githubusercontent.com/3867317/100490904-50b26280-30d4-11eb-8967-8e1db1957d03.png)
+
+Lastly, add a `View Results` operator from the `View Results` type and the end of the workflow. Notice that the `Run` button now is enabled. Click it to Run the worklow. The results appear at the bottom.
+![Screen Shot 2020-11-27 at 5 18 35 PM](https://user-images.githubusercontent.com/3867317/100490931-9a02b200-30d4-11eb-898b-25f60f1c8aa7.png)
+
+
+If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
 
 ## 5. Developing Frontend.
