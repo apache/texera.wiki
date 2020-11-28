@@ -6,7 +6,7 @@ June 2019
 Texera is an open-source system that allows users to formulate a data-analysis job as a workflow using a Web-based graphical user interface (GUI). 
 
 ## 1. Install packages:
-1. Install `Java JDK 8 (Java Development Kit)` for running the backend engine of Texera
+1. Install `Java JDK 8 (Java Development Kit)` for running the backend engine of Texera and set JAVA_HOME in your path.
 2. Install `Maven` for building the project
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * On Mac, install Homebrew, then execute `brew install maven` in the terminal.
