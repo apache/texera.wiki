@@ -56,7 +56,7 @@ Note: (if `./scripts/worker.sh` gives permission denied error, just do `chmod 75
 5. Open a browser and access `http://localhost:8080`.
 
 ## 4. Use Texera:
-Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the [[statics/files/CountrySalesData.csv]]. The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
+Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the [CountrySalesData](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
 
  In particular we will be creating a workflow on Texera Web UI to - 1) reading data out of the file, 2) filtering relevant data using a keyword search, 3) doing the aggregation.
 
