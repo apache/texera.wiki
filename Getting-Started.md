@@ -71,7 +71,7 @@ Now, let's edit the properties of the `Regular Expression` operator using the pa
 **3. Aggregation** - Add an `Aggregate` operator from the `Utilities` type and connect it to the `Regular Expression` operator.  On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. Next, in the drop down below, set the data column to be averaged as `Units Sold`. We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. The canvas looks like below. 
 ![Workflow-step-3](statics/files/Workflow-step-3.png)
 
-Lastly, add a `View Results` operator from the `View Results` type and the end of the workflow. Notice that the `Run` button now is enabled. Click it to Run the worklow. The results appear at the bottom.
+Lastly, add a `View Results` operator from the `View Results` type at the end of the workflow. Notice that the `Run` button now is enabled. Click it to Run the worklow. The results appear at the bottom.
 ![Workflow-step-4](statics/files/Workflow-step-4.png)
 
 
