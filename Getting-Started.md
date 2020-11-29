@@ -56,7 +56,7 @@ Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmo
 
 ### Web UI Overview
 
-![Web-UI-Overview](statics/images/texera-web-ui-overview.png)
+
 
 1. **Operator Library/Menu**: 
 
