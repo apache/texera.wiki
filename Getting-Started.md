@@ -98,8 +98,7 @@ We will be creating a workflow on Texera Web UI to
 * Select the `Regular Expression` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `Regular Expression` operator should appear.
 * In the dropdown menu set the data column on which you want to perform the search. The `Regex` property is the expression that you want to search. The column is `Region` and regex is `Europe`. 
 
-The canvas now should look like below. 
-![Workflow-step-2](statics/files/Workflow-step-2.png)
+![add-regular-expression-operator.gif](statics/gifs/add-regular-expression-operator.gif)
 
 **3. Aggregation**
 * Drag and drop an `Aggregate` operator from the `Utilities` type onto the Workflow Canvas and connect it to the `Regular Expression` operator. 
@@ -108,8 +107,7 @@ The canvas now should look like below.
 * In the input box of `Result Attribute`, give the name of the aggregated value. For example, let's use `units-sold-per-type`.
 * We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. 
 
-The canvas should look like below. 
-![Workflow-step-3](statics/files/Workflow-step-3.png)
+![add-aggregation-operator.gif](statics/gifs/add-aggregation-operator.gif)
 
 **4. View Result**
 
@@ -118,7 +116,8 @@ The canvas should look like below.
 **5. Run the workflow**
 
 Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. Some green status messages will be labeled on the operators to indicate the process of the execution. 
-![Workflow-step-4](statics/files/Workflow-step-4.png)
+
+![add-view-result-and-run.gif](statics/gifs/add-view-result-and-run.gif)
 
 If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
