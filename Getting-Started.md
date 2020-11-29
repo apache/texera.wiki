@@ -89,8 +89,7 @@ We will be creating a workflow on Texera Web UI to
  * The delimiter has been set to `,` by default. 
  * Check the `header` option to indicate that the file has a header row at the top. 
 
-At this point, your canvas should look like below.
-![Workflow-step-1](statics/files/Workflow-step-1.png)
+![add-csv-scan-operator.gif](statics/gifs/add-csv-scan-operator.gif)
 
 **2. Filtering Using Regex** 
 
