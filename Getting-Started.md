@@ -55,6 +55,8 @@ Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmo
 ## 4. Use Texera:
 
 ### Web UI Overview
+
+![Web-UI-Overview](statics/images/texera-web-ui-overview.png)
  - **Operator Library/Menu**: 
 
    It is located on the left-hand side of the Web UI, separated into multiple dropdown menus based on the operator type, e.g., Source Operator, Search Operator, etc. You can drag and drop an operator from these dropdown menus onto the Workflow Canvas.
