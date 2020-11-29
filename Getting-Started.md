@@ -56,24 +56,66 @@ Note: (if `./scripts/worker.sh` gives permission denied error, just do `chmod 75
 5. Open a browser and access `http://localhost:8080`.
 
 ## 4. Use Texera:
-Following are detailed instructions to analyze data from a csv file using Texera system. We will be calculating the average sales per Item-type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
 
- In particular we will be creating a workflow on Texera Web UI to - 1) reading data out of the file, 2) filtering relevant data using a keyword search, 3) doing the aggregation.
+### Web UI Overview
+ - **Operator Library/Menu**: 
 
-**1. Read Data** - Drag and drop the `CSV File Scan` operator from the `Source` operator type, onto the canvas. On the right hand side, the `Properties Editor Panel` for the `CSV File Scan` operator appears. Fill in the absolute file path of the downloaded `Sales Data` file on your system. The delimiter has been set to `,` by default for the user's ease. Check the `header` option to tell the system that the file has a header row at the top. At this point, your canvas looks like below.
+   It is located on the left-hand side of the Web UI, separated into multiple dropdown menus based on the operator type, e.g., Source Operator, Search Operator, etc. You can drag and drop an operator from these dropdown menus onto the Workflow Canvas.
+
+ - **Workflow Canvas**:
+
+   It is the main playground in the middle of the Web UI, where you can drag and drop Operators from the Operator Library onto it. Each operator is shown as a square box and connected with other operators with arrowed links which indicates the data flow.
+
+ - **Properties Editor Panel**:
+
+   It is located on the right-hand side of the Web UI when you highlight a specific operator (by clicking on it) in the Workflow Canvas. You can customize the properties of the selected operator, for example, set the keyword for a filter. When the selected operator is configured correctly, a green ring will surround it; while a red ring usually indicates an error in configuration or connection to other operators.
+
+ - **Result Panel**:
+   It is located at the bottom of the Web UI, down below the Workflow Canvas. By default or when there is no result, it is hidden. You can click on the little up arrow to expand this panel. When a workflow is finished running, the result panel will pop up with the data. You may slide up and down or left and right to view the data inside the panel.  
+
+
+The following are detailed instructions to create a workflow to analyze data from a csv file using Texera system. More specifically, the workflow will calculate the average sales per Item-type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
+
+We will be creating a workflow on Texera Web UI to 
+  1. read the data from a file;
+  2. filter the relevant data based on the keyword(s);
+  3. perform an aggregation.
+
+**1. Read Data**  
+ * Drag and drop the `CSV File Scan` operator from the `Source` operator type, onto the Workflow Canvas.  
+ * Select the `CSV File Scan` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `CSV File Scan` operator should appear.
+ * Fill in the absolute file path of the downloaded `Sales Data` file on your OS. 
+ * The delimiter has been set to `,` by default for the user's ease. 
+ * Check the `header` option to indicate that the file has a header row at the top. 
+
+At this point, your canvas should look like below.
 ![Workflow-step-1](statics/files/Workflow-step-1.png)
 
-**2. Filter Relevant Data** - Add a `Regular Expression` operator from the `Search` operator type and add it next to the `CSV File Scan` operator. The two operators should get connected automatically. If not, please connect them. The connection signifies flow of data from the `CSV File Scan` operator to `Regular Experssion` operator. 
+**2. Filter Relevant Data** 
 
-Now, let's edit the properties of the `Regular Expression` operator using the panel on the right. Set the data column on which you want to perform search, in the drop down. The `Regex` property is the expression that you want to search. For our sales data analysis task, column is `Region` and `Regex` is `Europe`. The canvas now looks like below. 
+* Drag and drop a `Regular Expression` operator from the `Search` operator type and place it to the right of the `CSV File Scan` operator on the Workflow Canvas. 
+* The two operators should get connected automatically (an arrow from `CSV File Operator` to `Regular Expression`). If not, please connect them manually by clicking and dragging on the grey dot of the first operator to the second operator. The connection signifies the flow of data from the `CSV File Scan` operator to the `Regular Expression` operator. 
+* Select the `Regular Expression` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `Regular Expression` operator should appear.
+* Set the data column on which you want to perform the search, in the dropdown menu. The `Regex` property is the expression that you want to search. For our sales data analysis task, the column is `Region` and `Regex` is `Europe`. 
+
+The canvas now should look like below. 
 ![Workflow-step-2](statics/files/Workflow-step-2.png)
 
-**3. Aggregation** - Add an `Aggregate` operator from the `Utilities` type and connect it to the `Regular Expression` operator.  On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. Next, in the drop down below, set the data column to be averaged as `Units Sold`. We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. The canvas looks like below. 
+**3. Aggregation**
+* Drag and drop an `Aggregate` operator from the `Utilities` type onto the Workflow Canvas and connect it to the `Regular Expression` operator. 
+* On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. 
+* In the dropdown menu below, set the data column to be averaged as `Units Sold`. 
+* We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. 
+
+The canvas should look like below. 
 ![Workflow-step-3](statics/files/Workflow-step-3.png)
 
-Lastly, add a `View Results` operator from the `View Results` type at the end of the workflow. Notice that the `Run` button now is enabled. Click it to Run the worklow. The results appear at the bottom.
-![Workflow-step-4](statics/files/Workflow-step-4.png)
+**4. View Result**
+* Drag and drop a `View Results` operator from the `View Results` type onto the Workflow Canvas and connect it to the `Aggregate` opeator as the end of the workflow.
 
+**5. Run the workflow**
+Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. And some green status messages will be labeled on the operators located on the Workflow Canvas to indicate the process of the execution. 
+![Workflow-step-4](statics/files/Workflow-step-4.png)
 
 If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
