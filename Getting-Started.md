@@ -111,9 +111,11 @@ The canvas should look like below.
 ![Workflow-step-3](statics/files/Workflow-step-3.png)
 
 **4. View Result**
+
 * Drag and drop a `View Results` operator from the `View Results` type onto the Workflow Canvas and connect it to the `Aggregate` opeator as the end of the workflow.
 
 **5. Run the workflow**
+
 Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. And some green status messages will be labeled on the operators located on the Workflow Canvas to indicate the process of the execution. 
 ![Workflow-step-4](statics/files/Workflow-step-4.png)
 
