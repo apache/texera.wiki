@@ -6,7 +6,7 @@
 
 [Getting Started](https://github.com/Texera/texera/wiki/Getting-Started)
 
-[Developer's Guide](https://github.com/Texera/texera/wiki/Developers'-Guide)
+[Guide for Developers](https://github.com/Texera/texera/wiki/Guide-for-Developers)
 
 [Development Documentation](https://github.com/Texera/texera/wiki/Guide-to-implement-an-operator)
 
