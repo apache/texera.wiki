@@ -1,7 +1,7 @@
 # Texera Documentation
 [https://github.com/Texera/texera](https://github.com/Texera/texera)
 
-Texera is an open-source system that supports collaborative data analytics using workflows. 
+Texera is an open-source system that supports collaborative data analytics at scale using Web-based workflows. 
 
 ## 1. Install packages:
 1. Install `Java JDK 8 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
