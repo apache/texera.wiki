@@ -34,7 +34,7 @@ Then build the project.
 ```console
 ./scripts/build.sh
 ```
-This could take around 2 minutes to 6 minutes.
+Depending on your environment, it may take a few minutes (around 2 minutes to 6 minutes).
 
 3. Start the Texera Web server. In the `core` directory:
 ```console
