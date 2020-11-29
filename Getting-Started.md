@@ -114,11 +114,12 @@ The canvas should look like below.
 
 **5. Run the workflow**
 
-Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. And some green status messages will be labeled on the operators located on the Workflow Canvas to indicate the process of the execution. 
+Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. Some green status messages will be labeled on the operators to indicate the process of the execution. 
 ![Workflow-step-4](statics/files/Workflow-step-4.png)
 
 If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
+In case the workflow doesn't work as expected, you can try to "Refresh" the page, and click the "Run" button again.
 
 ## 5. Developing Frontend.
 This is for developers that work on the frontend part of the project. 
