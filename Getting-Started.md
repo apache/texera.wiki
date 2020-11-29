@@ -89,12 +89,12 @@ We will be creating a workflow on Texera Web UI to
 At this point, your canvas should look like below.
 ![Workflow-step-1](statics/files/Workflow-step-1.png)
 
-**2. Filter Relevant Data** 
+**2. Filtering Using Regex** 
 
 * Drag and drop a `Regular Expression` operator from the `Search` operator type and place it to the right of the `CSV File Scan` operator on the Workflow Canvas. 
 * The two operators should get connected automatically (an arrow from `CSV File Operator` to `Regular Expression`). If not, please connect them manually by clicking and dragging on the grey dot of the first operator to the second operator. The connection signifies the flow of data from the `CSV File Scan` operator to the `Regular Expression` operator. 
 * Select the `Regular Expression` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `Regular Expression` operator should appear.
-* Set the data column on which you want to perform the search, in the dropdown menu. The `Regex` property is the expression that you want to search. For our sales data analysis task, the column is `Region` and `Regex` is `Europe`. 
+* In the dropdown menu set the data column on which you want to perform the search. The `Regex` property is the expression that you want to search. The column is `Region` and regex is `Europe`. 
 
 The canvas now should look like below. 
 ![Workflow-step-2](statics/files/Workflow-step-2.png)
