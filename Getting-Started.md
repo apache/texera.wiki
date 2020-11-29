@@ -1,5 +1,4 @@
 # Texera Documentation
-[https://github.com/Texera/texera](https://github.com/Texera/texera)
 
 Texera is an open-source system that supports collaborative data analytics at scale using Web-based workflows. 
 
