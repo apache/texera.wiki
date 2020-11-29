@@ -82,7 +82,7 @@ We will be creating a workflow on Texera Web UI to
 **1. Read Data**  
  * Drag and drop the `CSV File Scan` operator from the `Source` operator type, onto the Workflow Canvas.  
  * Select the `CSV File Scan` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `CSV File Scan` operator should appear.
- * Fill in the absolute file path of the downloaded `Sales Data` file on your OS. 
+ * Fill in the absolute file path of the downloaded `CountrySalesData.csv` file on your OS. 
  * The delimiter has been set to `,` by default for the user's ease. 
  * Check the `header` option to indicate that the file has a header row at the top. 
 
