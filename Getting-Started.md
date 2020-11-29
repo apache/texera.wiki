@@ -72,18 +72,18 @@ Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmo
 
 ### Create the first workflow
 
-The following are detailed instructions to create a workflow to analyze data from a csv file using the Texera system. More specifically, the workflow will calculate the average sales per Item-type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
+The following are detailed instructions to create a workflow to analyze data from a csv file using the Texera system. More specifically, the workflow will calculate the average sales per item type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
 
 We will be creating a workflow on Texera Web UI to 
-  1. read the data from a file;
-  2. filter the relevant data based on the keyword(s);
+  1. read the data from the file;
+  2. filter the relevant data based on keywords;
   3. perform an aggregation.
 
 **1. Read Data**  
- * Drag and drop the `CSV File Scan` operator from the `Source` operator type, onto the Workflow Canvas.  
+ * Drag and drop the `CSV File Scan` operator from the `Source` operator type onto the Workflow Canvas.  
  * Select the `CSV File Scan` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `CSV File Scan` operator should appear.
  * Fill in the absolute file path of the downloaded `CountrySalesData.csv` file on your OS. 
- * The delimiter has been set to `,` by default for the user's ease. 
+ * The delimiter has been set to `,` by default. 
  * Check the `header` option to indicate that the file has a header row at the top. 
 
 At this point, your canvas should look like below.
