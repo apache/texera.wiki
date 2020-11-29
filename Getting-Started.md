@@ -8,7 +8,7 @@ Texera is an open-source system that supports collaborative data analytics at sc
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * On Mac, install Homebrew, then execute `brew install maven` in the terminal.
 * On Ubuntu, execute `apt-get install maven`.
-3. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html
+3. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using sdkman to install sbt because sbt installed using brew has problem with Java 8. The issue is documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
 4. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
