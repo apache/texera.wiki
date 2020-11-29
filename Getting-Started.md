@@ -103,6 +103,7 @@ The canvas now should look like below.
 * Drag and drop an `Aggregate` operator from the `Utilities` type onto the Workflow Canvas and connect it to the `Regular Expression` operator. 
 * On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. 
 * In the dropdown menu below, set the data column to be averaged as `Units Sold`. 
+* On the input box of `Result Attribute`, give a name of the aggregated value. For example let's use `xx`
 * We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. 
 
 The canvas should look like below. 
