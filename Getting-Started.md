@@ -6,7 +6,7 @@ June 2019
 Texera is an open-source system that allows users to formulate a data-analysis job as a workflow using a Web-based graphical user interface (GUI). 
 
 ## 1. Install packages:
-1. Install `Java JDK 8 (Java Development Kit)` for running the backend engine of Texera and set JAVA_HOME in your path.
+1. Install `Java JDK 8 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
 2. Install `Maven` for building the project
 * On Windows, follow this guide: [https://www.mkyong.com/maven/how-to-install-maven-in-windows/](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * On Mac, install Homebrew, then execute `brew install maven` in the terminal.
@@ -15,7 +15,7 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 4. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-5. Install `Node.js` and `npm` (Install a LTS version instead of the latest. Currently it’s version 12.x)     
+5. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently it’s version 14.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ## 2. Install:
@@ -73,8 +73,9 @@ Note: (if `./scripts/worker.sh` gives permission denied error, just do `chmod 75
  - **Result Panel**:
    It is located at the bottom of the Web UI, down below the Workflow Canvas. By default or when there is no result, it is hidden. You can click on the little up arrow to expand this panel. When a workflow is finished running, the result panel will pop up with the data. You may slide up and down or left and right to view the data inside the panel.  
 
+### Create the first workflow
 
-The following are detailed instructions to create a workflow to analyze data from a csv file using Texera system. More specifically, the workflow will calculate the average sales per Item-type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
+The following are detailed instructions to create a workflow to analyze data from a csv file using the Texera system. More specifically, the workflow will calculate the average sales per Item-type for Europe from the [CountrySalesData.csv](statics/files/CountrySalesData.csv). The sales data has been downloaded from [eforexcel.com](http://eforexcel.com/wp/downloads-18-sample-csv-files-data-sets-for-testing-sales/) and has 100 rows of data. 
 
 We will be creating a workflow on Texera Web UI to 
   1. read the data from a file;
@@ -112,7 +113,7 @@ The canvas should look like below.
 
 **4. View Result**
 
-* Drag and drop a `View Results` operator from the `View Results` type onto the Workflow Canvas and connect it to the `Aggregate` opeator as the end of the workflow.
+* Drag and drop a `View Results` operator from the `View Results` type onto the Workflow Canvas and connect it to the `Aggregate` operator as the end of the workflow.
 
 **5. Run the workflow**
 
@@ -140,7 +141,7 @@ We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folde
 Difference between `ng serve` and `npm run build`
 `ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
 `npm run build` is the command for users. It will optimize the frontend code so that it can run much faster. However, it won't refresh the pages when you change the code.
-Thus, `ng serve` is recommended when you are developing Texera frontend.
+Thus, `ng serve` is recommended when you are developing the Texera frontend.
 
 ### Testing the frontend. 
 Before merging your code to the master branch, you need to pass the previous unit tests first.
@@ -168,22 +169,22 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 
 
 ### Run the backend engine in IntelliJ
-The easiest way to run the web server is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
+The easiest way to run the webserver is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
 
 
 To run the controller process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
-Wait for the process to start up. If you can find the following messages, then the controller process is succesfully started. 
+Wait for the process to start up. If you can find the following messages, then the controller process is successfully started. 
 - `[main] [akka.remote.Remoting] Remoting now listens on addresses:`
 - `org.eclipse.jetty.server.Server: Started`
 
-To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the the following prompt, then it means you have succesfully started the Texera server based on Amber engine.
+To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
 
 ```
----------Now we have 1 nodes in the cluster---------
+---------Now we have 1 node in the cluster---------
 ``` 
 
 ### Run the backend engine in the command line
-If you want to run the backend engine in the command line instead of running it in intelliJ, then you can run `scripts/server.sh`, and then `scripts/worker.sh` in a separate tab.
+If you want to run the backend engine in the command line instead of running it in IntelliJ, then you can run `scripts/server.sh`, and then `scripts/worker.sh` in a separate tab.
 
 
 
@@ -200,7 +201,7 @@ mvn clean install
 java -jar web/target/web-0.1.0.jar server web/sample-config.yml
 ```
 
-### Use IntelliJ or Eclipse to develop backend.
+### Use IntelliJ or Eclipse to develop the backend.
 
 Here are the instructions to import the backend project into Eclipse. Importing it into IntelliJ is very similar.
 1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
