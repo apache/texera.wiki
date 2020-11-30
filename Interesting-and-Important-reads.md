@@ -33,3 +33,6 @@
 
 #### Practices in Data Processing (batch and stream)
 * [Article series by LinkedIn's Kartik Paramasivam](https://engineering.linkedin.com/blog/2016/06/stream-processing-hard-problems-part-1-killing-lambda)
+
+#### Software Design Concepts
+* [Dependency Injection](http://www.jamesshore.com/v2/blog/2006/dependency-injection-demystified)
