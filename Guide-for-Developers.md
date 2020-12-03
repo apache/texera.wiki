@@ -44,7 +44,7 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
 3. In the next window, make sure `Project JDK` is set. Click OK. 
 4. IntelliJ should import and build this Scala project. 
-5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatter".
+5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted". Note: you PR needs to pass the format lint check; to check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`.
 
 
 ### Run the backend engine in IntelliJ
