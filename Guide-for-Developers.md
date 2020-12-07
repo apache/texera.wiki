@@ -31,7 +31,7 @@ To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`,
 ### Run the backend engine in the command line
 If you want to run the backend engine in the command line instead of running it in IntelliJ, then you can run `scripts/server.sh`, and then `scripts/worker.sh` in a separate tab.
 
-## 2. Developing Frontend .
+## 2. Developing Frontend
 
 This is for developers that work on the frontend part of the project.  This step is NOT needed if you develop the backend only.
 
@@ -53,7 +53,11 @@ Wait for some time and the server will get started. Open a browser and access `h
 
 
 ### Develop Frontend using VS Code
-We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
+We use VSCode for GUI Development. 
+
+Follow the instructions at https://code.visualstudio.com/download to install VSCode. 
+
+In VS Code, open the `new-gui` folder. VSCode will recommend some plugins to install. Follow the prompt to install those plugins. 
 
 Difference between `ng serve` and `npm run build`
 `ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
