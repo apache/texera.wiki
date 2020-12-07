@@ -80,4 +80,6 @@ Run the following command
 ```
 npm run build
 ```
-It will optimize the frontend code so that it can run much faster.  Use your browser to access `http://localhost:8080`.
+This command will optimize the frontend code to make it run faster.  This step will take a while.  After that, use your browser to access `http://localhost:8080`.
+
+Congratulations!
