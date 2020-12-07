@@ -69,18 +69,15 @@ Difference between `ng serve` and `npm run build`
 Thus, `ng serve` is recommended when you are developing the Texera frontend.
 
 ### Testing the frontend. 
-Before merging your code to the master branch, you need to pass the previous unit tests first.
-1. Open a command line and navigate to the repository.
-2. Navigate to the `core/new-gui` directory
-3. start the test
+Before merging your code to the master branch, you need to pass the existing unit tests first.
+1. Open a command line. Navigate to the `core/new-gui` directory.
+2. Start the test:
 ```
 ng test
 ```
-4. wait for some time and the test will get started.
+3. Wait for some time and the test will get started.
 You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
 The unit tests should be written inside `.spec.ts` file.
-
-
 
 
 ## 3. Setup Backend Development (Old Java Engine, Deprecated).
