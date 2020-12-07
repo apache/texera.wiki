@@ -52,7 +52,7 @@ ng serve
 Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
 
-### Develop Frontend using VS Code
+### Develop frontend using VS Code
 
 We use VS Code for GUI Development. 
 
@@ -62,13 +62,7 @@ In VS Code, open the `new-gui` folder. VS Code will recommend some plugins to in
 
 Use VS Code to make changes to the frontend.  Every time you save the changes, the browser will automatically refresh to show the latest front end.  This auto-refresh is done by the process started by `ng serve`.
 
-
-Difference between `ng serve` and `npm run build`
-`ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
-`npm run build` is the command for users. It will optimize the frontend code so that it can run much faster. However, it won't refresh the pages when you change the code.
-Thus, `ng serve` is recommended when you are developing the Texera frontend.
-
-### Testing the frontend. 
+### Testing the frontend 
 Before merging your code to the master branch, you need to pass the existing unit tests first.
 1. Open a command line. Navigate to the `core/new-gui` directory.
 2. Start the test:
@@ -80,32 +74,10 @@ You should also write some unit tests to cover your code. When others need to ch
 The unit tests should be written inside `.spec.ts` file.
 
 
-## 3. Setup Backend Development (Old Java Engine, Deprecated).
+### Deploy the frontend to the production environment
 
-### Building and Running the backend server. 
-1. Navigate to the `core` directory.
-2. If you have changed the code in the backend, then you should rebuild the backend. You can skip this if you don't make changes to the frontend.
+Run the following command
 ```
-mvn clean install
+npm run build
 ```
-3. To start the backend server, run:
-```
-java -jar web/target/web-0.1.0.jar server web/sample-config.yml
-```
-
-### Use IntelliJ or Eclipse to develop the backend.
-
-Here are the instructions to import the backend project into Eclipse. Importing it into IntelliJ is very similar.
-1. Go to **file->import** in eclipse (be sure to choose import, NOT new project)
-2. Select **Maven -> Existing Maven Projects** (be sure to choose this, NOT java project, NOT git project).
-![Eclipse Maven Window](https://docs.google.com/drawings/d/11ayMD9vbKqxT698B4qzAA2vYfLbbHyLtjD9Q-q71aE0/pub?w=688&h=729)
-3. In the next window choose the path of the repository (texera folder you just cloned) in the RootDirectory field.
-![Eclipse Maven Window 2](https://docs.google.com/drawings/d/1LlkgHdGq1p2vVfZ85YBzGE_kmSZIi4TQ0ayv9cFOsYY/pub?w=728&h=719)
-4. Click finish to import the projects.
-5. Wait for Maven to download all the dependencies and build the project. It may take a long time for the first time.
-
-
-## 4. Related Links:
-Texera Project: [https://github.com/Texera/texera](https://github.com/Texera/texera)
-
-Texera Wiki: [https://github.com/Texera/texera/wiki](https://github.com/Texera/texera/wiki)
+It will optimize the frontend code so that it can run much faster.  Use your browser to access `http://localhost:8080`.
