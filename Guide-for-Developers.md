@@ -18,7 +18,9 @@ Navigate to the `core/new-gui` directory and start the frontend development serv
 ng serve
 ```
 Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`.
+
 In order for the frontend to work properly, you also need to start the backend server, see the instructions in the next section.
+
 ### Develop Frontend using VS Code
 We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
 
