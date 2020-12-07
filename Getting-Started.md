@@ -14,6 +14,7 @@ Texera is an open-source system that supports collaborative data analytics at sc
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 5. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently it’s version 14.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/)
+* Follow [this guide](https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/) to install latest LTS version on Ubuntu
 
 ## 2. Clone the Texera project:
 1. Open a command line and navigate to a directory where you want to install the Texera project.
