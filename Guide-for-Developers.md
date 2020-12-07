@@ -53,11 +53,15 @@ Wait for some time and the server will get started. Open a browser and access `h
 
 
 ### Develop Frontend using VS Code
-We use VSCode for GUI Development. 
 
-Follow the instructions at https://code.visualstudio.com/download to install VSCode. 
+We use VS Code for GUI Development. 
 
-In VS Code, open the `new-gui` folder. VSCode will recommend some plugins to install. Follow the prompt to install those plugins. 
+Follow the instructions at https://code.visualstudio.com/download to install VS Code. 
+
+In VS Code, open the `new-gui` folder. VS Code will recommend some plugins to install. Follow the prompt to install those plugins. 
+
+Use VS Code to make changes to the frontend.  Every time you save the changes, the browser will automatically refresh to show the latest front end.  This auto-refresh is done by the process started by `ng serve`.
+
 
 Difference between `ng serve` and `npm run build`
 `ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
