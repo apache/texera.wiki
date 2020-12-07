@@ -5,8 +5,13 @@ Please follow [this guide](https://github.com/Texera/texera/wiki/Getting-Started
 ## 1. Developing Frontend.
 This is for developers that work on the frontend part of the project. 
 ### Install Angular CLI
-You need to install Angular CLI to build and run the new GUI. Install the latest version.
-https://cli.angular.io/
+You need to install Angular CLI to build and run the new GUI. 
+```
+npm install -g @angular/cli
+npm install
+```
+Ignore those warnings.
+
 ### Start the frontend development server
 Navigate to the `core/new-gui` directory and start the frontend development server:
 ```
