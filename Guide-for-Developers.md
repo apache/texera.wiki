@@ -1,48 +1,7 @@
 ## 0. Dev Env Setup
 Please follow [this guide](https://github.com/Texera/texera/wiki/Getting-Started) to install the required packages and obtain the codebase.
 
-
-## 1. Developing Frontend.
-This is for developers that work on the frontend part of the project. 
-### Install Angular CLI
-You need to install Angular CLI to build and run the new GUI. 
-```
-npm install -g @angular/cli
-npm install
-```
-Ignore those warnings.
-
-### Start the frontend development server
-Navigate to the `core/new-gui` directory and start the frontend development server:
-```
-ng serve
-```
-Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`.  You will see an empty canvas of the Texera UI.
-
-In order for the frontend to work properly, you also need to start the backend server. See the instructions in the next section.
-
-### Develop Frontend using VS Code
-We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
-
-Difference between `ng serve` and `npm run build`
-`ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
-`npm run build` is the command for users. It will optimize the frontend code so that it can run much faster. However, it won't refresh the pages when you change the code.
-Thus, `ng serve` is recommended when you are developing the Texera frontend.
-
-### Testing the frontend. 
-Before merging your code to the master branch, you need to pass the previous unit tests first.
-1. Open a command line and navigate to the repository.
-2. Navigate to the `core/new-gui` directory
-3. start the test
-```
-ng test
-```
-4. wait for some time and the test will get started.
-You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
-The unit tests should be written inside `.spec.ts` file.
-
-
-## 2. Setup Backend Development (Amber Engine).
+## 1. Setup Backend Development.
 
 ### Importing the Amber proejct into IntelliJ
 Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
@@ -71,6 +30,48 @@ To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`,
 
 ### Run the backend engine in the command line
 If you want to run the backend engine in the command line instead of running it in IntelliJ, then you can run `scripts/server.sh`, and then `scripts/worker.sh` in a separate tab.
+
+## 2. Developing Frontend .
+
+This is for developers that work on the frontend part of the project.  This step is NOT needed if you develop the backend only.
+
+
+### Install Angular CLI
+You need to install Angular CLI to build and run the new GUI. 
+```
+npm install -g @angular/cli
+npm install
+```
+Ignore those warnings.
+
+### Start the frontend development server
+Navigate to the `core/new-gui` directory and start the frontend development server:
+```
+ng serve
+```
+Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
+
+
+### Develop Frontend using VS Code
+We use VSCode for GUI Development. Install VSCode, then open the `new-gui` folder under `core` in it. VSCode will prompt you that the workspace recommends installing some plugins, following the prompt to install those plugins. 
+
+Difference between `ng serve` and `npm run build`
+`ng serve` is the command for developers. Whenever the frontend code changes, it will automatically refresh the pages so that you can see the changes you just made.
+`npm run build` is the command for users. It will optimize the frontend code so that it can run much faster. However, it won't refresh the pages when you change the code.
+Thus, `ng serve` is recommended when you are developing the Texera frontend.
+
+### Testing the frontend. 
+Before merging your code to the master branch, you need to pass the previous unit tests first.
+1. Open a command line and navigate to the repository.
+2. Navigate to the `core/new-gui` directory
+3. start the test
+```
+ng test
+```
+4. wait for some time and the test will get started.
+You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
+The unit tests should be written inside `.spec.ts` file.
+
 
 
 
