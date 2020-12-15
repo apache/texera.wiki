@@ -42,11 +42,13 @@ To implement a regular expression operator, you will first need to write an `Ope
 ```scala
 class RegexOpDesc extends FilterOpDesc {
 
-  @JsonProperty(value = "attribute", required = true)
+  @JsonProperty(required = true)
+  @JsonSchemaTitle("attribute")
   @JsonPropertyDescription("column to search regex on")
   var attribute: String = _
 
-  @JsonProperty(value = "regex", required = true)
+  @JsonProperty(required = true)
+  @JsonSchemaTitle("regex")
   @JsonPropertyDescription("regular expression")
   var regex: String = _
 }
