@@ -57,7 +57,7 @@ class RegexOpDesc extends FilterOpDesc {
 The regular expression operator needs to take 2 properties from the user, namely `attribute` (the name of the column to search on) and `regex` (the regular expression itself). 
 
 The `@JsonProperty` annotation will let the system know that this property needs to come from the user input, and it will automatically generate the corresponding input form in the frontend. 
-Inside `@JsonProperty`, `value = "attribute"` indicates the name of this property, and `required = true` tells the frontend that this property is required from the user. A detailed description of the property can be written inside `@JsonPropertyDescription` annotation.
+Inside `@JsonProperty`, `required = true` tells the frontend that this property is required from the user. The property also needs to provide a user-friendly title (inside `JsonSchemaTitle` annotation) and a detailed description (inside `@JsonPropertyDescription` annotation).
 
 This operator descriptor also needs to provide information about this operator, including a user friendly name, description, the group it belongs to, and number of input/output ports.
 ```scala
