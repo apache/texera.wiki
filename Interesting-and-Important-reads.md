@@ -36,3 +36,6 @@
 
 #### Software Design Concepts
 * [Dependency Injection](http://www.jamesshore.com/v2/blog/2006/dependency-injection-demystified)
+
+#### Twitter futures
+* [Finagle API blog](https://twitter.github.io/finagle/guide/Futures.html)
