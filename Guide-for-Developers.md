@@ -83,3 +83,9 @@ npm run build
 This command will optimize the frontend code to make it run faster.  This step will take a while.  After that, use your browser to access `http://localhost:8080`.
 
 Congratulations!
+
+### To enable User Dashboard
+1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
+2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
+3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
+4. Restart frontend and backend. You should see Dashboard Botton shown on workspace, or you can access it by navigating to `/dashboard`.
