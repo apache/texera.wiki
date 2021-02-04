@@ -67,6 +67,7 @@ Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmo
    The panel will show up when you highlight a specific operator (by clicking on it) in the Workflow Canvas. You can customize the properties of the selected operator, for example, set the keyword for a filter. When the selected operator is configured correctly, a green ring will surround it; while a red ring usually indicates an error in configuration or connection to other operators.
 
 4. **Result Panel**:
+
    By default or when there is no result, it is hidden. You can click on the little UP arrow to expand this panel. When a workflow is finished running, the result panel will pop up with the data. You may slide up and down or left and right to view the data inside the panel.  
 
 ### Create the first workflow
