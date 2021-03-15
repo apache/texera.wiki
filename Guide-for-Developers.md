@@ -93,7 +93,9 @@ Congratulations!
 ### To save workflow results to google sheet
 1. [Create/choose project](https://console.developers.google.com/) and enable `Google Sheets API` and `Google Drive API`.
 2. In the `Credentials` part, create `OAuth 2.0 Client ID`, choose `Web application` type and set `Authorized redirect URIs` to `http://localhost:8888/Callback`.
-3. Download the Credentials json file and edit `tokenPath` and `credentialPath` in the file `core/conf/web.conf`
+3. Download the Credentials json file and edit `tokenPath` and `credentialPath` in the file `core/conf/web.conf`.
+   - `tokenPath`: a token cache directory path that relative to `core/conf/`. It will be created if not existing.
+   - `credentialPath`: a path to the Google Credential json file, with path relative to `core/conf`.
 4. Edit `core/new-gui/src/environments/environment.default.ts`, change `downloadExecutionResultEnabled` to true.
 5. Restart frontend and backend. You should be able to use file download botton in the toolbar in the top middle after running workflow.
 6. First time saving the results to google sheet will request your authorization. This step will create a token in the `tokenPath` you set in step 2. Keeping that token will allow you to skip the authentication step in the future.
