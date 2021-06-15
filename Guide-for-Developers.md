@@ -1,9 +1,9 @@
-## 0. Dev Env Setup
-Please follow [this guide](https://github.com/Texera/texera/wiki/Getting-Started) to install the required packages and obtain the codebase.
+## 0. Development Environment Setup
+Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/Getting-Started) to install the required packages and obtain the codebase.
 
 ## 1. Setup Backend Development.
 
-### Importing the Amber proejct into IntelliJ
+### Import the Amber proejct into IntelliJ
 Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=106&h=125)
@@ -11,10 +11,9 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `amber` folder inside `core`. 
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
 3. In the next window, make sure `Project JDK` is set. Click OK. 
-4. IntelliJ should import and build this Scala project. 
-_**!IMPORTANT:**_ wait until the indexing is completed. ![](https://docs.google.com/drawings/d/e/2PACX-1vTgf0GLwc3SAZy6nGw_rLhh3rufytbL8fr7XwFRvqUCgr-lHi1Xowv6TBkJTJzld6z5_qK9D_pH5C0L/pub?w=841&h=100)
+4. IntelliJ should import and build this Scala project. Wait until the indexing and importing is completed. ![](https://docs.google.com/drawings/d/e/2PACX-1vTgf0GLwc3SAZy6nGw_rLhh3rufytbL8fr7XwFRvqUCgr-lHi1Xowv6TBkJTJzld6z5_qK9D_pH5C0L/pub?w=841&h=100)
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted". Note: you PR needs to pass the format lint check; to check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
-_**!IMPORTANT:**_ if missed, you can check the `Event Log` on the bottom right
+If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
 
 ### Run the backend engine in IntelliJ
@@ -33,12 +32,13 @@ To run the controller process, go to `src/main/scala/texera/web/TexeraRunWorker.
 ---------Now we have 1 node in the cluster---------
 ``` 
 
-### Run the backend engine in the command line
-If you want to run the backend engine in the command line instead of running it in IntelliJ, then you can run `scripts/server.sh`, and then `scripts/worker.sh` in a separate tab.
 
-## 2. Developing Frontend
+### Run the backend engine in the command line (optional)
+An alternative to run the backend engine is to run it in the command line. Navigate to `core` folder in terminal window, run `scripts/server.sh`, and then open a separate tab and run `scripts/worker.sh`.
 
-This is for developers that work on the frontend part of the project.  This step is NOT needed if you develop the backend only.
+## 2. Develop Frontend
+
+This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
 
 
 ### Install Angular CLI
@@ -47,7 +47,7 @@ You need to install Angular CLI to build and run the new GUI.
 npm install -g @angular/cli
 npm install
 ```
-Ignore those warnings.
+Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
 ### Start the frontend development server
 Navigate to the `core/new-gui` directory and start the frontend development server:
@@ -57,15 +57,15 @@ ng serve
 Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
 
-### Develop frontend using VS Code
+### Develop Frontend using VS Code
 
-We use VS Code for GUI Development. 
+We use VS Code for frontend Development. 
 
 Follow the instructions at https://code.visualstudio.com/download to install VS Code. 
 
 In VS Code, open the `new-gui` folder. VS Code will recommend some plugins to install. Follow the prompt to install those plugins. 
 
-Use VS Code to make changes to the frontend.  Every time you save the changes, the browser will automatically refresh to show the latest front end.  This auto-refresh is done by the process started by `ng serve`.
+In VS Code, open the terminal and run `ng serve`. Every time you save the changes to the frontend code, the `ng serve` process will automatically refresh the browser to show the latest UI.
 
 ### Testing the frontend 
 Before merging your code to the master branch, you need to pass the existing unit tests first.
@@ -85,17 +85,18 @@ Run the following command
 ```
 npm run build
 ```
-This command will optimize the frontend code to make it run faster.  This step will take a while.  After that, use your browser to access `http://localhost:8080`.
+This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
-Congratulations!
 
 ### To enable User Dashboard
+Follow these steps if you work on the user dashboard feature on the frontend.
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 4. Restart frontend and backend. You should see Dashboard Botton shown on workspace, or you can access it by navigating to `/dashboard`.
 
 ### To save workflow results to google sheet
+Follow these steps if you work on saving workflow result feature on the frontend.
 1. [Create/choose project](https://console.developers.google.com/) and enable `Google Sheets API` and `Google Drive API`.
 2. In the `Credentials` part, create `OAuth 2.0 Client ID`, choose `Web application` type and set `Authorized redirect URIs` to `http://localhost:8888/Callback`.
 3. Download the Credentials json file and edit `tokenPath` and `credentialPath` in the file `core/conf/web.conf`.
