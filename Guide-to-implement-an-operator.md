@@ -55,7 +55,8 @@ class RegexOpDesc extends FilterOpDesc {
   @AutofillAttributeName
   var attribute: String = _
 
-  @JsonProperty(value = "regex", required = true)
+  @JsonProperty(required = true)
+  @JsonSchemaTitle("regex")
   @JsonPropertyDescription("regular expression")
   var regex: String = _
 }
