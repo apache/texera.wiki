@@ -6,23 +6,28 @@ Please follow [this guide](https://github.com/Texera/texera/wiki/Getting-Started
 ### Importing the Amber proejct into IntelliJ
 Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
 
+![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=106&h=125)
+
 1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `amber` folder inside `core`. 
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
 3. In the next window, make sure `Project JDK` is set. Click OK. 
 4. IntelliJ should import and build this Scala project. 
-5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted". Note: you PR needs to pass the format lint check; to check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`.
+_**!IMPORTANT:**_ wait until the indexing is completed. ![](https://docs.google.com/drawings/d/e/2PACX-1vTgf0GLwc3SAZy6nGw_rLhh3rufytbL8fr7XwFRvqUCgr-lHi1Xowv6TBkJTJzld6z5_qK9D_pH5C0L/pub?w=841&h=100)
+5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted". Note: you PR needs to pass the format lint check; to check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
+_**!IMPORTANT:**_ if missed, you can check the `Event Log` on the bottom right
 
 
 ### Run the backend engine in IntelliJ
 The easiest way to run the webserver is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
 
 
-To run the controller process, go to `src/main/scala/web/TexeraWebApplication.scala`, then run the main function.
+To run the controller process, go to `src/main/scala/texera/web/TexeraWebApplication.scala`, then run the main function by pressing on the green run button.
+
 Wait for the process to start up. If you can find the following messages, then the controller process is successfully started. 
 - `[main] [akka.remote.Remoting] Remoting now listens on addresses:`
 - `org.eclipse.jetty.server.Server: Started`
 
-To run the controller process, go to `src/main/scala/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
+To run the controller process, go to `src/main/scala/texera/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
 
 ```
 ---------Now we have 1 node in the cluster---------
