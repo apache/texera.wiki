@@ -49,7 +49,8 @@ To implement a regular expression operator, you will first need to write an `Ope
 ```scala
 class RegexOpDesc extends FilterOpDesc {
 
-  @JsonProperty(value = "attribute", required = true)
+  @JsonProperty(required = true)
+  @JsonSchemaTitle("attribute")
   @JsonPropertyDescription("column to search regex on")
   @AutofillAttributeName
   var attribute: String = _
@@ -137,8 +138,10 @@ The following code is the implementation of class [`SentimentAnalysisOpDesc`](ht
 ```java
 public class SentimentAnalysisOpDesc extends MapOpDesc {
 
-    @JsonProperty(value = "attribute", required = true)
+    @JsonProperty(required = true)
+    @JsonSchemaTitle("attribute")
     @JsonPropertyDescription("column to perform sentiment analysis on")
+    @AutofillAttributeName
     public String attribute;
 
     @JsonProperty(value = "result attribute", required = true, defaultValue = "sentiment")
