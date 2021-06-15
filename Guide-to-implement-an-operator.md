@@ -1,6 +1,13 @@
 
 In this page, we'll explain the basic concepts in Texera and use examples to show how to implement an operator.
 
+### Code structure of every operator:
+
+Every operator ideally has three classes that are found in each operator package in `src/main/scala/texera/workflow/operators/`
+* OperatorDescriptor
+* OperatorExecutor
+* OperatorExecutorConfig
+
 ### Basic concepts:
 
 A Texera user constructs a workflow using the frontend, which consists of many operators. Each operator take input data from its previous operator(s), does some computation, and outputs the results to the next operator(s). 
@@ -42,13 +49,12 @@ To implement a regular expression operator, you will first need to write an `Ope
 ```scala
 class RegexOpDesc extends FilterOpDesc {
 
-  @JsonProperty(required = true)
-  @JsonSchemaTitle("attribute")
+  @JsonProperty(value = "attribute", required = true)
   @JsonPropertyDescription("column to search regex on")
+  @AutofillAttributeName
   var attribute: String = _
 
-  @JsonProperty(required = true)
-  @JsonSchemaTitle("regex")
+  @JsonProperty(value = "regex", required = true)
   @JsonPropertyDescription("regular expression")
   var regex: String = _
 }
@@ -79,7 +85,7 @@ Finally, the operator descriptor needs to specify its corresponding operator exe
   }
 ```
 
-The implementation of the regular expression operator executor is rather simple. Since this operator doing a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
+The implementation of the regular expression operator executor is rather simple. Since this operator is doing a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
 
 ```scala
 class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
@@ -107,7 +113,7 @@ abstract class OperatorDescriptor extends Serializable {
 
 Now this operator will be automatically available in the frontend. We can now start the system and test this operator.
 
-To add an image for this operator, go to `core/new-gui/src/assets/operator_images`, then add an image with the same name as what's specified in the operator registration. The image file should be in `png` format, with a transparent background, and should be square. 
+To add an image for this operator, go to `core/new-gui/src/assets/operator_images`, then add an image with the _**SAME NAME**_ as what's specified in the operator registration. The image file should be in `png` format, with a transparent background, black and white, and should be square. 
 
 For example, for the regex operator, the code `new Type(value = classOf[RegexOpDesc], name = "Regex")` specified a name `Regex`, then the image file name should be `Regex.png`. 
 
