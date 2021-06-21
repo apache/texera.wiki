@@ -3,7 +3,7 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 
 ## 1. Setup Backend Development.
 
-### Import the Amber proejct into IntelliJ
+### Import the Amber project into IntelliJ
 Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=165&h=168)
@@ -103,7 +103,7 @@ Follow these steps if you work on saving workflow result feature on the frontend
    - `tokenPath`: a token cache directory path that relative to `core/conf/`. It will be created if not existing.
    - `credentialPath`: a path to the Google Credential json file, with path relative to `core/conf`.
 4. Edit `core/new-gui/src/environments/environment.default.ts`, change `downloadExecutionResultEnabled` to true.
-5. Restart frontend and backend. You should be able to use file download botton in the toolbar in the top middle after running workflow.
+5. Restart frontend and backend. You should be able to use file download button in the toolbar in the top middle after running workflow.
 6. First time saving the results to google sheet will request your authorization. This step will create a token in the `tokenPath` you set in step 2. Keeping that token will allow you to skip the authentication step in the future.
 
-PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and it's code is deprecated and is not working any more. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
+PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working any more. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
