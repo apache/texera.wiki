@@ -36,6 +36,11 @@ To run the controller process, go to `src/main/scala/texera/web/TexeraRunWorker.
 ### Run the backend engine in the command line (optional)
 An alternative to run the backend engine is to run it in the command line. Navigate to `core` folder in terminal window, run `scripts/server.sh`, and then open a separate tab and run `scripts/worker.sh`.
 
+### Testing the backend
+1. The test framework is `scalatest`, tests are located under `core/amber/src/test`. You can find unit tests and e2e tests.
+2. To execute it, navigate to `core/amber` directory in the command line and execute `sbt run test`.
+3. If using IntelliJ to execute the test cases please make sure to change the working directory to `core/amber`.
+
 ## 2. Develop Frontend
 
 This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
