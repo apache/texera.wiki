@@ -49,8 +49,8 @@ This is for developers that work on the frontend part of the project. This step 
 ### Install Angular CLI
 You need to install Angular CLI to build and run the new GUI. 
 ```
-npm install -g @angular/cli
-npm install
+yarn global add @angular/cli
+yarn install
 ```
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
@@ -88,7 +88,7 @@ The unit tests should be written inside `.spec.ts` file.
 
 Run the following command
 ```
-npm run build
+yarn run build
 ```
 This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
