@@ -1,7 +1,12 @@
 ## 0. Development Environment Setup
 Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/Getting-Started) to install the required packages and obtain the codebase.
 
+<details>
+<summary>
+
 ## 1. Setup Backend Development.
+
+</summary>
 
 ### Import the Amber project into IntelliJ
 Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
@@ -40,9 +45,13 @@ An alternative to run the backend engine is to run it in the command line. Navig
 1. The test framework is `scalatest`, tests are located under `core/amber/src/test`. You can find unit tests and e2e tests.
 2. To execute it, navigate to `core/amber` directory in the command line and execute `sbt run test`.
 3. If using IntelliJ to execute the test cases please make sure to change the working directory to `core/amber`.
+</details>
+
+<details>
+<summary>
 
 ## 2. Develop Frontend
-
+</summary>
 This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
 
 
@@ -98,6 +107,13 @@ yarn run build
 ```
 This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
+</details>
+
+<details>
+<summary>
+
+## 3. Misc
+</summary>
 
 ### To enable User Dashboard
 Follow these steps if you work on the user dashboard feature on the frontend.
@@ -105,6 +121,13 @@ Follow these steps if you work on the user dashboard feature on the frontend.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 4. Restart frontend and backend. You should see Dashboard Botton shown on workspace, or you can access it by navigating to `/dashboard`.
+
+### To create a new database table and write queries using Java through Jooq
+1. Create the needed new table in MySQL.
+2. Run `core/util/src/main/java/edu/uci/ics/util/RunCodegen.java` to generate the classes for the new table.
+3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
+
+Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
 ### To save workflow results to google sheet
 Follow these steps if you work on saving workflow result feature on the frontend.
@@ -118,3 +141,5 @@ Follow these steps if you work on saving workflow result feature on the frontend
 6. First time saving the results to google sheet will request your authorization. This step will create a token in the `tokenPath` you set in step 2. Keeping that token will allow you to skip the authentication step in the future.
 
 PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working any more. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
+
+</details>
