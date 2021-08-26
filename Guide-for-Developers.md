@@ -123,7 +123,7 @@ Follow these steps if you work on the user dashboard feature on the frontend.
 4. Restart frontend and backend. You should see Dashboard Botton shown on workspace, or you can access it by navigating to `/dashboard`.
 
 ### To create a new database table and write queries using Java through Jooq
-1. Create the needed new table in MySQL.
+1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql`.
 2. Run `core/util/src/main/java/edu/uci/ics/util/RunCodegen.java` to generate the classes for the new table.
 3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
 
