@@ -120,7 +120,7 @@ Follow these steps if you work on the user dashboard feature on the frontend.
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
-4. Restart frontend and backend. You should see Dashboard Botton shown on workspace, or you can access it by navigating to `/dashboard`.
+4. Restart frontend and backend. You should see the Dashboard Button shown on workspace, or you can access it by navigating to `/dashboard`.
 
 ### To create a new database table and write queries using Java through Jooq
 1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
