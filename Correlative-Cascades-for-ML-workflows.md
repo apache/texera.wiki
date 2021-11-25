@@ -12,7 +12,7 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 > <pre><code>{"id": 10001, "text": "val2014/COCO_val2014_000000402233.jpg"}</code></pre>
 > <pre><code>{"id": 10002, "text": "val2014/COCO_val2014_000000559252.jpg"}</code></pre>
 
-![a](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![b](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)
+![10000](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10001](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10002](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)
 :-------------------------:|:-------------------------:|:-------------------------:
 
 ## 3. A snippet of the UCF101 dataset. 
@@ -20,4 +20,11 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 > <pre><code>{"id": 5001, "text": "ApplyLipstick/v_ApplyLipstick_g19_c02.avi"}</code></pre>
 > <pre><code>{"id": 5002, "text": "HandstandWalking/v_HandstandWalking_g02_c01.avi"}</code></pre>
 
+# Queries
+## 1. Ten queries on the Twitter dataset. 
+_sdasa_
+
+## 2. Ten queries on the COCO dataset. 
+
+## 3. Ten queries on the UCF101 dataset. 
 queries and datasets in experiments
