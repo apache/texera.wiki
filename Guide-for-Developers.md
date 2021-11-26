@@ -112,7 +112,22 @@ This command will optimize the frontend code to make it run faster. This step wi
 <details>
 <summary>
 
-## 3. Misc
+## 3. Python UDF
+</summary>
+
+- Install Python@3.6+, it's recommended to create a virtualenv to get a new copy of Python. 
+  **Note**: if you are using Apple's new M1 chip, please install Python through [Anaconda](https://docs.anaconda.com/anaconda/install/mac-os/). 
+- Obtain Python executable path, for example, run `which python` or `where python`, and copy the returned path.
+- Fill the Python executable path into `core/amber/src/main/resources/python_udf.conf`, under the `path` key.
+- Install dependencies: `pip install -r core/amber/requirements.txt`.
+
+</details>
+
+
+<details>
+<summary>
+
+## 4. Misc
 </summary>
 
 ### To enable User Dashboard
@@ -120,7 +135,7 @@ Follow these steps if you work on the user dashboard feature on the frontend.
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
-4. Restart frontend and backend. You should see the Dashboard Button shown on workspace, or you can access it by navigating to `/dashboard`.
+4. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
 
 ### To create a new database table and write queries using Java through Jooq
 1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
@@ -130,16 +145,16 @@ Follow these steps if you work on the user dashboard feature on the frontend.
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
 ### To save workflow results to google sheet
-Follow these steps if you work on saving workflow result feature on the frontend.
+Follow these steps if you work on saving the workflow result feature on the frontend.
 1. [Create/choose project](https://console.developers.google.com/) and enable `Google Sheets API` and `Google Drive API`.
 2. In the `Credentials` part, create `OAuth 2.0 Client ID`, choose `Web application` type and set `Authorized redirect URIs` to `http://localhost:8888/Callback`.
 3. Download the Credentials json file and edit `tokenPath` and `credentialPath` in the file `core/conf/web.conf`.
-   - `tokenPath`: a token cache directory path that relative to `core/conf/`. It will be created if not existing.
-   - `credentialPath`: a path to the Google Credential json file, with path relative to `core/conf`.
+   - `tokenPath`: a token cache directory path that is relative to `core/conf/`. It will be created if not exist.
+   - `credentialPath`: a path to the Google Credential JSON file, with a path relative to `core/conf`.
 4. Edit `core/new-gui/src/environments/environment.default.ts`, change `downloadExecutionResultEnabled` to true.
-5. Restart frontend and backend. You should be able to use file download button in the toolbar in the top middle after running workflow.
+5. Restart frontend and backend. You should be able to use the file download button in the toolbar in the top middle after running workflow.
 6. First time saving the results to google sheet will request your authorization. This step will create a token in the `tokenPath` you set in step 2. Keeping that token will allow you to skip the authentication step in the future.
 
-PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working any more. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
+PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working anymore. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
 
 </details>
