@@ -25,6 +25,18 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 _sdasa_
 
 ## 2. Ten queries on the COCO dataset. 
+Id|Queries
+:-------------------------:|:-------------------------
+q<sub>1</sub>| ObjectDetection ('car', 'chair', 'dining table', 'bench', 'bed', 'bird', 'vase')&rarr; ObjectDetection ('person')
+q<sub>2</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'cup', 'dog', 'handbag', 'sink', 'pizza')
+q<sub>3</sub>| ObjectDetection ('car', 'chair', 'cup', 'dog', 'handbag', 'sink', 'pizza')&rarr; ObjectDetection ('person')
+q<sub>4</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'cup', 'bottle', 'bed', 'cell phone', 'motorcycle')
+q<sub>5</sub>| ObjectDetection ('car', 'chair', 'cup', 'bottle', 'bed', 'cell phone', 'motorcycle')&rarr; ObjectDetection ('person')
+q<sub>6</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'cup', 'tv', 'bed', 'bench', 'sink')
+q<sub>7</sub>| ObjectDetection ('car', 'chair', 'cup', 'tv', 'bed', 'bench', 'sink')&rarr; ObjectDetection ('person')
+q<sub>8</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'bottle', 'bowl', 'handbag', 'book', 'bird')
+q<sub>9</sub>| ObjectDetection ('car', 'chair', 'bottle', 'bowl', 'handbag', 'book', 'bird')&rarr; ObjectDetection ('person')
+q<sub>10</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'dining table', 'book', 'surfboard', 'bird', 'vase')
 
 ## 3. Ten queries on the UCF101 dataset. 
 Id|Queries
