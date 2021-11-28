@@ -22,6 +22,7 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 
 # Queries
 ## 1. Ten queries on the Twitter dataset. 
+### To study the behavior of CORE with different numbers of predicates, we randomly select five queries with two strong correlated predicates and five queries with three strong correlated predicates.
 Id|Queries
 :-------------------------:|:-------------------------
 q<sub>1</sub>| SentimentStanfordNLP ('negative', 'neutral')&rarr; POSTaggerSpacyLG ('VBD', 'WRB', 'IN')
@@ -36,6 +37,7 @@ q<sub>9</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerStanf
 q<sub>10</sub>| SentimentStanfordNLP ('neutral')&rarr; POSTaggerStanfordNLP ('VBP', 'VBZ', 'WRB')&rarr; POSTaggerSpacyLG ('NNPS', 'VBD', 'VBN', 'WRB', 'DT')
 
 ## 2. Ten queries on the COCO dataset. 
+
 Id|Queries
 :-------------------------:|:-------------------------
 q<sub>1</sub>| ObjectDetection ('car', 'chair', 'dining table', 'bench', 'bed', 'bird', 'vase')&rarr; ObjectDetection ('person')
