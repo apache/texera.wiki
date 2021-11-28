@@ -22,7 +22,18 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 
 # Queries
 ## 1. Ten queries on the Twitter dataset. 
-_sdasa_
+Id|Queries
+:-------------------------:|:-------------------------
+q<sub>1</sub>| SentimentStanfordNLP ('negative', 'neutral')&rarr; POSTaggerSpacyLG ('VBD', 'WRB', 'IN')
+q<sub>2</sub>| SentimentStanfordNLP ('negative', 'neutral')&rarr; POSTaggerSpacyLG ('PRP')
+q<sub>3</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerSpacyLG ('NNPS', 'VB', 'VBZ', 'WRB')
+q<sub>4</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerSpacySM ('VBD', 'WRB', 'PRP')
+q<sub>5</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerSpacySM ('PRP')
+q<sub>6</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerStanfordNLP ('NNPS', 'VBP', 'WRB', '.')&rarr; POSTaggerSpacyLG ('NNPS', 'VBD', 'VBN', 'WRB', 'DT')
+q<sub>7</sub>| SentimentStanfordNLP ('positive')&rarr; POSTaggerStanfordNLP ('NNPS', 'VB', 'VBD', 'VBN')&rarr; POSTaggerSpacyLG ('NNPS', 'VB', 'VBZ', 'WRB')
+q<sub>8</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerStanfordNLP ('NNPS', 'VB', 'VBD', 'VBN')&rarr; POSTaggerSpacyLG ('NNPS', 'VBD', 'VBN', 'WRB', 'DT')
+q<sub>9</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerStanfordNLP ('NNPS', 'VB', 'VBD', 'VBN')&rarr; POSTaggerSpacyLG ('NNPS', 'VB', 'VBZ', 'WRB')
+q<sub>10</sub>| SentimentStanfordNLP ('neutral')&rarr; POSTaggerStanfordNLP ('VBP', 'VBZ', 'WRB')&rarr; POSTaggerSpacyLG ('NNPS', 'VBD', 'VBN', 'WRB', 'DT')
 
 ## 2. Ten queries on the COCO dataset. 
 Id|Queries
