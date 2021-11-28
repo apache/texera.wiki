@@ -37,7 +37,7 @@ q<sub>9</sub>| SentimentStanfordNLP ('neutral', 'positive')&rarr; POSTaggerStanf
 q<sub>10</sub>| SentimentStanfordNLP ('neutral')&rarr; POSTaggerStanfordNLP ('VBP', 'VBZ', 'WRB')&rarr; POSTaggerSpacyLG ('NNPS', 'VBD', 'VBN', 'WRB', 'DT')
 
 ## 2. Ten queries on the COCO dataset. 
-
+### To study the behavior of CORE with different orders of predicates, we randomly select four pairs of queries. Each pair of queries contains two queries with different orders, such as q<sub>2</sub> and q<sub>3</sub>.
 Id|Queries
 :-------------------------:|:-------------------------
 q<sub>1</sub>| ObjectDetection ('car', 'chair', 'dining table', 'bench', 'bed', 'bird', 'vase')&rarr; ObjectDetection ('person')
@@ -52,6 +52,7 @@ q<sub>9</sub>| ObjectDetection ('car', 'chair', 'bottle', 'bowl', 'handbag', 'bo
 q<sub>10</sub>| ObjectDetection ('person')&rarr; ObjectDetection ('car', 'chair', 'dining table', 'book', 'surfboard', 'bird', 'vase')
 
 ## 3. Ten queries on the UCF101 dataset. 
+### For the UCF101dataset, we randomly select ten queries with strong correlations.
 Id|Queries
 :-------------------------:|:-------------------------
 q<sub>1</sub>| ActivityRecognition ('Archery', 'BalanceBeam', 'Basketball', 'BandMarching', 'BasketballDunk', 'Biking', 'BreastStroke', 'BenchPress', 'BoxingPunchingBag', 'BlowDryHair', 'Bowling', 'BabyCrawling', 'ApplyLipstick')&rarr; ObjectDetection ('chair', 'sports ball', 'dog', 'car', 'tv', 'horse', 'bicycle', 'skateboard', 'tennis racket', 'surfboard', 'bird')
