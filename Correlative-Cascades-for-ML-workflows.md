@@ -11,9 +11,11 @@ Each tweet is stored in Json format. To friendly visualize Json format, we sugge
 > <pre><code>{"id": 10000, "text": "train2014/COCO_train2014_000000105363.jpg"}</code></pre>
 > <pre><code>{"id": 10001, "text": "val2014/COCO_val2014_000000402233.jpg"}</code></pre>
 > <pre><code>{"id": 10002, "text": "val2014/COCO_val2014_000000559252.jpg"}</code></pre>
-
-![10000](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10001](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10002](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)
+![COCO_train2014_000000105363](https://user-images.githubusercontent.com/41463232/146872216-ae15080c-61f5-4cc2-a4df-dff7bd9c5e1b.jpg)|![COCO_val2014_000000402233](https://user-images.githubusercontent.com/41463232/146872226-2335574c-d872-4759-bbfc-5a3729e478b5.jpg)|![COCO_val2014_000000559252](https://user-images.githubusercontent.com/41463232/146872228-cce1102f-669f-4d82-a105-fc0885c8fab4.jpg)
 :-------------------------:|:-------------------------:|:-------------------------:
+
+<!--![10000](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10001](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)|![10002](https://drive.google.com/drive/folders/1dCEg7IobWWfEyERYFOaX3XnApu4MMpBj)
+:-------------------------:|:-------------------------:|:-------------------------:-->
 
 ## 3. A snippet of the UCF101 dataset. 
 > <pre><code>{"id": 5000, "text": "Haircut/v_Haircut_g20_c02.avi"}</code></pre>
