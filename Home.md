@@ -37,8 +37,8 @@ Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in
 
 # Getting Started
 
-* For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Using-Texera).
-* For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-to-Develop-Texera).
+* For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started).
+* For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
 # Development Tools
 
