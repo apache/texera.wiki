@@ -96,8 +96,7 @@ ng test
 ```
 3. Wait for some time and the test will get started.
 You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
-The unit tests should be written inside `.spec.ts` file.
-
+The unit tests should be written inside `.spec.ts` file. 
 
 ### Deploy the frontend to the production environment
 
@@ -107,6 +106,13 @@ yarn run build
 ```
 This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
+
+### Formatting frontend code
+Run the following command
+```
+yarn format:fix
+```
+This command will fix the formatting of the frontend code.
 </details>
 
 <details>
