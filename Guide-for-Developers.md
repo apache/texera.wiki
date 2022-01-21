@@ -92,7 +92,7 @@ Before merging your code to the master branch, you need to pass the existing uni
 1. Open a command line. Navigate to the `core/new-gui` directory.
 2. Start the test:
 ```
-ng test
+ng test --watch=false
 ```
 3. Wait for some time and the test will get started.
 You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
