@@ -164,4 +164,11 @@ Follow these steps if you work on saving the workflow result feature on the fron
 
 PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working anymore. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
 
+### To enable MongoDB storage for sink
+
+1. Install [MongoDB](https://docs.mongodb.com/manual/installation/) on your development environment(4.4 works for Ubuntu, 5.0 works for Mac/Windows).
+2. Start MongoDB with the default configuration.
+3. Edit `core/amber/src/main/resources/application.conf`, change `cache.storage` to "MongoDB".
+4. Start Texera, all the results of sink operators will be saved into MongoDB if applicable.
+
 </details>
