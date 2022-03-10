@@ -8,7 +8,7 @@ Texera is an open-source system that supports collaborative data analytics at sc
 3. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently it’s version 14.x)     
+4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently it’s version 16.x)     
 [https://nodejs.org/en/](https://nodejs.org/en/). [Use NVM to install NodeJS](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/) because it avoids permission issues when using node.
 5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/
 
