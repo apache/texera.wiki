@@ -40,12 +40,6 @@ Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in
 * For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started).
 * For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
-# Development Tools
-
-* Eclipse: <a href="https://eclipse.org/"><img src="https://eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-426x100.png" alt="Eclipse" height="30" /></a>
-* Lucene: <a href="http://lucene.apache.org/"><img src="http://lucene.apache.org/images/lucene_logo_green_300.png" alt="Lucene" height="30"/></a>
-* Maven: <a href="https://maven.apache.org/"><img src="https://maven.apache.org/images/maven-logo-black-on-white.png" alt="Maven" height="30" /></a>
-* [Yourkit](https://www.yourkit.com/): <a href="http://www.yourkit.com"><img src="https://www.yourkit.com/images/yklogo.png" alt="Yourkit" height="30"/></a>
 
 # Acknowledgements
 
