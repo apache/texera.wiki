@@ -126,6 +126,7 @@ This command will fix the formatting of the frontend code.
 - Obtain Python executable path, for example, run `which python` or `where python`, and copy the returned path.
 - Fill the Python executable path into `core/amber/src/main/resources/python_udf.conf`, under the `path` key.
 - Install dependencies: `pip install -r core/amber/requirements.txt`.
+- For formatting python files: `black core/amber/src/main/python`.
 
 </details>
 
