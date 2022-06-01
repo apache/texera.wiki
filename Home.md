@@ -1,6 +1,6 @@
 # Synopsis
 
-Texera is a system to support collaborative data analytics as a cloud-based service using GUI-based workflows.  It supports scalable computation with a parallel backend engine, and enables advanced AI/ML techniques.  "Collaboration" is a key focus, and we want to enable an experience similar to existing services such as Google Docs, but for data analytics, especially for people with different backgrounds, including IT developers and domain scientists with limited programming background. 
+Texera is a system to support collaborative, ML-centric data analytics as a cloud-based service using GUI-based workflows.  It supports scalable computation with a parallel backend engine, and enables advanced AI/ML techniques.  "Collaboration" is a key focus, and we want to enable an experience similar to existing services such as Google Docs, but for data analytics, especially for people with different backgrounds, including IT developers and domain scientists with limited programming background. 
 
 # Motivation
 
