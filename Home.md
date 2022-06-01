@@ -1,22 +1,25 @@
 # Synopsis
 
-Texera is a system to support collaborative data analytics as a cloud-based service using GUI-based workflows.  It supports scalable computation with a parallel backend engine, and enables advanced AI/ML techniques.  "Collaboration" a key focus, and we want to enable an experience similar to existing services such as Google Docs, but for data analytics. 
+Texera is a system to support collaborative data analytics as a cloud-based service using GUI-based workflows.  It supports scalable computation with a parallel backend engine, and enables advanced AI/ML techniques.  "Collaboration" is a key focus, and we want to enable an experience similar to existing services such as Google Docs, but for data analytics, especially for people with different backgrounds, including IT developers and domain scientists with limited programming background. 
 
 # Motivation
 
- * Many data analysts need to spend a significant amount of effort on low-level computation to do data manipulation and preparation, and want to use latest AI/ML techniques. These tasks are especially tough for non-IT community due to their lack of IT background. 
+* Many data analysts need to spend a significant amount of effort on low-level computation to do data wrangling and preparation, and want to use latest AI/ML techniques. These tasks are especially tough for non-IT users. 
 
-* Many workflow-based analysis systems are not scalable. They are mostly software systems that run on a single machine and their architecture doesn't support huge amounts of data. Also, the existing systems support little or no interaction during the execution of the workflow. They face the long running time and lack of debugging tools, and need to re-run the program after making just some minor changes.
+* Many workflow-based analysis systems are not parallel, making them not capable of dealing with big data sets. 
+
+* Cloud-based services and technologies have emerged and advanced significantly in the past decade. Emerging browser-based techniques make it possible to develop powerful browser-based interfaces, which also benefit from high-speed networks.
+
+* Existing big data systems support little interaction during the execution of a long running job, making them hard to manage once they are started.
  
- * Cloud-based services and technologies have emerged and advanced significantly in the past decade. Emerging browser-based techniques make it possible to develop powerful browser-based interfaces, which also benefit from high-speed networks.
 
 # Goals
 
 * Provide data analytics as cloud services;
 * Provide a browser-based GUI to form a workflow without writing code;
 * Allow non-IT people to do data analytics;
-* Support sharing for productive collaboration;
-* Allow users to interact with the execution of a workflow by debugging;
+* Support collaborative data analytics;
+* Allow users to interact with the execution of a job;
 * Support huge volumes of data efficiently.
 
 # Sample Workflow Plan
