@@ -30,12 +30,6 @@ The following is a workflow formulated using the Texera GUI in a Web browser, wh
 
 Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in action! 
 
-# System Architecture
-
-![Texera architecture](https://docs.google.com/drawings/d/e/2PACX-1vRMo8Tpft38snh5KhQ62P1_7lD_W-3o1pk7xp3RoAEtNmt5k9ang7DxsDvrB0FZAhIlvn8IumMGDmR_/pub?w=576&h=768)
-
-[Diagram Source](https://docs.google.com/drawings/d/1laR-zKGGUScnqFXGAZyaP-7A_SHlfunMLyjKon59XX8/edit?usp=sharing)
-
 # Getting Started
 
 * For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started).
