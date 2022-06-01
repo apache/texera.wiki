@@ -27,9 +27,8 @@ Texera is a system to support collaborative, ML-centric data analytics as a clou
 The following is a workflow formulated using the Texera GUI in a Web browser, which consists of operators such as regex search, sentiment analysis, user-defined function (UDF) in Python, and visualization.
 
 ![Sample Texera Workflow](https://user-images.githubusercontent.com/12926365/171457625-58c06099-b974-46b4-a030-a53344e31bdd.png)
-sp=sharing)
 
-Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in action!  (Texera was formally known as "TextDB" before August 28, 2017.)
+Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in action! 
 
 # System Architecture
 
@@ -42,6 +41,7 @@ Check this [video](https://www.youtube.com/watch?v=NXfynBUwdVg) to see Texera in
 * For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started).
 * For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
+Texera was formally known as "TextDB" before August 28, 2017.
 
 # Acknowledgements
 
