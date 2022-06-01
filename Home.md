@@ -22,7 +22,7 @@ Texera is a system to support collaborative, ML-centric data analytics as a clou
 * Allow users to interact with the execution of a job;
 * Support huge volumes of data efficiently.
 
-# Sample Workflow Plan
+# Sample Workflow
 
 The following is a workflow formulated using the Texera GUI in a Web browser, which consists of operators such as regex search, sentiment analysis, user-defined function (UDF) in Python, and visualization.
 
