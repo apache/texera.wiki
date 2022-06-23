@@ -134,23 +134,20 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 4. Misc
-</summary>
+## 4. User Dashboard
 
 ### To enable User Dashboard
-Follow these steps if you work on the user dashboard feature on the frontend.
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 4. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true.
 5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
 
-### To create a new database table and write queries using Java through Jooq
-1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
-2. Run `core/util/src/main/java/edu/uci/ics/util/RunCodegen.java` to generate the classes for the new table.
-3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
 
-Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
+## 5. Misc
+This part is optional, you only need to do this if you are working on a specific task.
+
+</summary>
 
 ### To save workflow results to google sheet
 Follow these steps if you work on saving the workflow result feature on the frontend.
@@ -172,4 +169,11 @@ PS: In the `Credentials` part in step 2, the type `Service Account` should be a 
 3. Edit `core/amber/src/main/resources/application.conf`, change `cache.storage` to "MongoDB".
 4. Start Texera, all the results of sink operators will be saved into MongoDB if applicable.
 
+
+### To create a new database table and write queries using Java through Jooq
+1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
+2. Run `core/util/src/main/java/edu/uci/ics/util/RunCodegen.java` to generate the classes for the new table.
+3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
+
+Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 </details>
