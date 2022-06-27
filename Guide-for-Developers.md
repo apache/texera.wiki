@@ -133,6 +133,7 @@ This command will fix the formatting of the frontend code.
 
 <details>
 <summary>
+
 ## 4. User Dashboard
 </summary>
 
@@ -142,12 +143,17 @@ This command will fix the formatting of the frontend code.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 4. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true.
 5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
+
 </details>
 
+<details>
+<summary>
+
 ## 5. Misc
-This part is optional, you only need to do this if you are working on a specific task.
 
 </summary>
+
+This part is optional, you only need to do this if you are working on a specific task.
 
 ### To save workflow results to google sheet
 Follow these steps if you work on saving the workflow result feature on the frontend.
