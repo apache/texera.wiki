@@ -172,7 +172,7 @@ PS: In the `Credentials` part in step 2, the type `Service Account` should be a 
 
 1. Install [MongoDB](https://docs.mongodb.com/manual/installation/) on your development environment(4.4 works for Ubuntu, 5.0 works for Mac/Windows).
 2. Start MongoDB with the default configuration.
-3. Edit `core/amber/src/main/resources/application.conf`, change `cache.storage` to "MongoDB".
+3. Edit `core/amber/src/main/resources/application.conf`, change `storage.mode` to "mongodb".
 4. Start Texera, all the results of sink operators will be saved into MongoDB if applicable.
 
 
