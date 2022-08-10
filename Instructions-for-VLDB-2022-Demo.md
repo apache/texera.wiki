@@ -118,3 +118,8 @@ Notice that the `Run` button now is enabled (because the workflow is complete). 
 If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
 In case the workflow doesn't work as expected, you can try to "Refresh" the page, and click the "Run" button again.
+
+## 5. Enable Shared Editing and Shared Execution
+User system needs to be enabled for the two features mentioned in our demo paper to be available. First follow [this guide](https://github.com/Texera/texera/wiki/Guide-for-Developers#to-enable-user-dashboard) to enable user dashboard. Shared Execution will be automatically enabled once the user dashboard is enabled.
+
+To enable shared editing mentioned in the demo paper, modify `core/new-gui/src/environments/environment.default.ts` and change `workflowCollabEnabled: false` into `workflowCollabEnabled: true`.
