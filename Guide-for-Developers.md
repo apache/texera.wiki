@@ -72,7 +72,7 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 ### Start the frontend development server
 Navigate to the `core/new-gui` directory and start the frontend development server:
 ```
-ng serve
+yarn run start
 ```
 Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
