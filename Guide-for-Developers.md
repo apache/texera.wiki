@@ -182,4 +182,7 @@ PS: In the `Credentials` part in step 2, the type `Service Account` should be a 
 3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
+
+### Enforce google login (disable password login)
+Edit `core/new-gui/src/environments/environment.default.ts`, change `localLogin` to `false`.
 </details>
