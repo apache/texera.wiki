@@ -183,6 +183,9 @@ PS: In the `Credentials` part in step 2, the type `Service Account` should be a 
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
-### Enforce google login (disable password login)
+### Disable password login
 Edit `core/new-gui/src/environments/environment.default.ts`, change `localLogin` to `false`.
+
+### Enforce invite only
+Edit `core/new-gui/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
 </details>
