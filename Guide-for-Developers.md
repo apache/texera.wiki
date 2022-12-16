@@ -188,4 +188,11 @@ Edit `core/new-gui/src/environments/environment.default.ts`, change `localLogin`
 
 ### Enforce invite only
 Edit `core/new-gui/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
+
+### Backend endpoints
+There are two type of permission setting for the backend endpoints:
+1. @RolesAllowed(Array("Role"))
+2. @PermitAll
+Please don't leave the permission setting blank. If the permission setting is missing for a endpoint, it will be @PermitAll by default.
+
 </details>
