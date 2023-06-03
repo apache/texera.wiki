@@ -56,7 +56,7 @@ This is for developers that work on the frontend part of the project. This step 
 
 
 ### Install Angular CLI
-Recommend using `nodejs@14 LTS` and `yarn@1.22.10`. 
+Recommend using `nodejs@18 LTS` and `yarn@1.22.10`. 
 Install yarn:
 ```
 npm install -g yarn
