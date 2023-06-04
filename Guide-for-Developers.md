@@ -23,6 +23,7 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 ### Your PR should pass scalafix check (lint) and scalafmt check. 
 - To check lint, under `core/amber` run command `sbt "scalafixAll --check"`; to fix lint issues, run `sbt scalafixAll`.
 - To check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
+- When you need to execute both, scalafmt is supposed to be executed after scalafix.
 
 
 ### Run the backend engine in IntelliJ
