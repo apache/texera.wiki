@@ -19,7 +19,8 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 4. IntelliJ should import and build this Scala project. Wait until the indexing and importing is completed. ![>](https://docs.google.com/drawings/d/e/2PACX-1vTgf0GLwc3SAZy6nGw_rLhh3rufytbL8fr7XwFRvqUCgr-lHi1Xowv6TBkJTJzld6z5_qK9D_pH5C0L/pub?w=841&h=100)
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
-6. Your PR should pass scalafix check (lint) and scalafmt check. 
+
+### Your PR should pass scalafix check (lint) and scalafmt check. 
 - To check lint, under `core/amber` run command `sbt "scalafixAll --check"; to fix lint issues, run `sbt scalafixAll`.
 - To check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
 
