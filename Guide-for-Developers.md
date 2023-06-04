@@ -21,7 +21,7 @@ Before you import the project, you need to have "Scala", "SBT Executor" and "Sca
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
 ### Your PR should pass scalafix check (lint) and scalafmt check. 
-- To check lint, under `core/amber` run command `sbt "scalafixAll --check"; to fix lint issues, run `sbt scalafixAll`.
+- To check lint, under `core/amber` run command `sbt "scalafixAll --check"`; to fix lint issues, run `sbt scalafixAll`.
 - To check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
 
 
