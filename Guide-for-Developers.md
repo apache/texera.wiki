@@ -144,11 +144,10 @@ This command will fix the formatting of the frontend code.
 
 ### To enable User Dashboard
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
-2. Run `core/scripts/sql/update/fulltext_indexes.sql` to create full-text indexes for the search feature.
-3. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
-4. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true, `sourceTableEnabled` to true.
-5. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true.
-6. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
+2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
+3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true, `sourceTableEnabled` to true.
+4. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true.
+5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
 
 </details>
 
