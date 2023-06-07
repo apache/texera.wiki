@@ -147,7 +147,8 @@ This command will fix the formatting of the frontend code.
 2. Edit `core/conf/jdbc.conf` to include your MySQL user and password that can access `texera_db` that you just created.
 3. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true, `sourceTableEnabled` to true.
 4. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true.
-5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
+5. Optional: Add `googleClientId` to the both files to enable google login.
+6. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
 
 </details>
 
@@ -159,19 +160,6 @@ This command will fix the formatting of the frontend code.
 </summary>
 
 This part is optional, you only need to do this if you are working on a specific task.
-
-### To save workflow results to google sheet
-Follow these steps if you work on saving the workflow result feature on the frontend.
-1. [Create/choose project](https://console.developers.google.com/) and enable `Google Sheets API` and `Google Drive API`.
-2. In the `Credentials` part, create `OAuth 2.0 Client ID`, choose `Web application` type and set `Authorized redirect URIs` to `http://localhost:8888/Callback`.
-3. Download the Credentials json file and edit `tokenPath` and `credentialPath` in the file `core/conf/web.conf`.
-   - `tokenPath`: a token cache directory path that is relative to `core/conf/`. It will be created if not exist.
-   - `credentialPath`: a path to the Google Credential JSON file, with a path relative to `core/conf`.
-4. Edit `core/new-gui/src/environments/environment.default.ts`, change `downloadExecutionResultEnabled` to true.
-5. Restart frontend and backend. You should be able to use the file download button in the toolbar in the top middle after running workflow.
-6. First time saving the results to google sheet will request your authorization. This step will create a token in the `tokenPath` you set in step 2. Keeping that token will allow you to skip the authentication step in the future.
-
-PS: In the `Credentials` part in step 2, the type `Service Account` should be a more suitable way in this situation since it can skip the authentication. However, the [Service Account OAuth document](https://developers.google.com/identity/protocols/oauth2/service-account#java_1) is out of date and its code is deprecated and is not working anymore. The `ServiceAccountCredentials` created in [new version](https://github.com/googleapis/google-auth-library-java) does not work with Google Sheet API/Google Drive API.
 
 ### To enable MongoDB storage for sink
 
