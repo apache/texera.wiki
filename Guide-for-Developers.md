@@ -141,6 +141,7 @@ This command will fix the formatting of the frontend code.
 
 ## 4. User Dashboard
 </summary>
+
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 
 2. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true, `sourceTableEnabled` to true.
