@@ -148,7 +148,7 @@ This command will fix the formatting of the frontend code.
 
 3. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true and include your MySQL user and password that can access `texera_db` that you just created.
 
-4. Optional: Add `googleClientId` to the both files to enable google login.
+4. Optional: Add `googleClientId` to the same file to enable google login.
 
 5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
 
