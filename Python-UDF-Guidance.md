@@ -13,18 +13,24 @@ User-defined Functions (UDFs) are a way to implement the user's custom logic int
 
 The UDF operator offers the following interface, requiring the user to provide the following inputs: `Python code`, `worker count`, and `output schema`.
 
-<img width="551" alt="Screenshot 2023-07-04 at 12 51 37" src="https://github.com/Texera/texera/assets/17627829/ef57d6e5-9dbf-465f-bb57-3b48b8c33f32">
+<p align="center">
+<img width="450" alt="Screenshot 2023-07-04 at 12 51 37" src="https://github.com/Texera/texera/assets/17627829/ef57d6e5-9dbf-465f-bb57-3b48b8c33f32">
+</p>
 
-- Users can click on the "Edit code content" button to open the UDF code editor, where they can enter their custom Python code to define the desired operator.
+- <img width="150" align="left" alt="Screenshot 2023-07-04 at 13 25 59" src="https://github.com/Texera/texera/assets/17627829/e1404732-cdca-4fa2-a3ec-c0335b99a32e"> Users can click on the "Edit code content" button to open the UDF code editor, where they can enter their custom Python code to define the desired operator.
 
-- Users have the flexibility to adjust the parallelism of the UDF operator by modifying the number of workers. The engine will then create the corresponding number of workers to execute the same operator in parallel.
+- <img width="150" align="left" alt="Screenshot 2023-07-04 at 13 27 22" src="https://github.com/Texera/texera/assets/17627829/0b7090ee-b931-4c13-80c3-85fadb12fa26"> Users have the flexibility to adjust the parallelism of the UDF operator by modifying the number of workers. The engine will then create the corresponding number of workers to execute the same operator in parallel.
 
-- Users need to provide the output schema of the UDF operator, which describes the output data's fields.
+- <img width="150" align="left" alt="Screenshot 2023-07-04 at 13 27 29" src="https://github.com/Texera/texera/assets/17627829/b2acc2a8-3e36-4f0b-b4d8-793117ebaf2f"> Users need to provide the output schema of the UDF operator, which describes the output data's fields.
   - The option `Retain input columns` allows users to include the input schema as the foundation for the output schema.
   - The `Extra output column(s)` list allows users to define additional fields that should be included in the output schema.
 
-- _Optionally_, users can click on the pencil icon located next to the operator name to make modifications to the name of the operator.
-<img width="282" alt="Screenshot 2023-07-04 at 13 04 31" src="https://github.com/Texera/texera/assets/17627829/1294c45b-5e21-4b8d-9b45-7f3e3886ecd7">
+<br>
+<br>
+<br>
+
+- <img width="150" align="left" alt="Screenshot 2023-07-04 at 13 04 31" src="https://github.com/Texera/texera/assets/17627829/1294c45b-5e21-4b8d-9b45-7f3e3886ecd7"> _Optionally_, users can click on the pencil icon located next to the operator name to make modifications to the name of the operator.
+
 
 </details>
 
