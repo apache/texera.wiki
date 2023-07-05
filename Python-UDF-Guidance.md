@@ -156,4 +156,4 @@ class SVMClassifier(UDFOperatorV2):
            yield tuple_
 ```
 
-_Currently, in 2-in UDF, "Retain input columns" will retain only the first port's schema, in this case, it will retain `model` port's input schema._
+_Currently, in 2-in UDF, "Retain input columns" will retain only the `tuples` port's input schema._
