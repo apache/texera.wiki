@@ -118,7 +118,9 @@ A UDF can take zero, one or multiple input ports, each port can have different i
 - Output ports:
 Currently, a UDF can only have exactly one output port. This means it cannot be used as a terminal operator (operator without output ports), or have more than one output ports.
 
-*1-out UDF* This UDF has zero input port and one output port. It is considered as a source operator (operator that produces data without an upstream). It has a special API:
+#### 1-out UDF
+
+This UDF has zero input port and one output port. It is considered as a source operator (operator that produces data without an upstream). It has a special API:
 ```python
 
 class GenerateOperator(UDFSourceOperator):
@@ -128,8 +130,28 @@ class GenerateOperator(UDFSourceOperator):
         yield 
 ```
 
-This `produce()` API returns an iterator of `TupleLike`, `TableLike`, or simply `None`.
+This `produce()` API returns an iterator of `TupleLike`, `TableLike`, or simply `None`. 
 
-*2-in UDF* This UDF has two input ports, namely `model` port and `tuples` port. The `tuples` port depends on `model` port, which means during the execution, the `model` port will execute first, and `tuples` port will start after the `model` port consumes all input data.
-This is particularly useful to implement machine learning inference operators, where a machine learning model is sent into the 2-in UDF through the `model` port, and becomes an operator state, then the tuples are coming in through the `tuples` port to be inferenced by the model.
+See [Generator Operator](https://github.com/Texera/texera/blob/master/core/amber/src/main/python/pytexera/udf/examples/generator_operator.py) for an example of 1-out UDF.
 
+
+#### 2-in UDF
+
+This UDF has two input ports, namely `model` port and `tuples` port. The `tuples` port depends on `model` port, which means during the execution, the `model` port will execute first, and `tuples` port will start after the `model` port consumes all input data.
+This is particularly useful to implement machine learning inference operators, where a machine learning model is sent into the 2-in UDF through the `model` port, and becomes an operator state, then the tuples are coming in through the `tuples` port to be inferred by the model.
+
+An example of 2-in UDF:
+```
+class SVMClassifier(UDFOperatorV2):
+
+
+    @overrides
+    def process_tuple(self, tuple_: Tuple, port: int) -> Iterator[Optional[TupleLike]]:
+
+        if port == 0: # models port
+           self.model = tuple_['model']
+        
+        else: # tuples port
+           tuple_['pred'] = self.model.predict(tuple_['text'])
+           yield tuple_
+```
