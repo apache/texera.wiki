@@ -155,3 +155,5 @@ class SVMClassifier(UDFOperatorV2):
            tuple_['pred'] = self.model.predict(tuple_['text'])
            yield tuple_
 ```
+
+_Currently, in 2-in UDF, "Retain input columns" will retain only the first port's schema, in this case, it will retain `model` port's input schema._
