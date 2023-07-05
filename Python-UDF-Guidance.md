@@ -1,5 +1,5 @@
 ## What is Python UDF
-User-defined Functions (UDFs) are a way to implement the user's custom logic into Texera. Texera supports rich Python UDF APIs that can achieve all kinds of purposes. In this guide, we will breakdown the UDF usage. 
+User-defined Functions (UDFs) provide a means to incorporate custom logic into Texera. Texera offers comprehensive Python UDF APIs, enabling users to accomplish various tasks. This guide will delve into the usage of UDFs, breaking down the process step by step.
 
 
 ***
@@ -104,4 +104,32 @@ Batch API consumes a batch of tuples at a time. Similar to `Table`, a `Batch` is
 
 The Batch API serves as a hybrid API combining the features of both the Tuple and Table APIs. It is particularly valuable for striking a balance between time and space considerations, offering a trade-off that optimizes efficiency.
 
-_All the three APIs can return an empty iterator by `yield None`._
+_All three APIs can return an empty iterator by `yield None`._
+
+### Schemas
+
+A simple UDF has an input Schema and an output Schema. The input schema is determined by the upstream operator's output schema and the engine will make sure the input data (tuple, batch or table) matches the input schema. On the other hand, users are required to define the output schema of the UDF, and it is user's responsibility to make sure the data output from the UDF matches the defined output schema.
+
+### Ports
+
+- Input ports:
+A UDF can take zero, one or multiple input ports, each port can have different input schema. Each port can take in multiple links, as long as they share the same schema.
+
+- Output ports:
+Currently, a UDF can only have exactly one output port. This means it cannot be used as a terminal operator (operator without output ports), or have more than one output ports.
+
+*1-out UDF* This UDF has zero input port and one output port. It is considered as a source operator (operator that produces data without an upstream). It has a special API:
+```python
+
+class GenerateOperator(UDFSourceOperator):
+
+    @overrides
+    def produce(self) -> Iterator[Union[TupleLike, TableLike, None]]:
+        yield 
+```
+
+This `produce()` API returns an iterator of `TupleLike`, `TableLike`, or simply `None`.
+
+*2-in UDF* This UDF has two input ports, namely `model` port and `tuples` port. The `tuples` port depends on `model` port, which means during the execution, the `model` port will execute first, and `tuples` port will start after the `model` port consumes all input data.
+This is particularly useful to implement machine learning inference operators, where a machine learning model is sent into the 2-in UDF through the `model` port, and becomes an operator state, then the tuples are coming in through the `tuples` port to be inferenced by the model.
+
