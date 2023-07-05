@@ -61,5 +61,41 @@ The complete life cycle of a UDF operator consists of the following APIs:
 4. `close() -> None` Close the context of the operator. It will be invoked once per operator.
 
 
+### Process Data APIs
+There are three APIs to process the data in different units.
 
+1. Tuple API.
 
+```python
+
+class ProcessTupleOperator(UDFOperatorV2):
+
+    def process_tuple(self, tuple_: Tuple, port: int) -> Iterator[Optional[TupleLike]]:
+        yield tuple_
+
+```
+Tuple API takes one input tuple from a port at a time. It returns an iterator of optional `TupleLike` instances. A `TupleLike` is any data structure that supports key-value pairs, such as `pytexera.Tuple`, `dict`, `defaultdict`, `NamedTuple`, etc. It can also return an empty iterator by `yield None`.
+
+Tuple API is useful to implement functional operations which are applied to tuples one by one, such as map, reduce, and filter.
+
+2. Table API.
+```python
+
+class ProcessTableOperator(UDFTableOperator):
+
+    def process_table(self, table: Table, port: int) -> Iterator[Optional[TableLike]]:
+        yield table
+```
+Table API consumes a `Table` at a time, which consists of all the tuples from a port. It returns an iterator of optional `TableLike` instances. A `TableLike ` is a collection of `TupleLike`, and currently, we only support `pytexera.Table` and `pandas.DataFrame` as a `TableLike` instance. More flexible types will be supported down the road. It can also return an empty iterator by `yield None`.
+
+3. Batch API.
+```python
+
+class ProcessBatchOperator(UDFBatchOperator):
+
+    BATCH_SIZE = 10
+
+    def process_batch(self, batch: Batch, port: int) -> Iterator[Optional[BatchLike]]:
+        yield batch
+```
+Batch API consumes a batch of tuples at a time. Similar to `Table`, a `Batch` is also a collection of `Tuple`s; however, its size is defined by the `BATCH_SIZE`, and one port can have multiple batches. It returns an iterator of optional `BatchLike` instances. A `BatchLike ` is a collection of `TupleLike`, and currently, we only support `pytexera.Batch` and `pandas.DataFrame` as a `BatchLike` instance. More flexible types will be supported down the road. It can also return an empty iterator by `yield None`.
