@@ -4,12 +4,9 @@ User-defined Functions (UDFs) are a way to implement the user's custom logic int
 
 ***
 
-<details>
-<summary>
 
 ## UDF UI and Editor
 
-</summary>
 
 The UDF operator offers the following interface, requiring the user to provide the following inputs: `Python code`, `worker count`, and `output schema`.
 
@@ -32,16 +29,9 @@ The UDF operator offers the following interface, requiring the user to provide t
 - <img width="150" align="left" alt="Screenshot 2023-07-04 at 13 04 31" src="https://github.com/Texera/texera/assets/17627829/1294c45b-5e21-4b8d-9b45-7f3e3886ecd7"> _Optionally_, users can click on the pencil icon located next to the operator name to make modifications to the name of the operator.
 
 
-</details>
-
 ***
 
-<details>
-<summary>
-
 ## Operator Definition
-
-</summary>
 
 ### Iterator-based operator
 In Texera, all operators are implemented as iterators, including Python UDFs.
@@ -69,8 +59,6 @@ The complete life cycle of a UDF operator consists of the following APIs:
 2. `process(data, port: int) -> Iterator[Optional[data]]` Process an input data from the given port, returning an iterator of optional data as output. It will be invoked once for every unit of data.
 3. `on_finish(port: int) -> Iterator[Optional[data]]` Callback when one input port is exhausted, returning an iterator of optional data as output. It will be invoked once per port.
 4. `close() -> None` Close the context of the operator. It will be invoked once per operator.
-
-</details>
 
 
 
