@@ -150,7 +150,7 @@ This command will fix the formatting of the frontend code.
 
 4. Optional: Add `googleClientId` to the same file to enable google login.
 
-5. Restart frontend and backend. You should see the Dashboard Button shown on the workspace, or you can access it by navigating to `/dashboard`.
+5. Restart frontend and backend. You should see the homepage. You can register or login there.
 
 </details>
 
