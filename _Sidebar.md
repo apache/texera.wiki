@@ -8,7 +8,9 @@
 
 [Guide for Developers](https://github.com/Texera/texera/wiki/Guide-for-Developers)
 
-[Development Documentation](https://github.com/Texera/texera/wiki/Guide-to-implement-an-operator)
+[Guide for developing a Java/Scala Native Operator](https://github.com/Texera/texera/wiki/Guide-to-implement-an-operator)
+
+[TODO: Guide for developing a PythonUDF-based Operator]()
 
 [Interesting and Important reads](https://github.com/Texera/texera/wiki/Interesting-and-Important-reads)
 
