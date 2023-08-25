@@ -33,6 +33,10 @@ Then build the project.
 ./scripts/build.sh
 ```
 Depending on your environment, it may take a few minutes (around 2 minutes to 6 minutes).
+* If the shell script outputs an error message related to `pylsp: command not found`, install `pylsp` first and try again.
+   ```console
+   pip install python-lsp-server python-lsp-server[websockets]
+   ```
 
 3. Start the Texera Web server. In the `core` directory:
 ```console
