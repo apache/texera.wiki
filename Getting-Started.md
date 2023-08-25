@@ -4,17 +4,18 @@ Texera is an open-source system that supports collaborative data analytics at sc
 
 ## 1. Install packages:
 1. Install `Java JDK 11 or 8 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
-2. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using `sdkman` to install sbt if you are using Java 8. Sbt installed using brew has problem with Java 8, as documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
-3. Install `Git`.
-* On Windows, install the software from https://gitforwindows.org/
+2. Install `Git`.
+* On Windows, install the software from https://gitforwindows.org/. `Git Bash` is available after installing `Git`.
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently, we require LTS version > 18.x)     
-[https://nodejs.org/en/](https://nodejs.org/en/). [Use NVM to install NodeJS](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/) because it avoids permission issues when using node.
+3. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using `sdkman` to install sbt if you are using Java 8. Sbt installed using brew has problem with Java 8, as documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
+* If the `sbt --version` command fails on Windows after installation, it is recommended to restart your computer.
+4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently, we require LTS version > 18.x)  
+* On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
+* On Mac and Linux, [use NVM to install NodeJS](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/) because it avoids permission issues when using node.
 5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/
 
 ## 2. Clone the Texera project:
-1. Open a command line and navigate to a directory where you want to install the Texera project.
-On windows, `Git Bash` is available after installing git.
+1. Open a command line (`Git Bash` on Windows) and navigate to a directory where you want to install the Texera project.
 2. Clone the project from GitHub by executing 
 ```console
 git clone https://github.com/Texera/texera.git
