@@ -5,14 +5,17 @@ In this section, we will discuss how to implement a Python native operator and l
 ## **Starting with a Sample Python UDF**
 
 Suppose we have a sample Python UDF named  `Treemap Visualizer`, as presented below:
-![](https://hackmd.io/_uploads/H1bmCDHan.png)
+
+<img width="548" alt="image14" src="https://github.com/Texera/texera/assets/114192306/f5d4d45c-4782-407c-b0da-07a58b7b7dfd">
 
 
-The UDF takes a CSV file as its input.  For this example, we use a dataset of geo-location information of tweets.  A sample of the dataset is shown below:
-![](https://hackmd.io/_uploads/SyZYRJ862.png)
+The UDF takes a CSV file as its input. For this example, we use a dataset of geo-location information of tweets. A sample of the dataset is shown below:
+
+<img width="685" alt="image12" src="https://github.com/Texera/texera/assets/114192306/402f9ae4-c9d0-4dff-9e35-730e808650bb">
 
 The `Treemap Visualizer` UDF takes the CSV file as a table (using Table API) and outputs a HTML page that contains a treemap figure. The HTML page will be consumed by the HTML visualizer operator, and the `View Result` operator eventually displays the figure in the browser. The visualization is presented below:
-![](https://hackmd.io/_uploads/rkd4APr6h.png)
+
+<img width="911" alt="image1" src="https://github.com/Texera/texera/assets/114192306/d2225239-fac9-4bf3-acf0-a601e3df46d7">
 
 Now, let's take a closer look at the `Treemap Visualizer` UDF.
 As shown in the following code block, the UDF contains 3 steps:
@@ -68,7 +71,9 @@ As described in [wiki page for Java native operator](https://github.com/Texera/t
     ```
 * Chart type<br>
     Since this operator is a visualization operator, we need to register its chart type as a `HTML_VIZ`.
-     `override def chartType(): String = VisualizationConstants.HTML_VIZ`
+    ```python
+    override def chartType(): String = VisualizationConstants.HTML_VIZ
+    ```
 ### Executor (Exec)
 In all Python native operators, the executor is simply the `PythonUDFExecutor`. 
 ### Operator Configuration
