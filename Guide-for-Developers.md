@@ -30,13 +30,16 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 The easiest way to run the webserver is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
 
 
-To run the controller process, go to `src/main/scala/texera/web/TexeraWebApplication.scala`, then run the main function by pressing on the green run button.
+To run the controller process, go to `src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`, then run the main function by pressing on the green run button.
 
 Wait for the process to start up. If you can find the following messages, then the controller process is successfully started. 
-- `[main] [akka.remote.Remoting] Remoting now listens on addresses:`
-- `org.eclipse.jetty.server.Server: Started`
+```
+[main] [akka.remote.Remoting] Remoting now listens on addresses:
+org.eclipse.jetty.server.Server: Started
+```
+* If IntelliJ displays CreateProcess error=206, The filename or extension is too long : [add the -Didea.dynamic.classpath=true in Help | Edit Custom VM Options and restart the IDE](https://youtrack.jetbrains.com/issue/IDEA-285090)
 
-To run the controller process, go to `src/main/scala/texera/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
+To run the worker process, go to `src/main/scala/edu/uci/ics/texera/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
 
 ```
 ---------Now we have 1 node in the cluster---------
@@ -144,13 +147,15 @@ This command will fix the formatting of the frontend code.
 
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 
-2. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
+1. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 
-3. Edit `core/amber/src/main/resources/application.conf`, change `user-sys.enabled` to true and include your MySQL user and password that can access `texera_db` that you just created.
+1. Edit `core/amber/src/main/resources/application.conf`
+   1. Change `user-sys.enabled` to true.
+   1. Change `jdbc.username` and `jdbc.password` to your MySQL user and password to access `texera_db` that you just created.
 
-4. Optional: Add `googleClientId` to the same file to enable google login.
+1. Optional: Add `googleClientId` to the same file to enable google login.
 
-5. Restart frontend and backend. You should see the homepage. You can register or login there.
+1. Restart frontend and backend. You should see the homepage. You can register or login there.
 
 </details>
 
