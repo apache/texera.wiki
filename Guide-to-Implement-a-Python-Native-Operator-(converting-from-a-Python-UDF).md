@@ -1,4 +1,3 @@
-# **Guide for developing a Python Native Operator**
 In the [kiwi page for PythonUDF](https://github.com/Texera/texera/wiki/Python-UDF-Guidance), we introduced the basic concepts of PythonUDF and described each API. To let other users use the Python operators, it is necessary to implement it as a native operator.
 
 In this section, we will discuss how to implement a Python native operator and let future users drag and drop use it. We will start by implementing a sample UDF then talk about how to convert it to a native operator.
