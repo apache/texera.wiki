@@ -211,3 +211,61 @@ The `open()` and `close()` functions allow you to initialize and dispose any res
 
 The `processTuple` function takes two parameters: `tuple` and `input`. Since an operator can have multiple inputs, `input: Int` indicates which input operator the current tuple is coming from. The parameter `tuple` is either a `Tuple` type or an `InputExhausted` type, indicating all data from an input operator has been exhausted. It returns an `Iterator[Tuple]`, which means zero or more output tuples can be produced following this input. `processTuple` will be called every time when a new input tuple arrives, and called once if the input is exhausted per input operator. 
 
+## General content:
+### User input information
+Texera's backend is responsible for determining the UI information to the frontend. Once received, the frontend efficiently translates and presents the content.
+* Input Box
+    
+    ![image9](https://github.com/Texera/texera/assets/114192306/a013e8be-f9e1-45ec-a6e4-9a41d66b0287)
+
+    Here is an example of a user input box, with the name “Client Id” and its description.
+     ```python
+    @JsonProperty(required=true)
+    @JsonSchemaTitle("Client Id")
+    @JsonPropertyDescription("Client id that uses to access Reddit API")
+    var clientId: String = _
+    ```
+    
+
+* Multiple selection
+    
+    ![image15](https://github.com/Texera/texera/assets/114192306/82fb2706-9445-47f0-92f9-0d93eb6d9e34)
+
+    Here is an example of a multiple section in the aggregate operator. 
+    ```python
+    @JsonProperty(value = "attribute", required = true)
+    @JsonPropertyDescription("column to calculate average value")
+    @AutofillAttributeName
+    var attribute: String = _
+    ```
+    In the backend, we assign the attribute name list to fill the selections. Since it is multiselection, the type needs to be a list.
+* Checkbox
+    
+    ![image4](https://github.com/Texera/texera/assets/114192306/bca18096-05e6-4696-992f-1a27349ca7f8)
+
+    For the checkbox, we assign the data type to boolean. Here is an example in pythonUDF operator. By setting the data type to boolean, we successfully implement it as a checkbox.
+	```python
+    @JsonProperty(required = true, defaultValue = "true")
+    @JsonSchemaTitle("Retain input columns")
+    @JsonPropertyDescription("Keep the original input columns?")
+    var retainInputColumns: Boolean = Boolean.box(false)
+    ```
+
+* List
+    
+    ![image10](https://github.com/Texera/texera/assets/114192306/dae7108d-6d2e-46f1-932e-939ab561f353)
+
+    In pythonUDF operator, there is an example of a list, which is for the output schema. By clicking the blue button, we can add one more pair of attribute information. And the red button will delete such attribute information. In the backend, we have a list to hold the attribute values.
+    ```python
+    @JsonProperty
+  @JsonSchemaTitle("Extra output column(s)")
+  @JsonPropertyDescription(
+    "Name of the newly added output columns that the UDF will produce, if any"
+  )
+  var outputColumns: List[Attribute] = List()
+    ```
+
+### Registration and icon
+In the file `amber/src/main/scala/edu/uci/ics/texera/workflow/common/operators/OperatorDescriptor.scala`, you will find a list of all registered operators, complete with their descriptor classes and names. After adding an operator's information, you can assign an icon to it. All operator icons are stored in the `/core/new-gui/src/assets/operator_images` directory. It's essential to ensure that the icon filename matches its respective operator descriptor name.
+
+
