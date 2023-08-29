@@ -3,7 +3,7 @@ In this page, we'll explain the basic concepts in Texera and use examples to sho
 
 ### Code structure of every operator:
 
-Every operator ideally has three classes that are found in each operator package in `src/main/scala/texera/workflow/operators/`
+Every operator ideally has three classes that are found in each operator package in `src/main/scala/edu/uci/ics/texera/workflow/operators/`
 * OperatorDescriptor
 * OperatorExecutor
 * OperatorExecutorConfig
