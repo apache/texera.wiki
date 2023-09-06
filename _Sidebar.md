@@ -8,7 +8,7 @@
 
 [Step 2 - Guide for Developers](https://github.com/Texera/texera/wiki/Guide-for-Developers)
 
-[Step 3 - Guide for developing a Java/Scala Native Operator](https://github.com/Texera/texera/wiki/Guide-to-implement-an-operator)
+[Step 3 - Guide for developing a Java/Scala Native Operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator)
 
 [Step 4 - Guide to Use a Python UDF](https://github.com/Texera/texera/wiki/Guide-to-Use-a-Python-UDF)
 
