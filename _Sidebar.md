@@ -1,4 +1,6 @@
-[Overview](https://github.com/Texera/texera/wiki)
+[Guide overview](https://github.com/Texera/texera/wiki)
+
+***
 
 [Videos](https://github.com/Texera/texera/wiki/Videos)
 
@@ -10,7 +12,7 @@
 
 [Guide for developing a Java/Scala Native Operator](https://github.com/Texera/texera/wiki/Guide-to-implement-an-operator)
 
-[TODO: Guide for developing a PythonUDF-based Operator]()
+[Guide for developing a Python Native Operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
 
 [Interesting and Important reads](https://github.com/Texera/texera/wiki/Interesting-and-Important-reads)
 
