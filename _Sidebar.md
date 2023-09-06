@@ -1,4 +1,4 @@
-**[Guide overview](https://github.com/Texera/texera/wiki)**
+[Guide overview](https://github.com/Texera/texera/wiki)
 
 [Videos](https://github.com/Texera/texera/wiki/Videos)
 
