@@ -84,3 +84,7 @@ It has the same process as a Java native operator.
 ## **Test**
 
 After following all the steps above, you should be able to drag and drop the operator into the canvas. By running the execution, the workflow should be able to run and the operator will output the result.
+
+## **Available Visualization Operator tasks**
+
+Plotly, a Python graphing library, has a list of basic charts, which can be found at [Plotly Python Open Source Graphing Library Basic Charts](https://plotly.com/python/basic-charts/). Currently, we implemented the operators until horizontal bar chart. By following all the 5 steps, you can implement a new Python Native Operator for chart visualization.
