@@ -55,7 +55,7 @@ As described in [wiki page for Java native operator](https://github.com/Texera/t
 * Operator infomation<br>
     Operator information is the same as Java native operator, which contains the name, description, group, input port and output port information.
 * Extending interface<br>
-    Instead of implementing `OperatorDescriptor` interface, Python native operators implement the `PythonOperatorDescriptor` interface with overriding the `generatePythonCode` method.
+    Instead of implementing `OperatorDescriptor` interface, Python native operators implement the `PythonOperatorDescriptor` interface with overriding the `generatePythonCode` method. At the same time, our example is a `VisualizationOperator`. So we need to extend it as well. But this might be different in other cases.
 * Python content<br>
     The `generatePythonCode` method returns the actual Python code in string, as shown below: 
 
