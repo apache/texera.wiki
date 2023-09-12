@@ -178,7 +178,7 @@ You'll notice that this operator implements a new function, `getOutputSchema`. T
 
 In this implementation, `resultAttribute` is the new column name given by the user (default value is "sentiment"). If the value is empty, we return a null value to indicate that the output schema cannot be produced. The result schema includes all the attributes from the input schema, plus a new attribute of  type string.
 
-The the regular expression operator does not implement this function because a `filter()` operation does not add or remove any columns. 
+The regular expression operator does not implement this function because a `filter()` operation does not add or remove any columns. 
 
 The implementation of `SentimentAnalysisOpExec` extends `MapOpExec` and provides a map function. You can check the implementation in the codebase.
 
