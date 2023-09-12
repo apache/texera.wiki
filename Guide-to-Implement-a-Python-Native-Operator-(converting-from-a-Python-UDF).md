@@ -87,4 +87,6 @@ After following all the steps above, you should be able to drag and drop the ope
 
 ## **Available Visualization Operator tasks**
 
-Plotly, a Python graphing library, has a list of basic charts, which can be found at [Plotly Python Open Source Graphing Library Basic Charts](https://plotly.com/python/basic-charts/). Currently, we implemented several visualization operators for the them until horizontal bar chart. By following all the 5 steps, you should have enough information about implementing a new Python Native Operator.
+Plotly, a Python graphing library, has a list of basic charts, which can be found at [Plotly Python Open Source Graphing Library Basic Charts](https://plotly.com/python/basic-charts/). By following all the 5 steps, you should have enough information about implementing a new Python Native Operator. Currently, we implemented several visualization operators for the them: `Scatter Plots, Line Charts, Bar Charts (Horizontal as well), Pie Charts, Bubble Charts, Dots Plots, Filled Area Plots, Gantt Chart, Treemap Chart`.
+
+For double check, please refers to [this link](https://github.com/Texera/texera/tree/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/visualization) that contains all the visualization operators.
