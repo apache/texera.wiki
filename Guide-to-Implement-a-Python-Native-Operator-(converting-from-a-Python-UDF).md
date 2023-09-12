@@ -1,6 +1,6 @@
 In the [kiwi page for PythonUDF](https://github.com/Texera/texera/wiki/Guide-to-Use-a-Python-UDF), we introduced the basic concepts of PythonUDF and described each API. To let other users use the Python operators, it is necessary to implement it as a native operator.
 
-In this section, we will discuss how to implement a Python native operator and let future users drag and drop use it. We will start by implementing a sample UDF then talk about how to convert it to a native operator.
+In this section, we will discuss how to implement a Python native operator and let future users drag and drop to use it. We will start by implementing a sample UDF then talk about how to convert it to a native operator.
 
 ## **Starting with a Sample Python UDF**
 
