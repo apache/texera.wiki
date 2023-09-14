@@ -10,9 +10,11 @@
    - local configurations (e.g., `python_udf.conf`);
    - sensitive information in code (e.g., password information, tokens);
    - binary files from build.
-4. Add a proper label to the PR, e.g., `fix`, `enhancement`, etc.
-5. Request at least a reviewer and start the review process.
-6. Make sure your PR passes all CI tests (in GitHub Action). 
-7. After being approved and passing all CI tests, fully test your PR locally before merging it.
-8. Finally, use the GitHub `Squash and merge` feature to merge the PR into the master branch.
+4. Add yourself as the assignee of the PR.
+5. Add a proper label to the PR, e.g., `fix`, `enhancement`, etc.
+6. Request at least a reviewer and start the review process.
+7. Make sure your PR passes all CI tests (in GitHub Action). 
+8. After being approved and passing all CI tests, fully test your PR locally before merging it.
+9. Finally, use the GitHub `Squash and merge` feature to merge the PR into the master branch.
 
+_If you opened a PR, but it is not ready for review yet, please mark the PR as a draft. You can later unmark it to resume the review process._
