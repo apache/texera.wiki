@@ -13,6 +13,6 @@
 4. Add a proper label to the PR, e.g., `fix`, `enhancement`, etc.
 5. Request at least a reviewer and start the review process.
 6. Make sure your PR passes all CI tests (in GitHub Action). 
-7. After being approved, fully test your PR before merging it.
-8. Use Github `Squash and merge` to merge the PR into the master branch.
+7. After being approved and passing all CI tests, fully test your PR locally before merging it.
+8. Finally, use the Github `Squash and merge` feature to merge the PR into the master branch.
 
