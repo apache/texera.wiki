@@ -1,4 +1,4 @@
-1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`. Please make sure the branch is under the texera/Texera repo, instead of your own fork, to make it easier for reviewers to test your branch.
+1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`. Please make sure the branch is under the [Texera/texera](https://github.com/Texera/texera) repo, instead of your own fork, to make it easier for reviewers to test your branch.
 2. Create a Pull Request on GitHub.
   - Write a clear and meaningful title for the PR. 
   - Provide a detailed description of the PR, including 
@@ -13,7 +13,7 @@
 4. Add yourself as the assignee of the PR.
 5. Add a proper label to the PR, e.g., `fix`, `enhancement`, etc.
 6. Request at least a reviewer and start the review process.
-7. Make sure your PR passes all CI tests (in GitHub Action). 
+7. Make sure your PR passes all CI tests (in [GitHub Action](https://github.com/Texera/texera/actions)). 
 8. After being approved and passing all CI tests, fully test your PR locally before merging it.
 9. Finally, use the GitHub `Squash and merge` feature to merge the PR into the master branch.
 
