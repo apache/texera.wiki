@@ -1,4 +1,4 @@
-1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`.
+1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`. Please make sure the branch is under the texera/Texera repo, instead of your own fork, to make it easier for reviewers to test your branch.
 2. Create a Pull Request on GitHub.
   - Write a clear and meaningful title for the PR. 
   - Provide a detailed description of the PR, including 
