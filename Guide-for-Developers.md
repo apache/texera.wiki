@@ -133,7 +133,7 @@ This command will fix the formatting of the frontend code.
   **Note**: if you are using Apple's new M1 chip, please install Python through [Anaconda](https://docs.anaconda.com/anaconda/install/mac-os/). 
 - Obtain Python executable path, for example, run `which python` or `where python`, and copy the returned path.
 - Fill the Python executable path into `core/amber/src/main/resources/python_udf.conf`, under the `path` key.
-- Install dependencies: `pip install -r core/amber/requirements.txt`.
+- Install dependencies: `pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.txt`.
 - For formatting python files: `black core/amber/src/main/python`.
 
 </details>
