@@ -158,7 +158,7 @@ This command will fix the formatting of the frontend code.
 1. Restart frontend and backend. You should see the homepage. You can register or login there.
 
 </details>
-
+<details>
 <summary>
 ## 5. Email Notification
 </summary>
@@ -177,6 +177,7 @@ This command will fix the formatting of the frontend code.
 
 </details>
 
+<details>
 <summary>
 
 ## 6. Misc
