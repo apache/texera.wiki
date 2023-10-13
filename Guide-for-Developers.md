@@ -159,10 +159,8 @@ This command will fix the formatting of the frontend code.
 
 </details>
 
-<details>
 <summary>
-
-## 4. User Dashboard
+## 5. User Dashboard
 </summary>
 
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
@@ -179,7 +177,6 @@ This command will fix the formatting of the frontend code.
 
 </details>
 
-<details>
 <summary>
 
 ## 6. Misc
