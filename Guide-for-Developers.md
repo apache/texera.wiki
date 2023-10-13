@@ -160,7 +160,7 @@ This command will fix the formatting of the frontend code.
 </details>
 
 <summary>
-## 5. User Dashboard
+## 5. Email Notification
 </summary>
 
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
