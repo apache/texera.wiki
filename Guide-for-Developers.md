@@ -162,7 +162,27 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 5. Misc
+## 4. User Dashboard
+</summary>
+
+1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
+
+1. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
+
+1. Edit `core/amber/src/main/resources/application.conf`
+   1. Change `user-sys.enabled` to true.
+   1. Change `jdbc.username` and `jdbc.password` to your MySQL user and password to access `texera_db` that you just created.
+
+1. Optional: Add `googleClientId` to the same file to enable google login.
+
+1. Restart frontend and backend. You should see the homepage. You can register or login there.
+
+</details>
+
+<details>
+<summary>
+
+## 6. Misc
 
 </summary>
 
