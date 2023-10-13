@@ -164,7 +164,7 @@ This command will fix the formatting of the frontend code.
 ## 5. Email Notification
 </summary>
 
-1. Set clientId and clientSecret in core/amber/src/main/resources/application.conf.
+1. Set `clientId` and `clientSecret` in `core/amber/src/main/resources/application.conf`.
 1. Login to Texera with an admin account.
 1. Open the Gmail dashboard under the admin tab.
 1. Authorize a Google account for sending emails.
