@@ -11,7 +11,7 @@ Texera is an open-source system that supports collaborative data analytics at sc
 * If the `sbt --version` command fails on Windows after installation, it is recommended to restart your computer.
 4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently, we require LTS version > 18.x)  
 * On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
-* On Mac and Linux, [use NVM to install NodeJS](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/) because it avoids permission issues when using node.
+* On Mac and Linux, [use NVM to install NodeJS](https://www.linode.com/docs/guides/how-to-install-use-node-version-manager-nvm/) because it avoids permission issues when using node.
 5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/
 
 ## 2. Clone the Texera project:
