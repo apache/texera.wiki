@@ -51,7 +51,7 @@ An alternative to run the backend engine is to run it in the command line. Navig
 
 ### Testing the backend
 1. The test framework is `scalatest`, tests are located under `core/amber/src/test`. You can find unit tests and e2e tests.
-2. To execute it, navigate to `core/amber` directory in the command line and execute `sbt run test`.
+2. To execute it, navigate to `core/amber` directory in the command line and execute `sbt test`.
 3. If using IntelliJ to execute the test cases please make sure to change the working directory to `core/amber`.
 </details>
 
