@@ -1,12 +1,15 @@
 ### 1/29/2023
+Version 0.5.3
 <img width="1440" alt="texera2023" src="https://github.com/Texera/texera/assets/13672781/a470db9e-b732-4b31-8068-64e8c26a62d1">
 
 
 ### 1/27/2022
+Version 0.5.3
 <img width="1440" alt="texera2022" src="https://github.com/Texera/texera/assets/13672781/a6fc272c-bf0a-426c-a980-5c204653c154">
 
 
 ### 2/1/2021
+Version 0.5.3
 <img width="1440" alt="texera2021" src="https://github.com/Texera/texera/assets/13672781/564d779d-f038-4d47-a3f5-3d6d101d1c35">
 
 
