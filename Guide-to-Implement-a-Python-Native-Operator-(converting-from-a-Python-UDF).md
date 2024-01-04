@@ -83,4 +83,4 @@ It has the same process as a Java native operator.
 
 ## **Test**
 
-After following all the steps above, you should be able to drag and drop the operator into the canvas. By running the execution, the workflow should be able to run and the operator will output the result.
+After following all the steps above, you should be able to drag and drop the operator into the canvas. During the execution, the operator will output the expected result.
