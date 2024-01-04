@@ -113,10 +113,10 @@ A UDF has an input Schema and an output Schema. The input schema is determined b
 ### Ports
 
 - Input ports:
-A UDF can take zero, one or multiple input ports, each port can have different input schema. Each port can take in multiple links, as long as they share the same schema.
+A UDF can take zero, one or multiple input ports, different ports can have different input schemas. Each port can take in multiple links, as long as they share the same schema.
 
 - Output ports:
-Currently, a UDF can only have exactly one output port. This means it cannot be used as a terminal operator (operator without output ports), or have more than one output ports.
+Currently, a UDF can only have exactly one output port. This means it cannot be used as a terminal operator (i.e., operator without output ports), or have more than one output port.
 
 #### 1-out UDF
 
