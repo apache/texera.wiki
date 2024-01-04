@@ -238,7 +238,7 @@ Texera's backend is responsible for determining the UI information to the fronte
     
     ![image15](https://github.com/Texera/texera/assets/114192306/82fb2706-9445-47f0-92f9-0d93eb6d9e34)
 
-    Here is an example of a multiple section in the aggregate operator. 
+    Here is an example of a multiple selection in the aggregate operator. 
     ```python
     @JsonProperty(value = "attribute", required = true)
     @JsonPropertyDescription("column to calculate average value")
