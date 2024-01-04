@@ -13,7 +13,7 @@ The UDF takes a CSV file as its input. For this example, we use a dataset of geo
 
 <img width="685" alt="image12" src="https://github.com/Texera/texera/assets/114192306/402f9ae4-c9d0-4dff-9e35-730e808650bb">
 
-The `Treemap Visualizer` UDF takes the CSV file as a table (using Table API) and outputs a HTML page that contains a treemap figure. The HTML page will be consumed by the HTML visualizer operator, and the `View Result` operator eventually displays the figure in the browser. The visualization is presented below:
+The `Treemap Visualizer` UDF takes the CSV file as a table (using the Table API) and outputs an HTML page that contains a treemap figure. The HTML page will be consumed by the HTML visualizer operator, and the `View Result` operator eventually displays the figure in the browser. The visualization is presented below:
 
 <img width="911" alt="image1" src="https://github.com/Texera/texera/assets/114192306/d2225239-fac9-4bf3-acf0-a601e3df46d7">
 
