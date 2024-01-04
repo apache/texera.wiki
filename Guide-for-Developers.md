@@ -126,7 +126,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 3. Python UDF
+## 3. Python UDF (Optional)
 </summary>
 
 - Install Python@3.7+, it's recommended to create a virtualenv to get a new copy of Python. 
@@ -142,7 +142,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 4. User Dashboard
+## 4. User Dashboard (Optional)
 </summary>
 
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
@@ -161,7 +161,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 5. Email Notification
+## 5. Email Notification (Optional)
 </summary>
 
 1. Set `clientId` and `clientSecret` in `core/amber/src/main/resources/application.conf`.
@@ -175,7 +175,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 6. Misc
+## 6. Misc (Optional)
 
 </summary>
 
