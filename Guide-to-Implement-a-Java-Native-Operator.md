@@ -31,7 +31,7 @@ tuple1.get(0) // result: 1
 ```
 
 In this dataset, we have 2 columns, namely `id` of the integer type and `tweet` of the string type. This information is called a `Schema`.
-A `schema` contains a list of `attributes`, and each `attribute` has an `name` (name of the column) and a `type` (data type of the column).
+A `schema` contains a list of `attributes`, and each `attribute` has a `name` (name of the column) and a `type` (data type of the column).
 
 ```scala
 schema = tuple.getSchema()
