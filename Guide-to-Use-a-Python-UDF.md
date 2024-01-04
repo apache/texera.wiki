@@ -40,7 +40,7 @@ Concepturally, a defined operator is executed as:
 ```python
 operator = UDF() # initialize a UDF operator
 
-... # some other initialization logics
+... # some other initialization logic
 
 # the main process loop
 while input_stream.has_more():
@@ -49,7 +49,7 @@ while input_stream.has_more():
     for output_data in output_iterator:
         send(output_data)
 
-... # some cleanup logics
+... # some cleanup logic
 
 ```
 
