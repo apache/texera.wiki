@@ -137,8 +137,8 @@ See [Generator Operator](https://github.com/Texera/texera/blob/master/core/amber
 
 #### 2-in UDF
 
-This UDF has two input ports, namely `model` port and `tuples` port. The `tuples` port depends on `model` port, which means during the execution, the `model` port will execute first, and `tuples` port will start after the `model` port consumes all input data.
-This is particularly useful to implement machine learning inference operators, where a machine learning model is sent into the 2-in UDF through the `model` port, and becomes an operator state, then the tuples are coming in through the `tuples` port to be inferred by the model.
+This UDF has two input ports, namely `model` port and `tuples` port. The `tuples` port depends on the `model` port, which means that during the execution, the `model` port will execute first, and the `tuples` port will start after the `model` port consumes all its input data.
+This dependency is particularly useful to implement machine learning inference operators, where a machine learning model is sent into the 2-in UDF through the `model` port, and becomes an operator state, then the tuples are coming in through the `tuples` port to be processed by the model.
 
 An example of 2-in UDF:
 ```
