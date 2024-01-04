@@ -220,7 +220,7 @@ The `processTuple` function takes two parameters: `tuple` and `input`. Since an 
 
 ## General content:
 ### User input information
-Texera's backend is responsible for determining the UI information to the frontend. Once received, the frontend efficiently translates and presents the content.
+Texera's backend is responsible for determining the UI information to the frontend. After receiving the information, the frontend efficiently translates and presents the content.
 * Input Box
     
     ![image9](https://github.com/Texera/texera/assets/114192306/a013e8be-f9e1-45ec-a6e4-9a41d66b0287)
