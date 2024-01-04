@@ -50,7 +50,7 @@ class ProcessTableOperator(UDFTableOperator):
 ## **Convert the UDF into a Python Native Operator**
 
 Next we convert the `Treemap Visualizer` UDF into a native operator.
-As described in [wiki page for Java native operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator), a native operator requires the definitions of a descriptor (Desc), an executor (Exec), and a configuration (OpConfig). Python native operator also requires the same set of definitions, with some unique tweaks. We use the `Treemap Visualization` operator as an example to elaborate the differences:
+As described in the[page for Java native operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator), a native operator requires the definitions of a descriptor (Desc), an executor (Exec), and a configuration (OpConfig). A Python native operator also requires these definitions, with some unique tweaks. We use the `Treemap Visualization` operator as an example to elaborate the differences:
 ### Operator Descriptor (Desc)
 * Operator infomation<br>
     Operator information is the same as Java native operator, which contains the name, description, group, input port and output port information.
