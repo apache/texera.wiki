@@ -55,7 +55,7 @@ while input_stream.has_more():
 
 ### Operator Life Cycle
 The complete life cycle of a UDF operator consists of the following APIs:
-1. `open() -> None` Open a context of the operator. Usually can be used for loading/initiating some resources, such as a file, a model, or an API client. It will be invoked once per operator.
+1. `open() -> None` Open a context of the operator. Usually it can be used for loading/initiating some resources, such as a file, a model, or an API client. It will be invoked once per operator.
 2. `process(data, port: int) -> Iterator[Optional[data]]` Process an input data from the given port, returning an iterator of optional data as output. It will be invoked once for every unit of data.
 3. `on_finish(port: int) -> Iterator[Optional[data]]` Callback when one input port is exhausted, returning an iterator of optional data as output. It will be invoked once per port.
 4. `close() -> None` Close the context of the operator. It will be invoked once per operator.
