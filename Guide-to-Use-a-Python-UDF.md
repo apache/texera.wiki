@@ -108,7 +108,7 @@ _All three APIs can return an empty iterator by `yield None`._
 
 ### Schemas
 
-A simple UDF has an input Schema and an output Schema. The input schema is determined by the upstream operator's output schema and the engine will make sure the input data (tuple, batch or table) matches the input schema. On the other hand, users are required to define the output schema of the UDF, and it is user's responsibility to make sure the data output from the UDF matches the defined output schema.
+A UDF has an input Schema and an output Schema. The input schema is determined by the upstream operator's output schema and the engine will make sure the input data (tuple, table, or batch) matches the input schema. On the other hand, users are required to define the output schema of the UDF, and it is the user's responsibility to make sure the data output from the UDF matches the defined output schema.
 
 ### Ports
 
