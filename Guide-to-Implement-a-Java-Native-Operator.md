@@ -59,15 +59,20 @@ class RegexOpDesc extends FilterOpDesc {
   @JsonSchemaTitle("regex")
   @JsonPropertyDescription("regular expression")
   var regex: String = _
+
+  @JsonProperty(required = false, defaultValue = "false")
+  @JsonSchemaTitle("Case Insensitive")
+  @JsonPropertyDescription("regex match is case sensitive")
+  var caseInsensitive: Boolean = _
 }
 ```
 
-The regular expression operator needs to take 2 properties from the user, namely `attribute` (the name of the column to search on) and `regex` (the regular expression itself). 
+The regular expression operator needs to take 3 properties from the user, namely `attribute` (the name of the column to search on), `regex` (the regular expression itself) and `caseInsensitive` (whether case sensitive for this regular expression). 
 
 The `@JsonProperty` annotation will let the system know that this property needs to come from the user input, and it will automatically generate the corresponding input form in the frontend. 
 Inside `@JsonProperty`, `required = true` tells the frontend that this property is required from the user. The property also needs to provide a user-friendly title (inside `@JsonSchemaTitle` annotation) and a detailed description (inside `@JsonPropertyDescription` annotation). `@AutofillAttributeName` annotation tells the frontend to provide autocomplete on attribute name (name of the column).
 
-This operator descriptor also needs to provide information about this operator, including a user friendly name, description, the group it belongs to, and number of input/output ports.
+This operator descriptor also needs to provide information about this operator, including a user-friendly name, description, the group it belongs to, and number of input/output ports.
 ```scala
   override def operatorInfo: OperatorInfo =
     OperatorInfo(
@@ -79,12 +84,10 @@ This operator descriptor also needs to provide information about this operator, 
     )
 ```
 
-Finally, the operator descriptor needs to specify its corresponding operator executor. An `OperatorExecutor`, or `OpExec` for short, contains the implementation of the processing logic in the operator. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `OneToOneOpExecConfig` object, which is one type of operator executor configuration that should be used in most cases. 
+Finally, the operator descriptor needs to specify its corresponding operator executor. An `OperatorExecutor`, or `OpExec` for short, contains the implementation of the processing logic in the operator. For the regular expression operator, it corresponds to `RegexOpExec`. It supplies a function that creates the corresponding operator executor `() => new RegexOpExec(this)`. It is wrapped in an `oneToOnePhysicalOp`, which is one type of physical operator that should be used in most cases. 
 
 ```scala
-  override def operatorExecutor: OneToOneOpExecConfig = {
-    new OneToOneOpExecConfig(this.operatorIdentifier, () => new RegexOpExec(this))
-  }
+  OpExecInitInfo(_ => new RegexOpExec(this))
 ```
 
 The implementation of the regular expression operator executor is rather simple. Since this operator is doing a kind of `filter()` operation, it extends a pre-defined class `FilterOpExec`. It calls `setFilterFunc` to specify the filter function used by this operator: the `matchRegex` function. In `matchRegex`, we first get the string value of a column, and then test if the value matches the regex.
