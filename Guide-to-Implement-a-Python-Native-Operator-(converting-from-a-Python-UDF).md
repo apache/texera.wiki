@@ -63,7 +63,7 @@ As described in the[page for Java native operator](https://github.com/Texera/tex
 
     Now, let's compare the code in the PythonUDF with what we write in the descriptor. As we can see, both are responsible for generating the treemap figure and converting it into an HTML page. Additionally, we've included null-value handling and error alerts to make the operator more comprehensive.
 * Output schema<br>
-    The Python UDF needs to define output Schema in the property editor, while for native operators the output Schema is defined by implementing `getOutputSchema`. To do so, use a Schema builder and add the output schema with the attribute name “html-content”.
+    The Python UDF needs to define the output Schema in the property editor, while for native operators the output Schema is defined by implementing `getOutputSchema`. To do so, we use a Schema builder and add the output schema with the attribute name “html-content”.
     ```python
     override def getOutputSchema(schemas: Array[Schema]): Schema = {
             Schema.newBuilder.add(new Attribute("html-content", AttributeType.STRING)).build
