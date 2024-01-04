@@ -53,15 +53,15 @@ Next we convert the `Treemap Visualizer` UDF into a native operator.
 As described in the[page for Java native operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator), a native operator requires the definitions of a descriptor (Desc), an executor (Exec), and a configuration (OpConfig). A Python native operator also requires these definitions, with some unique tweaks. We use the `Treemap Visualization` operator as an example to elaborate the differences:
 ### Operator Descriptor (Desc)
 * Operator infomation<br>
-    Operator information is the same as Java native operator, which contains the name, description, group, input port and output port information.
+    The operator information is the same as a Java native operator, which contains the name, description, group, input port, and output port information.
 * Extending interface<br>
-    Instead of implementing `OperatorDescriptor` interface, Python native operators implement the `PythonOperatorDescriptor` interface with overriding the `generatePythonCode` method. At the same time, our example is a `VisualizationOperator`. So we need to extend it as well. But this might be different in other cases.
+    Instead of implementing the `OperatorDescriptor` interface, a Python native operator implements the `PythonOperatorDescriptor` interface with overriding the `generatePythonCode` method. Our example is a `VisualizationOperator`, and we need to extend it as well. 
 * Python content<br>
-    The `generatePythonCode` method returns the actual Python code in string, as shown below: 
+    The `generatePythonCode` method returns the actual Python code as a string, as shown below: 
 
     ![wiki drawio (3)](https://github.com/Texera/texera/assets/114192306/d3804ba4-8e2f-44b5-bf15-2d69ba28fae3)
 
-    Now, let's compare the code in the PythonUDF with what we write in the descriptor. As you can see, both are responsible for generating the treemap figure and converting it into HTML. Additionally, we've included null value handling and error alerts to make our operator more comprehensive.
+    Now, let's compare the code in the PythonUDF with what we write in the descriptor. As we can see, both are responsible for generating the treemap figure and converting it into an HTML page. Additionally, we've included null-value handling and error alerts to make the operator more comprehensive.
 * Output schema<br>
     The Python UDF needs to define output Schema in the property editor, while for native operators the output Schema is defined by implementing `getOutputSchema`. To do so, use a Schema builder and add the output schema with the attribute name “html-content”.
     ```python
