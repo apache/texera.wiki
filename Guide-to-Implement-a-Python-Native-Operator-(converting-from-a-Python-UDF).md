@@ -45,7 +45,7 @@ class ProcessTableOperator(UDFTableOperator):
 
 1. It first performs an aggregation with a groupby to calculate the number of geo_tags of each US state.
 2. Then it invokes the Plotly library to create a treemap figure based on the aggregated dataset. 
-3. Lastly, it converts the treemap figure object into a HTML string, by invoking the `to_html` function in the Plotly library, and yields it as the output.
+3. Lastly, it converts the treemap figure object into an HTML string, by invoking the `to_html` function in the Plotly library, and yields it as the output.
 
 ## **Convert the UDF into a Python Native Operator**
 
