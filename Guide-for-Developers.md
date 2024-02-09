@@ -126,7 +126,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 3. Python UDF (Optional)
+## 3. Python UDF
 </summary>
 
 - Install Python@3.7+, it's recommended to create a virtualenv to get a new copy of Python. 
