@@ -97,7 +97,7 @@ We will be creating a workflow on Texera Web UI to
  * The delimiter has been set to `,` by default. 
  * Check the `header` option to indicate that the file has a header row at the top. 
 
-![add-csv-scan-operator.gif](statics/gifs/add-csv-scan-operator.gif)
+![t2](https://github.com/Texera/texera/assets/114192306/04205dcb-ab69-4384-ac9c-593154216f07)
 
 **2. Filtering Using Regex** 
 
@@ -106,26 +106,23 @@ We will be creating a workflow on Texera Web UI to
 * Select the `Regular Expression` operator on the Workflow Canvas. On the right-hand side, the `Properties Editor Panel` for the `Regular Expression` operator should appear.
 * In the dropdown menu set the data column on which you want to perform the search. The `Regex` property is the expression that you want to search. The column is `Region` and regex is `Europe`. 
 
-![add-regular-expression-operator.gif](statics/gifs/add-regular-expression-operator.gif)
+![t3](https://github.com/Texera/texera/assets/114192306/c542e5dc-8784-4256-9dba-c627c322f9d9)
 
 **3. Aggregation**
 * Drag and drop an `Aggregate` operator from the `Utilities` type onto the Workflow Canvas and connect it to the `Regular Expression` operator. 
+
 * On the properties panel for the `Aggregate` operator, set the `Aggregation Function` to `average`. 
 * In the dropdown menu below, set the data column to be averaged as `Units Sold`. 
 * In the input box of `Result Attribute`, give the name of the aggregated value. For example, let's use `units-sold-per-type`.
 * We are doing the averaging per item-type. Hence, click the `+` under `Group By Keys` and type `Item Type`. 
 
-![add-aggregation-operator.gif](statics/gifs/add-aggregation-operator.gif)
+![t4](https://github.com/Texera/texera/assets/114192306/1664967e-d533-48c9-9319-77627e04545d)
 
-**4. View Result**
+**4. Run the workflow**
 
-* Drag and drop a `View Results` operator from the `View Results` type onto the Workflow Canvas and connect it to the `Aggregate` operator as the end of the workflow.
+The workflow is now complete. Click the `Run` button to run the workflow. The results will appear in the Result Panel. Some green status messages will be labeled on the operators to indicate the process of the execution. 
 
-**5. Run the workflow**
-
-Notice that the `Run` button now is enabled (because the workflow is complete). Click it to run the workflow. The results will appear in the Result Panel. Some green status messages will be labeled on the operators to indicate the process of the execution. 
-
-![add-view-result-and-run.gif](statics/gifs/add-view-result-and-run.gif)
+![t5](https://github.com/Texera/texera/assets/114192306/2b1c8623-c1a5-496a-97b7-a52ffd33ff60)
 
 If the user accidentally closes the browser, the system will automatically save the workflow and load it when the user visits the same site.
 
