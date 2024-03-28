@@ -63,7 +63,7 @@ Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmo
 
 ### Web UI Overview
 
-![Web-UI-Overview](statics/images/texera-web-ui-overview.png)
+![1](https://github.com/Texera/texera/assets/114192306/5517da56-6c48-4820-b303-1cf017b1ba28)
 
 1. **Operator Library/Menu**: 
 
