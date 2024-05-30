@@ -4,7 +4,7 @@ In this page, we'll explain the basic concepts in Texera and use examples to sho
 ### Code structure of every operator:
 
 Every operator ideally has three classes that are found in each operator package in `src/main/scala/edu/uci/ics/texera/workflow/operators/`
-* OperatorDescriptor
+* LogicalOp
 * OperatorExecutor
 * OperatorExecutorConfig
 
@@ -44,7 +44,7 @@ schema.getAttributes().get(1) // Attribute("tweet", AttributeType.String)
 
 A regular expression operator matches a regular expression (regex) on each input tuple. For example, if we search the regex "weather" on the `tweet` attribute, then only tuple 2 will be the result. In other words, the regular expression operator is a kind of `filter()` operation in many programming languages.
 
-To implement a regular expression operator, you will first need to write an `OperatorDescriptor`, or `OpDesc` for short. The following code is part of class [`RegexOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/regex/RegexOpDesc.scala) .
+To implement a regular expression operator, you will first need to write an `LogicalOp`. The following code is part of class [`RegexOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/regex/RegexOpDesc.scala) .
 
 ```scala
 class RegexOpDesc extends FilterOpDesc {
@@ -108,7 +108,7 @@ class RegexOpExec(val opDesc: RegexOpDesc) extends FilterOpExec {
 }
 ```
 
-This operator needs to be registered to let the system know its existence. In the `OperatorDescriptor` class, we need to add a new entry, which specifies its operator descriptor class and a unique operator name.
+This operator needs to be registered to let the system know its existence. In the `LogicalOp` class, we need to add a new entry, which specifies its operator descriptor class and a unique operator name.
 
 ```scala
 @JsonSubTypes(
@@ -116,7 +116,7 @@ This operator needs to be registered to let the system know its existence. In th
     new Type(value = classOf[RegexOpDesc], name = "Regex"),
   )
 )
-abstract class OperatorDescriptor extends Serializable {
+abstract class LogicalOp extends PortDescriptor with Serializable {
 }
 ```
 
