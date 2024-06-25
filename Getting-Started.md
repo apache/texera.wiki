@@ -21,7 +21,7 @@ Texera is an open-source system that supports collaborative data analytics at sc
 git clone https://github.com/Texera/texera.git
 ```
 
-## 3. Start Texera:
+## 3. Start Texera (Skip this step if you're using Windows):
 1. Open a command line and navigate to the cloned repository. If you are on Windows, you need to use [Git Bash](https://gitforwindows.org/) as a Linux bash shell in order to run shell scripts.
 
 2. Navigate to the `core` directory
