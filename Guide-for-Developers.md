@@ -77,7 +77,7 @@ yarn install
 ```
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
-### Develop Frontend into IntelliJ
+### Develop Frontend in IntelliJ
 
 1. In Intellij, open `File -> Open`, then choose the `gui` folder inside `core`. 
 2. IntelliJ should import this project. Wait until the indexing and importing is completed.
