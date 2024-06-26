@@ -77,19 +77,12 @@ yarn install
 ```
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
-### Start the frontend development server
-Navigate to the `core/new-gui` directory and start the frontend development server:
-```
-yarn run start
-```
-Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
-
-
 ### Develop Frontend into IntelliJ
 
 1. In Intellij, open `File -> Open`, then choose the `gui` folder inside `core`. 
-4. IntelliJ should import this project. Wait until the indexing and importing is completed.
-5. Click on the Green Run button next to the `Angular CLI Server`.
+2. IntelliJ should import this project. Wait until the indexing and importing is completed.
+3. Click on the Green Run button next to the `Angular CLI Server`.
+4. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
 
