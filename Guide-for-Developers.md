@@ -9,7 +9,7 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 </summary>
 
 ### Import the Amber project into IntelliJ
-Before you import the project, you need to have "Scala", "SBT Executor" and "Scalafmt" plugins installed in Intellij.
+Before you import the project, you need to have "Scala", and "SBT Executor" plugins installed in Intellij.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=165&h=168)
 
@@ -85,15 +85,13 @@ yarn run start
 Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
 
-### Develop Frontend using VS Code
+### Develop Frontend into IntelliJ
 
-We use VS Code for frontend Development. 
+1. In Intellij, open `File -> Open`, then choose the `gui` folder inside `core`. 
+4. IntelliJ should import this project. Wait until the indexing and importing is completed.
+5. Click on the Green Run button next to the `Angular CLI Server`.
 
-Follow the instructions at https://code.visualstudio.com/download to install VS Code. 
-
-In VS Code, open the `new-gui` folder. VS Code will recommend some plugins to install. Follow the prompt to install those plugins. 
-
-In VS Code, open the terminal and run `ng serve`. Every time you save the changes to the frontend code, the `ng serve` process will automatically refresh the browser to show the latest UI.
+Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
 
 ### Testing the frontend 
 Before merging your code to the master branch, you need to pass the existing unit tests first.
