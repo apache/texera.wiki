@@ -88,7 +88,7 @@ Every time you save the changes to the frontend code, the browser will automatic
 
 ### Testing the frontend 
 Before merging your code to the master branch, you need to pass the existing unit tests first.
-1. Open a command line. Navigate to the `core/new-gui` directory.
+1. Open a command line. Navigate to the `core/gui` directory.
 2. Start the test:
 ```
 ng test --watch=false
@@ -138,7 +138,7 @@ This command will fix the formatting of the frontend code.
 
 1. Install and use MySQL@8+ and create `texera_db` with `core/scripts/sql/texera_ddl.sql`.
 
-1. Edit `core/new-gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
+1. Edit `core/gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
 
 1. Edit `core/amber/src/main/resources/application.conf`
    1. Change `user-sys.enabled` to true.
@@ -188,10 +188,10 @@ This part is optional, you only need to do this if you are working on a specific
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
 ### Disable password login
-Edit `core/new-gui/src/environments/environment.default.ts`, change `localLogin` to `false`.
+Edit `core/gui/src/environments/environment.default.ts`, change `localLogin` to `false`.
 
 ### Enforce invite only
-Edit `core/new-gui/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
+Edit `core/gui/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
 
 ### Backend endpoints Role Annotation
 There are two types of permissions for the backend endpoints:
