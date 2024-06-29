@@ -141,7 +141,7 @@ id		tweet					sentiment
 ```
 
 
-The following code is the implementation of class [`SentimentAnalysisOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/sentiment/SentimentAnalysisOpDesc.java) in Java.
+The following code is the implementation of class [`SentimentAnalysisOpDesc`](https://github.com/Texera/texera/blob/master/core/amber/src/main/scala/edu/uci/ics/texera/workflow/operators/sentiment/SentimentAnalysisOpDesc.scala) in Java.
 
 ```java
 public class SentimentAnalysisOpDesc extends MapOpDesc {
