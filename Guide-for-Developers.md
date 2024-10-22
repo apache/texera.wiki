@@ -64,10 +64,11 @@ This is for developers that work on the frontend part of the project. This step 
 
 
 ### Install Angular CLI
-Recommend using `nodejs@18 LTS` and `yarn@1.22.10`. 
+Recommend using `nodejs@18 LTS` and required to use `yarn@4.5.1`. 
 Install yarn:
 ```
 npm install -g yarn
+corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd core/gui set version 4.5.1
 ```
 
 You need to install Angular CLI to build and run the new GUI. 
