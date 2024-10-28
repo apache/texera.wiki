@@ -12,8 +12,11 @@ Texera is an open-source system that supports collaborative data analytics at sc
 4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently, we require LTS version > 18.x)  
 * On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
 * On Mac and Linux, [use NVM to install NodeJS](https://www.linode.com/docs/guides/how-to-install-use-node-version-manager-nvm/) because it avoids permission issues when using node.
-5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/
-
+5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/. Use Yarn@4.5.1.
+```
+npm install -g yarn
+corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd core/gui set version 4.5.1
+```
 ## 2. Clone the Texera project:
 1. Open a command line (`Git Bash` on Windows) and navigate to a directory where you want to install the Texera project.
 2. Clone the project from GitHub by executing 
