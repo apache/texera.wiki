@@ -8,21 +8,28 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 
 </summary>
 
-### Import the Amber project into IntelliJ
+### Import the Core project into IntelliJ
 Before you import the project, you need to have "Scala", and "SBT Executor" plugins installed in Intellij.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=165&h=168)
 
-1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `amber` folder inside `core`. 
+1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `core` folder.
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
 3. In the next window, make sure `Project JDK` is set. Click OK. 
-4. IntelliJ should import and build this Scala project. Wait until the indexing and importing is completed. ![>](https://docs.google.com/drawings/d/e/2PACX-1vTgf0GLwc3SAZy6nGw_rLhh3rufytbL8fr7XwFRvqUCgr-lHi1Xowv6TBkJTJzld6z5_qK9D_pH5C0L/pub?w=841&h=100)
+4. IntelliJ should import and build this Scala project. In the terminal under `core`, run:
+```
+sbt clean protocGenerate
+```
+This will generate proto-specified codes. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `core` project and couple of sub projects under `core`: 
+<img width="346" alt="Screenshot 2024-12-02 at 4 20 04 PM" src="https://github.com/user-attachments/assets/eef08c21-a56d-4053-9901-b73bf78c5236">
+
+
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
 ### Your PR should pass scalafix check (lint) and scalafmt check. 
-- To check lint, under `core/amber` run command `sbt "scalafixAll --check"`; to fix lint issues, run `sbt scalafixAll`.
-- To check format, under `core/amber` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
+- To check lint, under `core` run command `sbt "scalafixAll --check"`; to fix lint issues, run `sbt scalafixAll`.
+- To check format, under `core` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
 - When you need to execute both, scalafmt is supposed to be executed after scalafix.
 
 
