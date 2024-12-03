@@ -3,7 +3,7 @@
 Texera is an open-source system that supports collaborative data analytics at scale using Web-based workflows. This page includes instructions on how to install the system and do a simple workflow.
 
 ## 1. Install packages:
-1. Install `Java JDK 11 or 8 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
+1. Install `Java JDK 11 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
 2. Install `Git`.
 * On Windows, install the software from https://gitforwindows.org/. `Git Bash` is available after installing `Git`.
 * On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
