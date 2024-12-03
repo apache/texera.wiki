@@ -160,7 +160,8 @@ This command will fix the formatting of the frontend code.
 
 1. Edit `core/amber/src/main/resources/application.conf`
    1. Change `user-sys.enabled` to true.
-   1. Change `jdbc.username` and `jdbc.password` to your MySQL user and password to access `texera_db` that you just created.
+1. Edit `core/workflow-core/src/main/resources/storage-config.yaml`
+   1. Change `jdbc.url`, `jdbc.username` and `jdbc.password` to your MySQL user and password to access `texera_db` that you just created.
 
 1. Optional: Add `googleClientId` to the same file to enable google login.
 
