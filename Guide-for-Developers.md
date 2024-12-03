@@ -10,8 +10,8 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 
 ### Import the Core project into IntelliJ
 Before you import the project, you need to have "Scala", and "SBT Executor" plugins installed in Intellij.
+<img width="479" alt="Screenshot 2024-12-02 at 5 59 34 PM" src="https://github.com/user-attachments/assets/415f2130-e885-499e-8f16-44ea48942406">
 
-![](https://docs.google.com/drawings/d/e/2PACX-1vR5oHbul2aiSJahknFRdAoIIEtUrEyP6Y0kEewXbdE82mKvLgMvwmWiAk52o9uS9w08fujbi5v14A4F/pub?w=165&h=168)
 
 1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `core` folder.
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
@@ -34,19 +34,27 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 
 
 ### Run the backend engine in IntelliJ
-The easiest way to run the webserver is in IntelliJ. Amber is a distributed engine. We need to run the controller process, and at least one worker process.
+The easiest way to run backend webservers is in IntelliJ. 
+Currently we have couple of webservers for different purposes:
+- `TexeraWebApplication`: provide user login, community resources read & write, and loading of available operators metadata.
+- `WorkflowCompilingService`: propagate the schema and check for static errors during the workflow constructing.
+- `TexeraRunWorker`: the worker process for workflow execution.
+
+To be able to run the workflow using Amber, a distributed engine, we need to run the controller process which is `TexeraWebApplication`, and at least one worker process which is `TexeraRunWorker`.
 
 
-To run the controller process, go to `src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`, then run the main function by pressing on the green run button.
+To run each of the above webserver, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
 
-Wait for the process to start up. If you can find the following messages, then the controller process is successfully started. 
+
+For `TexeraWebApplication`, the following message indicates that it is successfully running:
 ```
 [main] [akka.remote.Remoting] Remoting now listens on addresses:
 org.eclipse.jetty.server.Server: Started
 ```
 * If IntelliJ displays CreateProcess error=206, The filename or extension is too long : [add the -Didea.dynamic.classpath=true in Help | Edit Custom VM Options and restart the IDE](https://youtrack.jetbrains.com/issue/IDEA-285090)
 
-To run the worker process, go to `src/main/scala/edu/uci/ics/texera/web/TexeraRunWorker.scala`, then run the main function. Wait for it to connect to the same cluster. If you see the following prompt, then it means you have successfully started the Texera server based on the Amber engine.
+
+For `TexeraRunWorker`, the following prompt indicates that it is successfully running:
 
 ```
 ---------Now we have 1 node in the cluster---------
@@ -57,9 +65,11 @@ To run the worker process, go to `src/main/scala/edu/uci/ics/texera/web/TexeraRu
 An alternative to run the backend engine is to run it in the command line. Navigate to `core` folder in terminal window, run `scripts/server.sh`, and then open a separate tab and run `scripts/worker.sh`.
 
 ### Testing the backend
-1. The test framework is `scalatest`, tests are located under `core/amber/src/test`. You can find unit tests and e2e tests.
-2. To execute it, navigate to `core/amber` directory in the command line and execute `sbt test`.
-3. If using IntelliJ to execute the test cases please make sure to change the working directory to `core/amber`.
+1. The test framework is `scalatest`, for the amber engine, tests are located under `core/amber/src/test`; for `WorkflowCompilingService`, tests are located under `core/workflow-compiling-service`. You can find unit tests and e2e tests.
+2. To execute it, navigate to `core` directory in the command line and execute `sbt test`.
+3. If using IntelliJ to execute the test cases please make sure to be at the correct working directory.
+* For the amber engine's tests, the working directory should be `core/amber`
+* For thecompiling service's tests, the working directory should be `core`
 </details>
 
 <details>
