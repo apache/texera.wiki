@@ -69,7 +69,7 @@ An alternative to run the backend engine is to run it in the command line. Navig
 2. To execute it, navigate to `core` directory in the command line and execute `sbt test`.
 3. If using IntelliJ to execute the test cases please make sure to be at the correct working directory.
 * For the amber engine's tests, the working directory should be `core/amber`
-* For thecompiling service's tests, the working directory should be `core`
+* For the compiling service's tests, the working directory should be `core`
 </details>
 
 <details>
