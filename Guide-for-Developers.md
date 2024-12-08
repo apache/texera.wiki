@@ -38,9 +38,10 @@ The easiest way to run backend webservers is in IntelliJ.
 Currently we have couple of webservers for different purposes:
 - `TexeraWebApplication`: provide user login, community resources read & write, and loading of available operators metadata.
 - `WorkflowCompilingService`: propagate the schema and check for static errors during the workflow constructing.
-- `TexeraRunWorker`: the worker process for workflow execution.
+- `ComputingUnitMaster`: manage workflow execution, and serve as the master node of the computing cluster.
+- `ComputingUnitWorker`: a worker node in the computing cluster. (It is not a web server)
 
-To be able to run the workflow using Amber, a distributed engine, we need to run the controller process which is `TexeraWebApplication`, and at least one worker process which is `TexeraRunWorker`.
+To be able to run the workflow using Amber, a distributed engine, we need to run the controller process which is `TexeraWebApplication`, and a master node of the computing cluster which is `ComputingUnitMaster`.
 
 
 To run each of the above webserver, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
@@ -54,7 +55,7 @@ org.eclipse.jetty.server.Server: Started
 * If IntelliJ displays CreateProcess error=206, The filename or extension is too long : [add the -Didea.dynamic.classpath=true in Help | Edit Custom VM Options and restart the IDE](https://youtrack.jetbrains.com/issue/IDEA-285090)
 
 
-For `TexeraRunWorker`, the following prompt indicates that it is successfully running:
+For `ComputingUnitMaster`, the following prompt indicates that it is successfully running:
 
 ```
 ---------Now we have 1 node in the cluster---------
