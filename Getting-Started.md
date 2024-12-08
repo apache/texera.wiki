@@ -47,13 +47,13 @@ Depending on your environment, it may take a few minutes (around 2 minutes to 6 
 ```
 Wait until you see the message `org.eclipse.jetty.server.Server: Started`
 
-4. Start the Texera worker process. Open a new terminal window. In the `core` directory:
+4. Start the Texera computing unit process. Open a new terminal window. In the `core` directory:
 ```console
-./scripts/worker.sh
+./scripts/workflow-computing-unit.sh
 ```
 Wait until you see the message `---------Now we have 1 nodes in the cluster---------`
 
-Note: (if `./scripts/worker.sh` gives a "permission denied error", just do `chmod 755 scripts/worker.sh` to grant an execute permission to the file).
+Note: (if `./scripts/workflow-computing-unit.sh` gives a "permission denied error", just do `chmod 755 scripts/workflow-computing-unit.sh` to grant an execute permission to the file).
 
 5. Start the shared-editing server locally. To do so, open a new terminal window. In the `core` directory:
 ```console
