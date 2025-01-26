@@ -2,65 +2,104 @@
 
 Texera is an open-source system that supports collaborative data analytics at scale using Web-based workflows. This page includes instructions on how to install the system and do a simple workflow.
 
-## 1. Install packages:
-1. Install `Java JDK 11 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
-2. Install `Git`.
-* On Windows, install the software from https://gitforwindows.org/. `Git Bash` is available after installing `Git`.
-* On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-3. Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using `sdkman` to install sbt if you are using Java 8. Sbt installed using brew has problem with Java 8, as documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
-* If the `sbt --version` command fails on Windows after installation, it is recommended to restart your computer.
-4. Install `Node.js` and `npm` (Install an LTS version instead of the latest. Currently, we require LTS version > 18.x)  
-* On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
-* On Mac and Linux, [use NVM to install NodeJS](https://www.linode.com/docs/guides/how-to-install-use-node-version-manager-nvm/) because it avoids permission issues when using node.
-5. Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/. Use Yarn@4.5.1.
-```
-npm install -g yarn
-corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd core/gui set version 4.5.1
-```
-## 2. Clone the Texera project:
+## 1. Prerequisites:
+1. **Java JDK**
+   - Install `Java JDK 11 (Java Development Kit)` (recommend: `adoptopenjdk`) for running the backend engine of Texera and set JAVA_HOME in your path.
+   - Check version:
+     ```console
+     java -version
+     ```
+2. **Git**  
+   - Verify installation:
+     ```console
+     git --version
+     ```
+   - On Windows, install the software from https://gitforwindows.org/. `Git Bash` is available after installing `Git`.
+   - On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+3. **sbt (Scala Build Tool)**
+   - Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using `sdkman` to install sbt if you are using Java 8. Sbt installed using brew has problem with Java 8, as documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
+   - If the `sbt --version` command fails on Windows after installation, it is recommended to restart your computer.
+
+4. **Node.js & npm**
+   - Install an LTS version (not the latest). Currently, we require LTS version > 18.x
+   - Check version:
+     ```console
+     node -v
+     ```
+   - On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
+   - On Mac and Linux, [use NVM to install NodeJS](https://www.linode.com/docs/guides/how-to-install-use-node-version-manager-nvm/) because it avoids permission issues when using node.
+
+5. **yarn**
+   - Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/. Use Yarn@4.5.1.
+     ```console
+     npm install -g yarn
+     corepack enable
+     corepack prepare yarn@4.5.1 --activate
+     ```
+
+## 2. Texera Initialization:
 1. Open a command line (`Git Bash` on Windows) and navigate to a directory where you want to install the Texera project.
 2. Clone the project from GitHub by executing 
 ```console
 git clone https://github.com/Texera/texera.git
+```
+3. Navigate to the project directory:
+```console
+cd texera
+```
+4. Configure Yarn version for the `core/gui` workspace:
+```console
+yarn --cwd core/gui set version 4.5.1
 ```
 
 ## 3. Start Texera (Skip this step if you're using Windows):
 1. Open a command line and navigate to the cloned repository. If you are on Windows, you need to use [Git Bash](https://gitforwindows.org/) as a Linux bash shell in order to run shell scripts.
 
 2. Navigate to the `core` directory
-```console
-cd core
-```
+     ```console
+     cd core
+     ```
 Then build the project. 
-```console
-./scripts/build.sh
-```
+     ```console
+     ./scripts/build.sh
+     ```
 Depending on your environment, it may take a few minutes (around 2 minutes to 6 minutes).
 * If the shell script outputs an error message related to `pylsp: command not found`, install `pylsp` first and try again.
-   ```console
-   pip install python-lsp-server python-lsp-server[websockets]
-   ```
+     ```console
+     pip install python-lsp-server python-lsp-server[websockets]
+     ```
 
-3. Start the Texera Web server. In the `core` directory:
-```console
-./scripts/server.sh
-```
+3. Start the **Texera Web server**. In the `core` directory:
+     ```console
+     ./scripts/server.sh
+     ```
 Wait until you see the message `org.eclipse.jetty.server.Server: Started`
 
-4. Start the Texera computing unit process. Open a new terminal window. In the `core` directory:
-```console
-./scripts/workflow-computing-unit.sh
-```
+4. Start the **Texera computing unit process**. Open a new terminal window. In the `core` directory:
+     ```console
+     ./scripts/workflow-computing-unit.sh
+     ```
 Wait until you see the message `---------Now we have 1 nodes in the cluster---------`
 
 Note: (if `./scripts/workflow-computing-unit.sh` gives a "permission denied error", just do `chmod 755 scripts/workflow-computing-unit.sh` to grant an execute permission to the file).
 
-5. Start the shared-editing server locally. To do so, open a new terminal window. In the `core` directory:
-```console
-./scripts/shared-editing-server.sh
-```
+5. Start the **Texera compiling unit process**. Open a new terminal window, In the `core` directory:
+     ```console
+     ./scripts/workflow-compiling-service.sh
+     ```
 
-6. Open a browser and access `http://localhost:8080`.
+6. Start the **shared-editing server** locally. To do so, open a new terminal window. In the `core` directory:
+     ```console
+     ./scripts/shared-editing-server.sh
+     ```
+
+7. Start the **frontend**. Open a new terminal window. Open a new terminal window. In the `core/gui` directory:
+     ```console
+     ng serve
+     ```
+
+8. Open a browser and access `http://localhost:4200`.
 
 ## 4. Use Texera:
 
