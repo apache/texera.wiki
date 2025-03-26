@@ -79,12 +79,11 @@ You can customize Texera deployment settings by modifying the following files in
 ```yaml
 postgres:
 ...
-...
-    volumes:
-      # change the mounting of /var/lib/postgresql/data to your specified folder
-      - /path/to/the/local/folder:/var/lib/postgresql/data
-      # - postgres_data:/var/lib/postgresql/data
-      ...
+  volumes:
+    # change the mounting of /var/lib/postgresql/data to your specified folder
+    - /path/to/the/local/folder:/var/lib/postgresql/data
+    # - postgres_data:/var/lib/postgresql/data
+    ...
 ```
 
 - **`.env`** – This file contains environment variables such as database credentials and execution engine setting.
