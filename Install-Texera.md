@@ -1,3 +1,9 @@
+To install Texera, you may choose one of the two supported architectures depending on your needs:
+
+- **Single Node Deployment**: ideal for quickly starting Texera on a local machine or testing deployments serving a small number of users.
+
+- **Kubernetes-based Deployment**: recommended for production-level deployments at scale, supporting high availability serving a larger number of users.
+
 ## Single Node Deployment
 
 Texera provides a Docker Compose setup for launching all core services and dependencies on a single machine.
