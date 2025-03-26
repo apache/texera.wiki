@@ -1,0 +1,73 @@
+## Single Node Deployment
+
+Texera provides a Docker Compose setup for launching all core services and dependencies on a single machine.
+
+### Prerequisites
+
+Before starting, ensure you have the following:
+
+- [**Docker and Docker Compose**](https://docs.docker.com/get-started/)
+
+   > For 1st-time Docker users, we recommend you to directly install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (personal plan is sufficient).
+
+- **Available Ports** – Make sure ports **8080** and **9000** are free (not used by other processes on your host).
+
+### Install Texera
+
+Clone the Texera repository and navigate to the single-node deployment folder:
+
+```bash
+git clone https://github.com/Texera/texera.git
+cd texera/deployment/single-node
+```
+
+### Launch Texera
+
+Run the following command to start all services:
+
+```bash
+docker compose up
+```
+
+This command will pull the necessary Docker images from [Texera Docker Image Repository](https://hub.docker.com/u/texera) and launch the following containers:
+
+- Texera core services: community service, file service, workflow editing service, and execution service
+- Dependent services: PostgreSQL database, MinIO object storage, and lakeFS versioning service
+
+Docker will also create three named volumes — `postgres`, `minio`, and `workflow-result` — to persist system metadata and workflow input/output data. These volumes ensure your data is preserved across reboots and terminations.
+
+### Access Texera
+
+Once all containers are up and running, open the following URL in your browser:
+
+```
+http://localhost:8080
+```
+
+You should see the Texera web interface like the following:
+
+<img width="1708" alt="Screenshot 2025-03-25 at 10 08 08 PM" src="https://github.com/user-attachments/assets/08ae8192-14e6-493f-900e-49e7118ee49b" />
+
+### Terminate Texera
+
+To stop and remove the running containers:
+
+```bash
+docker compose down
+```
+
+If you want to delete all persisted volumes (e.g., system metadata and saved files), run the below command instead:
+
+```bash
+docker compose down -v
+```
+
+> ⚠️ Be cautious: removing volumes will permanently delete all stored data.
+
+### Advanced Settings
+
+You can customize Texera deployment settings by modifying the following files:
+
+- **`.env`** – This file contains environment variables such as port numbers, database credentials, and service settings. You can adjust these to suit your environment (e.g., changing port mappings or passwords).
+
+- **`nginx.conf`** – NGINX is used as a reverse proxy to route requests to different Texera services. You can modify this file to adjust routing rules, add HTTPS support, or customize proxy settings.
