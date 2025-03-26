@@ -6,9 +6,9 @@ Texera provides a Docker Compose setup for launching all core services and depen
 
 Before starting, ensure you have the following:
 
-- [**Docker and Docker Compose**](https://docs.docker.com/get-started/)
+- **Docker and Docker Compose** - Refer to https://docs.docker.com/get-started/ for how to install Docker.
 
-   > For 1st-time Docker users, we recommend you to directly install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (personal plan is sufficient).
+   > For 1st-time Docker users, we recommend you to directly install [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
 
 - **Available Ports** – Make sure ports **8080** and **9000** are free (not used by other processes on your host).
 
