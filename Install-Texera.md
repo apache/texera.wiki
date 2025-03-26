@@ -73,8 +73,10 @@ docker compose down -v
 
 ### Advanced Settings
 
-You can customize Texera deployment settings by modifying the following files:
+You can customize Texera deployment settings by modifying the following files in the `deployment/single-node`:
 
-- **`.env`** – This file contains environment variables such as port numbers, database credentials, and service settings. You can adjust these to suit your environment (e.g., changing port mappings or passwords).
+- **`docker-compose.yml`** - This file contains the service specification and data persistency control. You can modify this file to adjust service port mapping and volume mounting.
+
+- **`.env`** – This file contains environment variables such as database credentials and execution engine setting.
 
 - **`nginx.conf`** – NGINX is used as a reverse proxy to route requests to different Texera services. You can modify this file to adjust routing rules, add HTTPS support, or customize proxy settings.
