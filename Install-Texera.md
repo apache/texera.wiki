@@ -103,15 +103,15 @@ docker compose down -v
 
 You can customize Texera deployment settings by modifying the following files in the `deployment/single-node`:
 
-- **`docker-compose.yml`** - This file contains the service specification and data persistency control. You can modify this file to adjust service port mapping and volume mounting. For example, if you want to mount the postgres data to a directory you specified, go search for `volumes` section under `postgres` and do the following change:
+- **`docker-compose.yml`** - This file contains the service specification and data persistency control. You can modify this file to adjust service port mapping and volume mounting. For example, if you want to mount the postgres data to a directory you specified, go search for `volumes` section at the end of the file and add the following configuration:
 ```yaml
-postgres:
-...
-  volumes:
-    # change the mounting of /var/lib/postgresql/data to your specified folder
-    - /path/to/the/local/folder:/var/lib/postgresql/data
-    # - postgres_data:/var/lib/postgresql/data
-    ...
+volumes:
+  postgres_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /absolute/path/to/your/local/folder
 ```
 
 - **`.env`** – This file contains environment variables such as database credentials and execution engine setting.
