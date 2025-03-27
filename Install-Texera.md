@@ -2,7 +2,7 @@ To install Texera, you may choose one of the two supported architectures dependi
 
 - **Single Node Deployment**: ideal for quickly starting Texera on a local machine or testing deployments serving a small number of users.
 
-- **Kubernetes-based Deployment**: recommended for production-level deployments at scale, supporting high availability serving a larger number of users.
+- **Kubernetes-based Deployment**: recommended for production-level deployments at scale, supporting high availability serving a larger number of users. See [Helm Chart Installation](https://github.com/Texera/texera/wiki/Texera-Helm-Chart-Installation).
 
 ## Single Node Deployment
 
