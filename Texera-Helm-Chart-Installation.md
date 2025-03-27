@@ -7,7 +7,7 @@ This document describes the **four main parts** that users are expected to confi
 ## Prerequisites
 Before configuring and deploying the Texera platform, ensure the following prerequisites are met:
 
-1. **Kubernetes Cluster**: A working Kubernetes cluster (e.g., local `kind`, `minikube`, or a cloud-based cluster).
+1. **Kubernetes Cluster**: A working Kubernetes cluster (e.g., local `minikube`, or a cloud-based cluster).
 2. **Helm Installed**: Helm v3 or later must be installed on your system to deploy the chart.
 3. **Custom Hostnames**: Two valid hostnames should be available—one for the Texera services and another for MinIO access.
 4. **TLS Configuration**: You should either:
