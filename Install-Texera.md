@@ -13,9 +13,9 @@ Texera provides a Docker Compose setup for launching all core services and depen
 Before starting, ensure you have the following:
 - **Git** - Refer to https://git-scm.com/ for how to install Git;
 
-- **Docker and Docker Compose** - Refer to https://docs.docker.com/get-started/ for how to install Docker;
+- **Running Docker Engine with Docker Compose support** - Refer to https://docs.docker.com/get-started/ for how to install and launch Docker;
 
-   > For 1st-time Docker users, we recommend you to directly install [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
+   > For 1st-time Docker users, we recommend you to directly install and launch [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
 
 - Make sure ports **8080** and **9000** are free (not used by other processes on your host);
 
