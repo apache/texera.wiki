@@ -2,8 +2,6 @@
 
 This document describes the **four main parts** that users are expected to configure when deploying Texera using this Helm chart. All other values should generally be left with their defaults unless users are aware of specific customizations needed. 
 
-All configuration options mentioned here are defined in the `values.yaml` file located under the `/texera-helmchart` directory.
-
 ---
 
 ## Prerequisites
@@ -19,7 +17,7 @@ Before configuring and deploying the Texera platform, ensure the following prere
 ---
 
 ## Configuration Location
-All configuration options mentioned in this guide are defined in the `values.yaml` file located under the `/texera-helmchart` directory.
+All configuration options mentioned in this guide are defined in the `values.yaml` file located under the `deployment/k8s/texera-helmchart` directory.
 
 
 ## 1. Username and Password Configuration
