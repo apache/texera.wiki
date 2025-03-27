@@ -1,5 +1,3 @@
-# Texera Helm Chart
-
 This document describes the **four main parts** that users are expected to configure when deploying Texera using this Helm chart. All other values should generally be left with their defaults unless users are aware of specific customizations needed. 
 
 ---
