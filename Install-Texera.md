@@ -21,12 +21,13 @@ Before starting, ensure you have the following:
 
 ### Install Texera
 
-Clone the Texera repository and navigate to the single-node deployment folder:
+Open a Terminal and execute the following commands:
 
 ```bash
 git clone https://github.com/Texera/texera.git
 cd texera/deployment/single-node
 ```
+to clone the Texera repository and navigate to the `deployment/single-node` directory.
 
 ### Launch Texera
 
@@ -42,6 +43,33 @@ This command will pull the necessary Docker images from [Texera Docker Image Rep
 - Dependent services: PostgreSQL database, MinIO object storage, and lakeFS versioning service
 
 Docker will also create three named volumes — `postgres`, `minio`, and `workflow-result` — to persist system metadata and workflow input/output data. These volumes ensure your data is preserved across reboots and terminations.
+
+Once you see the following content showing in your terminal:
+```
+...
+texera-computing-unit-master       | [2025-03-27 05:34:44,977] [INFO] [io.dropwizard.server.ServerFactory] [main] - Starting ComputingUnitMaster 
+texera-computing-unit-master       | [2025-03-27 05:34:45,017] [INFO] [org.eclipse.jetty.setuid.SetUIDListener] [main] - Opened application@3b663112{HTTP/1.1,[http/1.1]}{0.0.0.0:8085} 
+texera-computing-unit-master       | [2025-03-27 05:34:45,040] [INFO] [io.dropwizard.websockets.WebsocketBundle] [main] - Registering websocket endpoints: 
+texera-computing-unit-master       | 
+texera-computing-unit-master       |     WS      /wsapi/workflow-websocket (edu.uci.ics.texera.web.resource.WorkflowWebsocketResource)
+texera-computing-unit-master       |  
+texera-computing-unit-master       | [2025-03-27 05:34:45,041] [INFO] [org.eclipse.jetty.server.Server] [main] - jetty-9.4.40.v20210413; built: 2021-04-13T20:42:42.668Z; git: b881a572662e1943a14ae12e7e1207989f218b74; jvm 11.0.26+4 
+texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - DefaultSessionIdManager workerName=node0 
+texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - No SessionScavenger set, using defaults 
+texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - node0 Scavenging every 600000ms 
+texera-computing-unit-master       | [2025-03-27 05:34:45,232] [WARN] [org.glassfish.jersey.internal.inject.Providers] [main] - A provider org.eclipse.jetty.server.session.SessionHandler registered in SERVER runtime does not implement any provider interfaces applicable in the SERVER runtime. Due to constraint configuration problems the provider org.eclipse.jetty.server.session.SessionHandler will be ignored.  
+texera-computing-unit-master       | [2025-03-27 05:34:45,286] [INFO] [io.dropwizard.jersey.DropwizardResourceConfig] [main] - The following paths were found for the configured resources:
+texera-computing-unit-master       | 
+texera-computing-unit-master       |     NONE
+texera-computing-unit-master       |  
+texera-computing-unit-master       | [2025-03-27 05:34:45,286] [INFO] [org.eclipse.jetty.server.handler.ContextHandler] [main] - Started i.d.j.MutableServletContextHandler@304cad3a{/,null,AVAILABLE} 
+texera-computing-unit-master       | [2025-03-27 05:34:45,295] [INFO] [org.eclipse.jetty.server.AbstractConnector] [main] - Started application@3b663112{HTTP/1.1,[http/1.1]}{0.0.0.0:8085} 
+texera-computing-unit-master       | [2025-03-27 05:34:45,295] [INFO] [org.eclipse.jetty.server.Server] [main] - Started @2546ms 
+texera-computing-unit-master       | [2025-03-27 05:34:47,164] [INFO] [org.jooq.Constants] [scala-execution-context-global-60] - 
+texera-computing-unit-master       |                                       
+...
+```
+This means that the Texera has been successfully launched.
 
 ### Access Texera
 
