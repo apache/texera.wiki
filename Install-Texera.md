@@ -120,14 +120,17 @@ Run the following command:
 
 
 ### Advanced settings:
-1. Enable Ingress Controller
+**Enable Ingress Controller**
+
 If your Kubernetes cluster does not already have NGINX Ingress installed, enable it by setting:
 
 ```yaml
 ingress-nginx:
   enabled: true
 ```
-2. Use a Custom Storage Class
+
+**Use a Custom Storage Class**
+
 If you're using a custom storage class, update these fields in values.yaml:
 
 ```yaml
@@ -135,7 +138,8 @@ postgresql.primary.persistence.storageClass: your-storage-class
 minio.persistence.storageClass: your-storage-class
 ```
 
-3. Configure HTTPS and Hostname
+**Configure HTTPS and Hostname**
+
 To expose Texera under a custom domain with HTTPS:
   1. Set `ingressPaths.hostname` to your domain name
   2. Either:
