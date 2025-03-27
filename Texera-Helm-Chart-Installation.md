@@ -183,10 +183,10 @@ This will:
 - Create a namespace named `texera-dev`
 - Deploy all Texera components under that namespace
 
-Please wait about **1 minute** for all pods to be ready. Once the deployment is complete, Texera should be accessible at:
+Please wait about **1-3 minutes** for all pods to be ready. Once the deployment is complete, Texera should be accessible at:
 
 ```
-http://localhost:30080
+http://<your-hostname-for-texera>
 ```
 
 > **Note**: If you're using a non-default kubeconfig file, append `--kubeconfig /path/to/your/kubeconfig` to the Helm command.
