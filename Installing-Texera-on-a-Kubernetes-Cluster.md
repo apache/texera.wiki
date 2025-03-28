@@ -9,8 +9,8 @@ Before configuring and deploying the Texera platform, ensure the following prere
 2. **Helm Installed**: Helm v3 or later must be installed on your system to deploy the chart.
 3. **Custom Hostnames**: Two valid hostnames should be available—one for the Texera services and another for MinIO access.
 4. **TLS Configuration**: You should either:
-   - Have a pre-created TLS secret (specified via `tlsSecretName`), or
-   - Use cert-manager with a valid Issuer (specified via `issuer`).
+   - Have a pre-created TLS secret, or
+   - Use [cert-manager](https://cert-manager.io/docs/tutorials/) with a valid Issuer.
 
 ---
 
