@@ -11,7 +11,6 @@ Texera provides a Docker Compose setup for launching all core services and depen
 ### Prerequisites
 
 Before starting, ensure you have the following:
-- **Resource Requirement**: at least 8GB of memory and 30GB of free disk space;
 - **Git** - Refer to https://git-scm.com/ for how to install Git;
 - **Running Docker Engine with Docker Compose support** - Refer to https://docs.docker.com/get-started/ for how to install and launch Docker;
 
