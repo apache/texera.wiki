@@ -1,14 +1,6 @@
-To install Texera, you may choose one of the two supported architectures depending on your needs:
-
-- **Single Node Deployment**: ideal for quickly starting Texera on a local machine or testing deployments serving a small number of users.
-
-- **Kubernetes-based Deployment**: recommended for production-level deployments at scale, supporting high availability serving a larger number of users. See [Helm Chart Installation](https://github.com/Texera/texera/wiki/Texera-Helm-Chart-Installation).
-
-## Single Node Deployment
-
 Texera provides a Docker Compose setup for launching all core services and dependencies on a single machine.
 
-### Prerequisites
+## Prerequisites
 
 Before starting, ensure you have the following:
 - **Git** - Refer to https://git-scm.com/ for how to install Git;
@@ -18,7 +10,7 @@ Before starting, ensure you have the following:
 
 - Make sure ports **8080** and **9000** are free (not used by other processes on your host);
 
-### Install Texera
+## Install Texera
 
 Open a Terminal and execute the following commands:
 
@@ -28,7 +20,7 @@ cd texera/deployment/single-node
 ```
 to clone the Texera repository and navigate to the `deployment/single-node` directory.
 
-### Launch Texera
+## Launch Texera
 
 Run the following command to start all services:
 
@@ -70,7 +62,7 @@ texera-computing-unit-master       |
 ```
 This means that the Texera has been successfully launched.
 
-### Access Texera
+## Access Texera
 
 Once all containers are up and running, open the following URL in your browser:
 
@@ -82,7 +74,7 @@ You should see the Texera web interface like the following:
 
 <img width="1708" alt="Screenshot 2025-03-25 at 10 08 08 PM" src="https://github.com/user-attachments/assets/08ae8192-14e6-493f-900e-49e7118ee49b" />
 
-### Terminate Texera
+## Terminate Texera
 
 To stop and remove the running containers:
 
@@ -98,7 +90,7 @@ docker compose down -v
 
 > ⚠️ Be cautious: removing volumes will permanently delete all stored data.
 
-### Advanced Settings
+## Advanced Settings
 
 You can customize Texera deployment settings by modifying the following files in the `deployment/single-node`:
 
