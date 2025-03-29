@@ -8,6 +8,64 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 
 </summary>
 
+### Setup the LakeFS+Minio locally
+
+Texera requires [LakeFS](https://lakefs.io/) and S3([Minio](https://min.io/docs/minio/kubernetes/upstream/index.html) is one of the implementations) as the dataset storage. Setting up these two storage services locally are required to make Texera's backend fully functioning. You may also refer to [this PR](https://github.com/Texera/texera/pull/3296) to see how we introduce them as the underlying storage and the architecture.
+
+Here are two ways of setting up LakeFS+Minio:
+
+#### 1. Use Docker (Highly recommended for local development)
+- Install [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) which contains both docker engine and docker compose. Make sure you launch the Docker after installing it.
+- Go to directory: `core/file-service/src/main/resources`
+- **Configure docker-compose.yml to mount the data to your local folder**, you can search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data can lose if containers are deleted
+- Execute ` docker compose up -d` at the directory
+
+#### 2. Use Binary (Recommended for production deployment, not recommended for local development)
+
+Refer to https://docs.lakefs.io/howto/deploy/ for how to deploy LakeFS, https://min.io/docs/minio/kubernetes/upstream/index.html for how to deploy Minio. Once you finish the deployment, you also need to configure the following items in the `core/workflow-core/src/main/resources/storage.conf`
+```
+    # Configurations of the LakeFS & S3 for dataset storage;
+    lakefs {
+        endpoint = "http://localhost:8000/api/v1"
+        endpoint = ${?STORAGE_LAKEFS_ENDPOINT}
+
+        auth {
+            api-secret = ""
+            api-secret = ${?STORAGE_LAKEFS_AUTH_API_SECRET}
+
+            username = ""
+            username = ${?STORAGE_LAKEFS_AUTH_USERNAME}
+
+            password = ""
+            password = ${?STORAGE_LAKEFS_AUTH_PASSWORD}
+        }
+
+        block-storage {
+            type = ""
+            type = ${?STORAGE_LAKEFS_BLOCK_STORAGE_TYPE}
+
+            bucket-name = ""
+            bucket-name = ${?STORAGE_LAKEFS_BLOCK_STORAGE_BUCKET_NAME}
+        }
+    }
+
+    s3 {
+        endpoint = ""
+        endpoint = ${?STORAGE_S3_ENDPOINT}
+
+        region = ""
+        region = ${?STORAGE_S3_REGION}
+
+        auth {
+            username = ""
+            username = ${?STORAGE_S3_AUTH_USERNAME}
+
+            password = ""
+            password = ${?STORAGE_S3_AUTH_PASSWORD}
+        }
+    }
+```
+
 ### Import the Core project into IntelliJ
 Before you import the project, you need to have "Scala", and "SBT Executor" plugins installed in Intellij.
 <img width="479" alt="Screenshot 2024-12-02 at 5 59 34 PM" src="https://github.com/user-attachments/assets/415f2130-e885-499e-8f16-44ea48942406">
@@ -21,7 +79,8 @@ Before you import the project, you need to have "Scala", and "SBT Executor" plug
 sbt clean protocGenerate
 ```
 This will generate proto-specified codes. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `core` project and couple of sub projects under `core`: 
-<img width="346" alt="Screenshot 2024-12-02 at 4 20 04 PM" src="https://github.com/user-attachments/assets/eef08c21-a56d-4053-9901-b73bf78c5236">
+
+<img width="435" alt="Screenshot 2025-03-29 at 10 45 55 AM" src="https://github.com/user-attachments/assets/d5195572-be0c-4416-ba29-c617a8d21d07" />
 
 
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted".
@@ -34,9 +93,10 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 
 
 ### Run the backend engine in IntelliJ
-The easiest way to run backend webservers is in IntelliJ. 
-Currently we have couple of webservers for different purposes:
+The easiest way to run backend services is in IntelliJ. 
+Currently we have couple of micro services for different purposes:
 - `TexeraWebApplication`: provide user login, community resources read & write, and loading of available operators metadata.
+- `FileService`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
 - `WorkflowCompilingService`: propagate the schema and check for static errors during the workflow constructing.
 - `ComputingUnitMaster`: manage workflow execution, and serve as the master node of the computing cluster.
 - `ComputingUnitWorker`: a worker node in the computing cluster. (It is not a web server)
@@ -63,7 +123,7 @@ For `ComputingUnitMaster`, the following prompt indicates that it is successfull
 
 
 ### Run the backend engine in the command line (optional)
-An alternative to run the backend engine is to run it in the command line. Navigate to `core` folder in terminal window, run `scripts/server.sh`, and then open a separate tab and run `scripts/worker.sh`.
+An alternative to run the backend engine is to run it in the command line. Navigate to `core` folder in terminal window, run `scripts/deploy-daemon.sh`, which launches all micro services as background processes; to terminate them, run `scripts/terminate-daemon.sh`.
 
 ### Testing the backend
 1. The test framework is `scalatest`, for the amber engine, tests are located under `core/amber/src/test`; for `WorkflowCompilingService`, tests are located under `core/workflow-compiling-service`. You can find unit tests and e2e tests.
