@@ -8,6 +8,19 @@ Please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/
 
 </summary>
 
+### Setup PostgreSQL locally
+
+Texera uses [PostgreSQL](https://www.postgresql.org/) to manage the user data and system metadata. To install and configure it, please follow the below instructions:
+
+1. Install Postgres@14+, if you are using Mac, do a simple `brew install postgres`.
+
+2. Install [Pgroonga](https://pgroonga.github.io/install/) for enabling full-text search, if you are using Mac, do a simple `brew install pgroonga`.
+
+3. Create `texera_db` in Postgres with `core/scripts/sql/texera_ddl.sql` to create the database for storing user data.
+
+4. Create `texera_iceberg_catalog` in Postgres with `core/scripts/sql/iceberg_postgres_catalog.sql` to create the database for storing Iceberg catalogs.
+
+
 ### Setup the LakeFS+Minio locally
 
 Texera requires [LakeFS](https://lakefs.io/) and S3([Minio](https://min.io/docs/minio/kubernetes/upstream/index.html) is one of the implementations) as the dataset storage. Setting up these two storage services locally are required to make Texera's backend fully functioning. You may also refer to [this PR](https://github.com/Texera/texera/pull/3296) to see how we introduce them as the underlying storage and the architecture.
