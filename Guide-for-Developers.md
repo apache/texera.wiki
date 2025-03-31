@@ -228,18 +228,16 @@ This command will fix the formatting of the frontend code.
 ## 4. User Dashboard (Optional)
 </summary>
 
-1. Install Postgres@14+, if you are using Mac, do a simple `brew install postgres`.
-2. Install [Pgroonga](https://pgroonga.github.io/install/) for enabling full-text search, if you are using Mac, do a simple `brew install pgroonga`.
-3. Create `texera_db` in Postgres with `core/scripts/sql/texera_ddl.sql`.
-4. Edit `core/gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
-5. Edit `core/amber/src/main/resources/application.conf`
+1. Make sure you have installed the PostgreSQL and  configured your local PostgreSQL instance with the `core/scripts/sql/texera_ddl.sql`
+2. Edit `core/gui/src/environments/environment.default.ts`, change `userSystemEnabled` to true.
+3. Edit `core/amber/src/main/resources/application.conf`
    1. Change `user-sys.enabled` to true.
-6. Edit `core/workflow-core/src/main/resources/storage-config.yaml`
+4. Edit `core/workflow-core/src/main/resources/storage.conf`
    1. Change `jdbc.url`, `jdbc.username` and `jdbc.password` to your Postgres user and password to access `texera_db` that you just created.
 
-7. Optional: Add `googleClientId` to the same file to enable google login.
+5. Optional: Add `googleClientId` to the same file to enable google login.
 
-8. Restart frontend and backend. You should see the homepage. You can register or login there.
+6. Restart frontend and backend. You should see the homepage. You can register or login there.
 
 </details>
 <details>
