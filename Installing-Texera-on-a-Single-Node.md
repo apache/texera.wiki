@@ -4,11 +4,7 @@ Texera provides a Docker Compose setup for launching all core services and depen
 
 Before starting, ensure you have the following:
 - **Git** - Refer to https://git-scm.com/ for how to install Git;
-- **A running docker engine with `docker compose` support** - Refer to https://docs.docker.com/get-started/ for how to install and launch Docker;
-
-   > For 1st-time Docker users, we recommend you to directly install and launch [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
-
-- Make sure ports **8080** and **9000** are free (not used by other processes on your host).
+- **A running docker engine that supports `docker compose`** - Refer to https://docs.docker.com/get-started/ for how to install and launch docker. For 1st-time Docker users, we recommend you to directly install and launch [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
 
 ## Install Texera
 
@@ -24,18 +20,11 @@ cd texera/deployment/single-node
 
 ## Launch Texera
 
-Run the following command to start all services:
+Run the following command to start Texera:
 
 ```bash
 docker compose up
 ```
-
-This command will pull the necessary Docker images from [Texera Docker Image Repository](https://hub.docker.com/u/texera) and launch the following containers:
-
-- Texera core services: community service, file service, workflow editing service, and execution service
-- Dependent services: PostgreSQL database, MinIO object storage, and lakeFS versioning service
-
-Docker will also create three named volumes — `postgres`, `minio`, and `workflow-result` — to persist system metadata and workflow input/output data. These volumes ensure your data is preserved across reboots and terminations.
 
 Once you see the following content showing in your terminal:
 ```
@@ -83,15 +72,24 @@ Then you should login successfully using the new account and see the following p
 
 <img width="1914" alt="Screenshot 2025-04-01 at 9 17 54 AM" src="https://github.com/user-attachments/assets/2642ac7c-78d2-462e-853b-1f795e95adcc" />
 
+## Stop Texera
 
+Press Control-C in the terminal or close the terminal to stop Texera.  You won't lose your data.
 
-## Terminate Texera
+## ADD INSTRUCTIONS ON HOW TO RESTART Texera
 
-To stop and remove the running containers:
+## Remove Texera
+
+Run the following command to uninstall Texera and delete data:
 
 ```bash
 docker compose down
 ```
+
+
+
+
+
 
 If you want to delete all persisted volumes (e.g., system metadata and saved files), run the below command instead:
 
