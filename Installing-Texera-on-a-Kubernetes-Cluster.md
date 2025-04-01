@@ -19,7 +19,6 @@ Before configuring and deploying the Texera platform, ensure the following prere
 ## Configuration Location
 All configuration options mentioned in this guide are defined in the `values.yaml` file located under the `deployment/k8s/texera-helmchart` directory.
 
-
 ## 1. Username and Password Configuration
 Credentials are used across different components such as PostgreSQL, MinIO, and LakeFS.
 
@@ -169,8 +168,30 @@ fileService:
 
 ---
 
+## 6. Custom Ports for testing environment
+By default, Texera services will occupy port `30080`, and Minio will occupy `31000`. If you want to change it, go to the corresponding sections in the `values.yaml`:
+```yaml
+minio:
+  service:
+    type: NodePort
+    nodePorts:
+      api: 31000 # change here
+```
+```yaml
+ingress-nginx:
+  controller:
+    replicaCount: 1
+    service:
+      type: NodePort
+      nodePorts:
+        http: 30080 # change here
+```
+
+---
+
 By configuring these five areas—**credentials**, **hostnames/TLS**, **resources**, **storage classes**, and **replica counts**—you can tailor the deployment to suit your environment while relying on sane defaults for all other settings.
 
+> If you are installing Texera in your local Kubernetes environment, you don't need to change any of the above configurations unless needed.
 
 ---
 
