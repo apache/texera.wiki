@@ -71,8 +71,16 @@ http://localhost:8080
 ```
 
 You should see the Texera web interface like the following:
+<img width="1915" alt="Screenshot 2025-04-01 at 9 16 56 AM" src="https://github.com/user-attachments/assets/83981954-0b40-4412-83f5-6299aca00dfe" />
 
-<img width="1708" alt="Screenshot 2025-03-25 at 10 08 08 PM" src="https://github.com/user-attachments/assets/08ae8192-14e6-493f-900e-49e7118ee49b" />
+Click on the **`About`**, the last item on the left navigation bar; and then click on `Sign Up`; then input any username and password to create your first account.
+<img width="1899" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/dfd28db9-b4ec-4a33-aa0d-1d8cf9a77f2b" />
+
+Then you should login successfully using the new account and see the following page:
+
+<img width="1914" alt="Screenshot 2025-04-01 at 9 17 54 AM" src="https://github.com/user-attachments/assets/2642ac7c-78d2-462e-853b-1f795e95adcc" />
+
+
 
 ## Terminate Texera
 
