@@ -12,10 +12,13 @@ Before starting, ensure you have the following:
 
 ## Install Texera
 
-Open a terminal and execute the following commands to clone the Texera repository and navigate to a folder:
+Open a terminal and execute the following commands to clone the Texera repository:
 
 ```bash
 git clone https://github.com/Texera/texera.git
+```
+and navigate to a folder `deployment/single-node` under the `texera` repository:
+```bash
 cd texera/deployment/single-node
 ```
 
