@@ -164,7 +164,6 @@ corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd core/gui
 
 You need to install Angular CLI to build and run the new GUI. 
 ```
-yarn global add @angular/cli
 yarn install
 ```
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
