@@ -2,21 +2,43 @@ Texera provides a Docker Compose setup for launching all core services and depen
 
 ## Prerequisites
 
-Before starting, ensure you have the following:
-- **Git** - Refer to https://git-scm.com/ for how to install Git;
-- **A running docker engine that supports `docker compose`** - Refer to https://docs.docker.com/get-started/ for how to install and launch docker. For 1st-time Docker users, we recommend you to directly install and launch [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
+Before starting, make sure your computer meets the minimum hardware requirement:
+- 2 CPU cores
+- 4GB of memory
+- 20GB of free disk space
 
-## Install Texera
+For better performance, we recommend:
+- 8 CPU cores
+- 16GB of memory
+- 50GB of free disk space
 
-Open a terminal and execute the following commands to clone the Texera repository:
+You also need to install and launch Docker Desktop on your computer. Choose the right installation link for your computer:
 
+| Operating System | Installation Link |
+|-----------------|-------------------|
+| macOS | [Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/) |
+| Windows | [Docker Desktop for Windows](https://docs.docker.com/desktop/install/windows-install/) |
+| Linux | [Docker Desktop for Linux](https://docs.docker.com/desktop/install/linux-install/) |
+
+After installing Docker Desktop, verify that Docker and Docker Compose are available by executing the below commands from the command line:
 ```bash
-git clone https://github.com/Texera/texera.git
+docker --version
+docker compose version
 ```
-and navigate to a folder `deployment/single-node` under the `texera` repository:
-```bash
-cd texera/deployment/single-node
+You should see outputs like the following:
 ```
+$ docker --version
+Docker version 27.5.1, build 9f9e405
+$ docker compose version
+Docker Compose version v2.23.0-desktop.1
+```
+
+
+## Installation
+
+1. Download the latest release tarball from the releases page
+2. Extract the tarball to your desired location
+3. Navigate to the `deployment/single-node` directory
 
 ## Launch Texera
 
@@ -26,95 +48,63 @@ Run the following command to start Texera:
 docker compose up
 ```
 
-Once you see the following content showing in your terminal:
-```
-...
-texera-computing-unit-master       | [2025-03-27 05:34:44,977] [INFO] [io.dropwizard.server.ServerFactory] [main] - Starting ComputingUnitMaster 
-texera-computing-unit-master       | [2025-03-27 05:34:45,017] [INFO] [org.eclipse.jetty.setuid.SetUIDListener] [main] - Opened application@3b663112{HTTP/1.1,[http/1.1]}{0.0.0.0:8085} 
-texera-computing-unit-master       | [2025-03-27 05:34:45,040] [INFO] [io.dropwizard.websockets.WebsocketBundle] [main] - Registering websocket endpoints: 
-texera-computing-unit-master       | 
-texera-computing-unit-master       |     WS      /wsapi/workflow-websocket (edu.uci.ics.texera.web.resource.WorkflowWebsocketResource)
-texera-computing-unit-master       |  
-texera-computing-unit-master       | [2025-03-27 05:34:45,041] [INFO] [org.eclipse.jetty.server.Server] [main] - jetty-9.4.40.v20210413; built: 2021-04-13T20:42:42.668Z; git: b881a572662e1943a14ae12e7e1207989f218b74; jvm 11.0.26+4 
-texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - DefaultSessionIdManager workerName=node0 
-texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - No SessionScavenger set, using defaults 
-texera-computing-unit-master       | [2025-03-27 05:34:45,049] [INFO] [org.eclipse.jetty.server.session] [main] - node0 Scavenging every 600000ms 
-texera-computing-unit-master       | [2025-03-27 05:34:45,232] [WARN] [org.glassfish.jersey.internal.inject.Providers] [main] - A provider org.eclipse.jetty.server.session.SessionHandler registered in SERVER runtime does not implement any provider interfaces applicable in the SERVER runtime. Due to constraint configuration problems the provider org.eclipse.jetty.server.session.SessionHandler will be ignored.  
-texera-computing-unit-master       | [2025-03-27 05:34:45,286] [INFO] [io.dropwizard.jersey.DropwizardResourceConfig] [main] - The following paths were found for the configured resources:
-texera-computing-unit-master       | 
-texera-computing-unit-master       |     NONE
-texera-computing-unit-master       |  
-texera-computing-unit-master       | [2025-03-27 05:34:45,286] [INFO] [org.eclipse.jetty.server.handler.ContextHandler] [main] - Started i.d.j.MutableServletContextHandler@304cad3a{/,null,AVAILABLE} 
-texera-computing-unit-master       | [2025-03-27 05:34:45,295] [INFO] [org.eclipse.jetty.server.AbstractConnector] [main] - Started application@3b663112{HTTP/1.1,[http/1.1]}{0.0.0.0:8085} 
-texera-computing-unit-master       | [2025-03-27 05:34:45,295] [INFO] [org.eclipse.jetty.server.Server] [main] - Started @2546ms 
-texera-computing-unit-master       | [2025-03-27 05:34:47,164] [INFO] [org.jooq.Constants] [scala-execution-context-global-60] - 
-texera-computing-unit-master       |                                       
-...
-```
-This means that the Texera has been successfully launched.
+The system is ready when you see all services running in the terminal.
 
 ## Access Texera
 
-Once all containers are up and running, open the following URL in your browser:
-
+Open your browser and navigate to:
 ```
 http://localhost:8080
 ```
 
-You should see the Texera web interface like the following:
-<img width="1915" alt="Screenshot 2025-04-01 at 9 16 56 AM" src="https://github.com/user-attachments/assets/83981954-0b40-4412-83f5-6299aca00dfe" />
+To create your first account:
+1. Click "About" in the left navigation bar
+2. Click "Sign Up"
+3. Enter your desired username and password
 
-Click on the **`About`**, the last item on the left navigation bar; and then click on `Sign Up`; then input any username and password to create your first account.
-![texera-single-node-instruction](https://github.com/user-attachments/assets/a3a6d3d2-be47-4b99-8f36-511686ac6540)
+## Stop, Restart & Uninstall Texera
 
+### Stop
+Press `Ctrl+C` in the terminal or close the terminal window. Your data will be preserved.
 
-Then you should login successfully using the new account and see the following page:
+### Restart
+Run `docker compose up` in the `deployment/single-node` directory.
 
-<img width="1914" alt="Screenshot 2025-04-01 at 9 17 54 AM" src="https://github.com/user-attachments/assets/2642ac7c-78d2-462e-853b-1f795e95adcc" />
-
-## Stop Texera
-
-Press Control-C in the terminal or close the terminal to stop Texera.  You won't lose your data.
-
-## ADD INSTRUCTIONS ON HOW TO RESTART Texera
-
-## Remove Texera
-
-Run the following command to uninstall Texera and delete data:
-
-```bash
-docker compose down
-```
-
-
-
-
-
-
-If you want to delete all persisted volumes (e.g., system metadata and saved files), run the below command instead:
-
+### Uninstall
+To remove Texera and all data:
 ```bash
 docker compose down -v
 ```
-
-> ⚠️ Be cautious: removing volumes will permanently delete all stored data.
+> ⚠️ Warning: This will permanently delete all stored data.
 
 ## Advanced Settings
 
-You can customize Texera deployment settings by modifying the following files in the `deployment/single-node`:
+### Use R in Texera
+To enable support:
+1. Open `docker-compose.yml`
+2. Find the `computing-unit-master` service section
+3. Change the image line from:
+   ```yaml
+   image: texera/computing-unit-master:single-node
+   ```
+   to:
+   ```yaml
+   image: texera/computing-unit-master:single-node-R
+   ```
 
-- **`docker-compose.yml`** - This file contains the service specification and data persistency control. You can modify this file to adjust service port mapping and volume mounting. For example, if you want to mount the postgres data to a directory you specified, go search for `volumes` section at the end of the file and add the following configuration:
-```yaml
-volumes:
-  postgres_data:
-    driver: local
-    driver_opts:
-      type: none
-      o: bind
-      device: /absolute/path/to/your/local/folder
-```
+### Run Texera on different ports
+By default, Texera uses:
+- Port 8080 for web interface
+- Port 9000 for backend services
 
-- **`.env`** – This file contains environment variables such as database credentials and execution engine setting.
-
-- **`nginx.conf`** – NGINX is used as a reverse proxy to route requests to different Texera services. You can modify this file to adjust routing rules, add HTTPS support, or customize proxy settings.
-
+To change these ports:
+1. Open `docker-compose.yml`
+2. For web interface port (8080):
+   - Find the `nginx` service section
+   - Change the port mapping from `"8080:80"` to your desired port, e.g., `"8081:80"`
+3. For backend port (9000):
+   - Find the `backend` service section
+   - Change the port mapping from `"9000:9000"` to your desired port, e.g., `"9001:9000"`
+4. If you changed the web interface port, also update `nginx.conf`:
+   - Find the `listen` directive
+   - Change `listen 80;` to `listen 8081;` (or your chosen port)
