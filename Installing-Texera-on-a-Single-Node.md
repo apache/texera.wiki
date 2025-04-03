@@ -1,8 +1,8 @@
-This document will guide you through setting up and running Texera on a single machine using Docker Compose.
+This document describes how to set up and running Texera on a single machine using "Docker Compose".
 
 ## Prerequisites
 
-Before starting, make sure your computer meets the following hardware requirements:
+Before starting, make sure your computer meets the following requirements:
 
 | Resource Type | Minimum | Recommended |
 |-------------|---------|-------------|
@@ -18,7 +18,7 @@ You also need to install and launch Docker Desktop on your computer. Choose the 
 | Windows | [Docker Desktop for Windows](https://docs.docker.com/desktop/install/windows-install/) |
 | Linux | [Docker Desktop for Linux](https://docs.docker.com/desktop/install/linux-install/) |
 
-After installing Docker Desktop, verify that Docker and Docker Compose are available by executing the below commands from the command line:
+After installing Docker Desktop, verify that Docker and Docker Compose are available by running the following commands from the command line:
 ```bash
 docker --version
 docker compose version
@@ -48,7 +48,7 @@ Run the following command to start Texera:
 docker compose up
 ```
 
-The system is ready when you see the following content showing in the terminal:
+The system is ready when you see the following content in the terminal:
 ```
 ...
 texera-example-data-loader         | [INFO] Workflow upload process completed!
