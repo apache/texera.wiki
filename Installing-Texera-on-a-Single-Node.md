@@ -48,7 +48,13 @@ Run the following command to start Texera:
 docker compose up
 ```
 
-The system is ready when you see all services running in the terminal.
+The system is ready when you see the following content showing in the terminal:
+```
+...
+texera-example-data-loader         | [INFO] Workflow upload process completed!
+texera-example-data-loader         | Texera Example Data has been loaded successfully!
+...
+```
 
 ## Access Texera
 
