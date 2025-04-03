@@ -1,16 +1,14 @@
-Texera provides a Docker Compose setup for launching all core services and dependencies on a single machine.
+This document will guide you through setting up and running Texera on a single machine using Docker Compose.
 
 ## Prerequisites
 
-Before starting, make sure your computer meets the minimum hardware requirement:
-- 2 CPU cores
-- 4GB of memory
-- 20GB of free disk space
+Before starting, make sure your computer meets the following hardware requirements:
 
-For better performance, we recommend:
-- 8 CPU cores
-- 16GB of memory
-- 50GB of free disk space
+| Resource Type | Minimum | Recommended |
+|-------------|---------|-------------|
+| CPU Cores   | 2       | 8          |
+| Memory      | 4GB     | 16GB       |
+| Disk Space  | 20GB    | 50GB       |
 
 You also need to install and launch Docker Desktop on your computer. Choose the right installation link for your computer:
 
@@ -36,9 +34,11 @@ Docker Compose version v2.23.0-desktop.1
 
 ## Installation
 
-1. Download the latest release tarball from the releases page
-2. Extract the tarball to your desired location
-3. Navigate to the `deployment/single-node` directory
+1. Download and extract the tarball(TODO: Provide the link to the github release)
+2. Navigate to the extracted directory `texera-single-node-release-1-0-0` via the command line:
+```
+cd texera-single-node-release-1-0-0
+```
 
 ## Launch Texera
 
@@ -52,7 +52,7 @@ The system is ready when you see the following content showing in the terminal:
 ```
 ...
 texera-example-data-loader         | [INFO] Workflow upload process completed!
-texera-example-data-loader         | Texera Example Data has been loaded successfully!
+texera-example-data-loader         | Texera Service is ready now!
 ...
 ```
 
@@ -63,10 +63,7 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-To create your first account:
-1. Click "About" in the left navigation bar
-2. Click "Sign Up"
-3. Enter your desired username and password
+An account `texera` with password `texera` is setup for you. You can click on `Sign In` to login, and you should see the following page: (TODO, add the page)
 
 ## Stop, Restart & Uninstall Texera
 
@@ -74,7 +71,7 @@ To create your first account:
 Press `Ctrl+C` in the terminal or close the terminal window. Your data will be preserved.
 
 ### Restart
-Run `docker compose up` in the `deployment/single-node` directory.
+Same as the way you [launch Texera](#launch-texera).
 
 ### Uninstall
 To remove Texera and all data:
@@ -85,18 +82,11 @@ docker compose down -v
 
 ## Advanced Settings
 
-### Use R in Texera
-To enable support:
+### Enable R Support
+To enable R support for workflow execution:
 1. Open `docker-compose.yml`
 2. Find the `computing-unit-master` service section
-3. Change the image line from:
-   ```yaml
-   image: texera/computing-unit-master:single-node
-   ```
-   to:
-   ```yaml
-   image: texera/computing-unit-master:single-node-R
-   ```
+3. Change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
 
 ### Run Texera on different ports
 By default, Texera uses:
@@ -114,3 +104,26 @@ To change these ports:
 4. If you changed the web interface port, also update `nginx.conf`:
    - Find the `listen` directive
    - Change `listen 80;` to `listen 8081;` (or your chosen port)
+
+### Map Volumes to Local Directories
+By default, Docker manages volumes automatically in its own storage location. To map volumes to specific local directories:
+1. Open `docker-compose.yml`
+2. Find the `volumes` section at the bottom
+3. For each volume you want to map, add the following configuration:
+   ```yaml
+   volume_name:
+     driver: local
+     driver_opts:
+       type: none
+       o: bind
+       device: /path/to/your/local/directory
+   ```
+   For example, to map the workflow result data:
+   ```yaml
+   workflow_result_data:
+     driver: local
+     driver_opts:
+       type: none
+       o: bind
+       device: /path/to/your/workflow_results
+   ```
