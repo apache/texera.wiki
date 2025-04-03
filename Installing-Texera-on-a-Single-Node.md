@@ -80,41 +80,40 @@ Press `Ctrl+C` in the terminal or close the terminal window. Your data will be p
 Same as the way you [launch Texera](#launch-texera).
 
 ### Uninstall
-To remove Texera and all data:
+To remove Texera and all its data, run the following command:
 ```bash
 docker compose down -v
 ```
-> ⚠️ Warning: This will permanently delete all stored data.
+> ⚠️ Warning: This will permanently delete all the data used by Texera.
 
 ## Advanced Settings
 
-### Enable R Support
-To enable R support for workflow execution:
-1. Open `docker-compose.yml`
-2. Find the `computing-unit-master` service section
-3. Change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
+### Enable Support of the R Programming Language
+To support R UDF operators, do the following:
+1. Stop Texera 
+2. In the installation folder, edit the file `docker-compose.yml` 
+3. Find the `computing-unit-master` service section
+4. Change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
+5. Lauch Texera again.  Notice that it will pull a large Docker image for R of ~3 GB.
 
-### Run Texera on different ports
+### Run Texera on other ports
 By default, Texera uses:
-- Port 8080 for web interface
-- Port 9000 for backend services
+- Port 8080 for its web interface
+- Port 9000 for its MinIO service
 
 To change these ports:
 1. Open `docker-compose.yml`
 2. For web interface port (8080):
    - Find the `nginx` service section
-   - Change the port mapping from `"8080:80"` to your desired port, e.g., `"8081:80"`
-3. For backend port (9000):
-   - Find the `backend` service section
-   - Change the port mapping from `"9000:9000"` to your desired port, e.g., `"9001:9000"`
-4. If you changed the web interface port, also update `nginx.conf`:
-   - Find the `listen` directive
-   - Change `listen 80;` to `listen 8081;` (or your chosen port)
+   - Change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`
+3. For the MinIO port (9000):
+   - Find the `minio` service section
+   - Change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`
 
 ### Map Volumes to Local Directories
-By default, Docker manages volumes automatically in its own storage location. To map volumes to specific local directories:
+By default, Docker manages its volume locations. To change them to your own directories:
 1. Open `docker-compose.yml`
-2. Find the `volumes` section at the bottom
+2. Find the `volumes` section under COMMENTS
 3. For each volume you want to map, add the following configuration:
    ```yaml
    volume_name:
