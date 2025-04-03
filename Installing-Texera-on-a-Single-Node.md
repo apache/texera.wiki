@@ -1,4 +1,4 @@
-This document describes how to set up and running Texera on a single machine using "Docker Compose".
+This document describes how to set up and run Texera on a single machine using "Docker Compose".
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ After installing Docker Desktop, verify that Docker and Docker Compose are avail
 docker --version
 docker compose version
 ```
-You should see outputs like the following:
+You should see outputs like the following (your versions may be different):
 ```
 $ docker --version
 Docker version 27.5.1, build 9f9e405
@@ -32,15 +32,16 @@ Docker Compose version v2.23.0-desktop.1
 ```
 
 
-## Installation
+## Download Texera Installer (a few kilobytes)
 
-1. Download [texera-single-node-release](https://drive.google.com/file/d/1zZDYoQu9Kis6ecYh2l9aI4zwK5V8FrF_/view?usp=sharing) and extract it
-2. Navigate to the extracted directory via the command line:
+Download [texera-single-node-release](https://drive.google.com/file/d/1zZDYoQu9Kis6ecYh2l9aI4zwK5V8FrF_/view?usp=sharing) and extract it.
+
+## Launch Texera
+
+Go to the extracted directory using the following command:
 ```
 cd texera-single-node-release-1-0-0
 ```
-
-## Launch Texera
 
 Run the following command to start Texera:
 
@@ -63,14 +64,14 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-An account `texera` with password `texera` is setup and pre-filled for you. You can click on `Sign In` to login, 
+An account `texera` with password `texera` is setup and pre-filled for you. You can click on the `Sign In` button to login, 
 <img width="1715" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/d853f94e-7245-4fd5-aca1-eb9424976f09" />
 
 and you should see the following page: 
 <img width="1707" alt="Screenshot 2025-04-02 at 11 59 37 PM" src="https://github.com/user-attachments/assets/75583155-dd94-4596-8f09-38c9905da33b" />
 
 
-## Stop, Restart & Uninstall Texera
+## Stop, Restart, and Uninstall Texera
 
 ### Stop
 Press `Ctrl+C` in the terminal or close the terminal window. Your data will be preserved.
