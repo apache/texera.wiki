@@ -34,7 +34,7 @@ Docker Compose version v2.23.0-desktop.1
 
 ## Installation
 
-1. Download [texera-single-node-release](https://drive.google.com/file/d/1NQlrPJHtHLJxav26ZwX6ljEQrMpAgbjB/view?usp=drive_link) and extract it
+1. Download [texera-single-node-release](https://drive.google.com/file/d/1zZDYoQu9Kis6ecYh2l9aI4zwK5V8FrF_/view?usp=sharing) and extract it
 2. Navigate to the extracted directory via the command line:
 ```
 cd texera-single-node-release-1-0-0
