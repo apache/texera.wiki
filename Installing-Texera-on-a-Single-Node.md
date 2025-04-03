@@ -63,7 +63,12 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-An account `texera` with password `texera` is setup for you. You can click on `Sign In` to login, and you should see the following page: (TODO, add the page)
+An account `texera` with password `texera` is setup and pre-filled for you. You can click on `Sign In` to login, 
+<img width="1715" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/d853f94e-7245-4fd5-aca1-eb9424976f09" />
+
+and you should see the following page: 
+<img width="1707" alt="Screenshot 2025-04-02 at 11 59 37 PM" src="https://github.com/user-attachments/assets/75583155-dd94-4596-8f09-38c9905da33b" />
+
 
 ## Stop, Restart & Uninstall Texera
 
