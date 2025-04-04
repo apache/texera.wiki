@@ -86,19 +86,18 @@ and you should see the following page:
 ### Stop
 Press `Ctrl+C` in the terminal. 
 
-If you closed the terminal already, you can stop Texera by opening a new terminal and going to the extracted installation folder to run `docker compose stop`:
+If you already closed the terminal, you can go to the installation folder and run:
 ```bash
-cd texera-single-node-release-1-0-0
 docker compose stop
 ```
+to stop Texera.
 
 ### Restart
 Same as the way you [launch Texera](#launch-texera).
 
 ### Uninstall
-To remove Texera and all its data, go to extracted installation folder and run the following command:
+To remove Texera and all its data, go to installation folder and run:
 ```bash
-cd texera-single-node-release-1-0-0
 docker compose down -v
 ```
 > ⚠️ Warning: This will permanently delete all the data used by Texera.
