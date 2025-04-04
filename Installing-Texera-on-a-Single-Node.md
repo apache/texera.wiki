@@ -52,12 +52,19 @@ docker compose up
 The system is ready when you see the following content in the terminal:
 ```
 ...
-texera-example-data-loader         | [INFO] Workflow upload process completed!
-texera-example-data-loader         | Texera Service is ready now!
-...
+texera-access-message              | ===============================================
+texera-access-message              | Texera is ready!
+texera-access-message              | ===============================================
+texera-access-message              | 
+texera-access-message              | To access Texera, open your browser and navigate to:
+texera-access-message              |     http://localhost:8080
+texera-access-message              | 
+texera-access-message              | The following account has been created for you:
+texera-access-message              |     Username: texera
+texera-access-message              |     Password: texera
+texera-access-message              | 
+texera-access-message              | ===============================================
 ```
-
-## Access Texera
 
 Open your browser and navigate to:
 ```
