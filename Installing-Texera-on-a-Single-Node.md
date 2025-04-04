@@ -77,7 +77,7 @@ An account `texera` with password `texera` is setup and pre-filled for you. You 
 
 and you should see the following page:
 
-<img width="1707" alt="Screenshot 2025-04-02 at 11 59 37 PM" src="https://github.com/user-attachments/assets/75583155-dd94-4596-8f09-38c9905da33b" />
+<img width="1707" alt="Screenshot 2025-04-04 at 11 22 39 AM" src="https://github.com/user-attachments/assets/9e9753d4-0f59-4340-962d-5f1828b2dff3" />
 
 > Note: Texera does NOT support R operators by default. To enable R support, refer to the [Advanced Settings](#advanced-settings) section.
 
