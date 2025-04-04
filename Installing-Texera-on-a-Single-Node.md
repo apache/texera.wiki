@@ -23,7 +23,7 @@ After installing Docker Desktop, verify that Docker and Docker Compose are avail
 docker --version
 docker compose version
 ```
-You should see outputs like the following (your versions may be different):
+You should see output messages like the following (your versions may be different):
 ```
 $ docker --version
 Docker version 27.5.1, build 9f9e405
@@ -49,7 +49,7 @@ Run the following command to start Texera:
 docker compose up
 ```
 
-The system is ready when you see the following content in the terminal:
+The system is ready when you see the following messages:
 ```
 ...
 texera-access-message              | ===============================================
@@ -71,11 +71,11 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-An account `texera` with password `texera` is setup and pre-filled for you. You can click on the `Sign In` button to login, 
+An account `texera` with password `texera` is already setup and pre-filled for you. You can click on the `Sign In` button to login: 
 
 <img width="1715" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/d853f94e-7245-4fd5-aca1-eb9424976f09" />
 
-and you should see the following page:
+You should see the following page:
 
 <img width="1707" alt="Screenshot 2025-04-04 at 11 22 39 AM" src="https://github.com/user-attachments/assets/9e9753d4-0f59-4340-962d-5f1828b2dff3" />
 
@@ -84,7 +84,7 @@ and you should see the following page:
 ## Stop, Restart, and Uninstall Texera
 
 ### Stop
-Press `Ctrl+C` in the terminal. 
+Press `Ctrl+C` in the terminal to stop Texera. 
 
 If you already closed the terminal, you can go to the installation folder and run:
 ```bash
@@ -96,7 +96,7 @@ to stop Texera.
 Same as the way you [launch Texera](#launch-texera).
 
 ### Uninstall
-To remove Texera and all its data, go to installation folder and run:
+To remove Texera and all its data, go to the installation folder and run:
 ```bash
 docker compose down -v
 ```
@@ -106,11 +106,10 @@ docker compose down -v
 
 Before making any of the changes below, please [stop Texera](#stop) first. Once you finish the changes, [restart Texera](#restart) to apply them.
 
-All settings are changing the `docker-compose.yml` file in the installation folder.
+All changes are to the `docker-compose.yml` file in the installation folder.
 
 ### Enable Support of the R Programming Language
-To support R UDF operators:
-- Find `computing-unit-master` section and change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
+To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`.
 
 ### Run Texera on other ports
 By default, Texera uses:
@@ -118,15 +117,15 @@ By default, Texera uses:
 - Port 9000 for its MinIO storage service
 
 To change these ports:
-- For Texera port (8080): 
+- For the web service port (8080): 
   - Find the `nginx` service section and change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`.
-  - Find the `texera-access-message` service section and change the port in `${TEXERA_HOST}:8080` to be your desired port, e.g. `${TEXERA_HOST}:8081`
-- For MinIO port (9000): 
+  - Find the `texera-access-message` service section and change the port in `${TEXERA_HOST}:8080` to your desired port, e.g. `${TEXERA_HOST}:8081`
+- For the MinIO port (9000): 
   - Find the `minio` service section and change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`.
-  - Find the `lakefs` service section and update the port number of the `LAKEFS_BLOCKSTORE_S3_PRE_SIGNED_ENDPOINT`.
+  - Find the `lakefs` service section and update the port number of the `LAKEFS_BLOCKSTORE_S3_PRE_SIGNED_ENDPOINT` from `9000` to your desired port, e.g., `9001`.
 
-### Save Texera data to certain locations
-By default, Docker manages Texera's data locations. To change them to your specified locations:
+### Change the locations of Texera data
+By default, Docker manages Texera's data locations. To change them to your own locations:
 - Find the `persistent volumes` section. For each data volume you want to specify, add the following configuration:
    ```yaml
    volume_name:
@@ -136,12 +135,13 @@ By default, Docker manages Texera's data locations. To change them to your speci
        o: bind
        device: /path/to/your/local/folder
    ```
-   For example, to specify a certain folder to store `workflow_result_data`, add the following:
+   For example, to change the folder of storing `workflow_result_data` to `/Users/johndoe/texera/data`, add the following:
+
    ```yaml
    workflow_result_data:
      driver: local
      driver_opts:
        type: none
        o: bind
-       device: /path/to/your/local/folder
+       device: /Users/johndoe/texera/data
    ```
