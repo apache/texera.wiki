@@ -79,7 +79,7 @@ and you should see the following page:
 
 <img width="1707" alt="Screenshot 2025-04-02 at 11 59 37 PM" src="https://github.com/user-attachments/assets/75583155-dd94-4596-8f09-38c9905da33b" />
 
-> By default, Texera doesn't support R operators. To enable R support, refer to the [Advanced Settings](#advanced-settings) section.
+> Note: Texera does NOT support R operators by default. To enable R support, refer to the [Advanced Settings](#advanced-settings) section.
 
 ## Stop, Restart, and Uninstall Texera
 
