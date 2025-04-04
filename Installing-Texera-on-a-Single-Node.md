@@ -121,6 +121,7 @@ By default, Texera uses:
 To change these ports:
 - For Texera port (8080): 
   - Find the `nginx` service section and change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`.
+  - Find the `texera-access-message` service section and change the port in `${TEXERA_HOST}:8080` to be your desired port, e.g. `${TEXERA_HOST}:8081`
 - For MinIO port (9000): 
   - Find the `minio` service section and change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`.
   - Find the `lakefs` service section and update the port number of the `LAKEFS_BLOCKSTORE_S3_PRE_SIGNED_ENDPOINT`.
