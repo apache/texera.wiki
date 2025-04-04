@@ -72,70 +72,75 @@ http://localhost:8080
 ```
 
 An account `texera` with password `texera` is setup and pre-filled for you. You can click on the `Sign In` button to login, 
+
 <img width="1715" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/d853f94e-7245-4fd5-aca1-eb9424976f09" />
 
-and you should see the following page: 
+and you should see the following page:
+
 <img width="1707" alt="Screenshot 2025-04-02 at 11 59 37 PM" src="https://github.com/user-attachments/assets/75583155-dd94-4596-8f09-38c9905da33b" />
 
 
 ## Stop, Restart, and Uninstall Texera
 
 ### Stop
-Press `Ctrl+C` in the terminal or close the terminal window. Your data will be preserved.
+Press `Ctrl+C` in the terminal. 
+
+If you closed the terminal already, you can stop Texera by opening a new terminal and going to the extracted installation folder to run `docker compose stop`:
+```bash
+cd texera-single-node-release-1-0-0
+docker compose stop
+```
 
 ### Restart
 Same as the way you [launch Texera](#launch-texera).
 
 ### Uninstall
-To remove Texera and all its data, run the following command:
+To remove Texera and all its data, go to extracted installation folder and run the following command:
 ```bash
+cd texera-single-node-release-1-0-0
 docker compose down -v
 ```
 > ⚠️ Warning: This will permanently delete all the data used by Texera.
 
 ## Advanced Settings
 
+Before making any of the changes below, please [stop Texera](#stop) first. Once you finish the changes, [restart Texera](#restart) to apply them.
+
+All settings are changing the `docker-compose.yml` file in the installation folder.
+
 ### Enable Support of the R Programming Language
-To support R UDF operators, do the following:
-1. Stop Texera 
-2. In the installation folder, edit the file `docker-compose.yml` 
-3. Find the `computing-unit-master` service section
-4. Change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
-5. Lauch Texera again.  Notice that it will pull a large Docker image for R of ~3 GB.
+To support R UDF operators:
+- Find `computing-unit-master` section and change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`
 
 ### Run Texera on other ports
 By default, Texera uses:
-- Port 8080 for its web interface
-- Port 9000 for its MinIO service
+- Port 8080 for its web service
+- Port 9000 for its MinIO storage service
 
 To change these ports:
-1. Open `docker-compose.yml`
-2. For web interface port (8080):
-   - Find the `nginx` service section
-   - Change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`
-3. For the MinIO port (9000):
-   - Find the `minio` service section
-   - Change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`
+- For Texera port (8080): 
+  - Find the `nginx` service section and change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`.
+- For MinIO port (9000): 
+  - Find the `minio` service section and change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`.
+  - Find the `lakefs` service section and update the port number of the `LAKEFS_BLOCKSTORE_S3_PRE_SIGNED_ENDPOINT`.
 
-### Map Volumes to Local Directories
-By default, Docker manages its volume locations. To change them to your own directories:
-1. Open `docker-compose.yml`
-2. Find the `volumes` section under COMMENTS
-3. For each volume you want to map, add the following configuration:
+### Save Texera data to certain locations
+By default, Docker manages Texera's data locations. To change them to your specified locations:
+- Find the `persistent volumes` section. For each data volume you want to specify, add the following configuration:
    ```yaml
    volume_name:
      driver: local
      driver_opts:
        type: none
        o: bind
-       device: /path/to/your/local/directory
+       device: /path/to/your/local/folder
    ```
-   For example, to map the workflow result data:
+   For example, to specify a certain folder to store `workflow_result_data`, add the following:
    ```yaml
    workflow_result_data:
      driver: local
      driver_opts:
        type: none
        o: bind
-       device: /path/to/your/workflow_results
+       device: /path/to/your/local/folder
    ```
