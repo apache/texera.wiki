@@ -73,7 +73,8 @@ http://localhost:8080
 
 An account `texera` with password `texera` is already setup and pre-filled for you. You can click on the `Sign In` button to login: 
 
-<img width="1715" alt="texera-single-node-instruction" src="https://github.com/user-attachments/assets/d853f94e-7245-4fd5-aca1-eb9424976f09" />
+<img width="1862" alt="Screenshot 2025-04-07 at 11 03 15 AM" src="https://github.com/user-attachments/assets/647c90c5-9f3f-4b77-a8fc-25a61e099bb5" />
+
 
 You should see the following page:
 
