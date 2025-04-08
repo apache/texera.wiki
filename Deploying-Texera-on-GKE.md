@@ -6,7 +6,10 @@
 - Your cluster should be able to allocate at least 8 vCPUs, 20 GB of memory and 100 GB disk.
 
 ---
-## 0. Create an autopilot GKE cluster(if you did not already have a cluster)
+## 0. Create an Autopilot GKE cluster
+
+> 💡 Note: If you already have a GKE cluster and wish to use it for deploying Texera, you can skip this step and proceed directly to Step 1.
+
 Navigate to GCP console -> Kubernetes Engine -> Cluster. Click on the `create` button.
 
 <img width="2318" alt="step0 1" src="https://github.com/user-attachments/assets/081720e9-96a2-41cc-bd4c-49363099d3bb" />
