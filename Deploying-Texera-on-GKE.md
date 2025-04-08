@@ -97,7 +97,7 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 
 ## 4. Modify `values.yaml` in `texera-helmchart/`
 
-Open the file and make the following changes:
+In the current directory, open `texera-helmchart/values.yaml` in your preferred editor and apply the following changes:
 
 ### Find and replace the default storage class
 
