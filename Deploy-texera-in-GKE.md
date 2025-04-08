@@ -120,13 +120,8 @@ helm install texera texera-helmchart --namespace texera --create-namespace
 
 ---
 
-## ✅ Done!
+## Done!
 
 You should now be able to access:
 
 - **Texera Web UI**: `http://<TEXERA_STATIC_IP>`
-- **MinIO Console** (if exposed): `http://<MINIO_STATIC_IP>`
-
----
-
-Let me know if you want a TLS/HTTPS version or automatic domain setup with cert-manager.
