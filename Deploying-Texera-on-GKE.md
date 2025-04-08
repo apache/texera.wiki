@@ -41,7 +41,7 @@ cd ..
 
 ## 2. Reserve Two Static IPs (for Texera and MinIO)
 
-Replace `<YOUR_PROJECT_REGION>` and `<YOUR_PROJECT_NAME>` with your values:
+Execute the bash command line by line. Replace `<YOUR_PROJECT_REGION>` and `<YOUR_PROJECT_NAME>` with your values:
 
 ```bash
 # Static IP for Texera Ingress
