@@ -81,51 +81,40 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 
 Open the file and make the following changes:
 
-### Change the default storage class
+### Find and replace the default storage class
 
-```yaml
-# Before:
-storageClass: local-path
-
-# After:
-storageClass: standard-rwo
+```diff
+- storageClass: local-path
++ storageClass: standard-rwo
 ```
 
 ### Enable MinIO Ingress
-```yaml
+```diff
 minio:
-  mode: standalone
-
-  customIngress:
-    # Before:
-    enabled: false
-    ingressClassName: ""
-    texeraHostname: ""
-
-    # After:
-    enabled: true
-    ingressClassName: "nginx-minio"
-    texeraHostname: "<TEXERA_STATIC_IP>"  # This should be the external IP for Texera
+   mode: standalone
+   customIngress:
+-    enabled: false
+-    ingressClassName: ""
+-    texeraHostname: ""
++    enabled: true
++    ingressClassName: "nginx-minio"
++    texeraHostname: "<TEXERA_STATIC_IP>"  # This should be the external IP for Texera
 ```
 
 ### Update MinIO's pre-signed endpoint
 
-```yaml
-# Before:
-pre_signed_endpoint: http://localhost:31000
-
-# After:
-pre_signed_endpoint: http://<MINIO_STATIC_IP>
+```diff
+- pre_signed_endpoint: http://localhost:31000
++ pre_signed_endpoint: http://<MINIO_STATIC_IP>
 ```
 
 ### Disable default hostname for ingress (use static IP)
 
-```yaml
-# Before:
-hostname: "localhost"
-
-# After:
-hostname: ""
+```diff
+ingressPaths:
+  enabled: true
+-   hostname: "localhost"
++   hostname: ""
 ```
 
 ---
