@@ -1,5 +1,3 @@
-# Deploying Texera on GKE
-
 ## Prerequisites
 
 - You have access to an `autopilot` GKE cluster with default settings.
