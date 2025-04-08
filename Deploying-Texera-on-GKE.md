@@ -91,6 +91,23 @@ storageClass: local-path
 storageClass: standard-rwo
 ```
 
+### Enable MinIO Ingress
+```
+minio:
+  mode: standalone
+
+  customIngress:
+    # Before:
+    enabled: false
+    ingressClassName: ""
+    texeraHostname: ""
+
+    # After:
+    enabled: true
+    ingressClassName: "nginx-minio"
+    texeraHostname: "<TEXERA_STATIC_IP>"  # This should be the external IP for Texera
+```
+
 ### Update MinIO's pre-signed endpoint
 
 ```yaml
