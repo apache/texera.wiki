@@ -113,8 +113,8 @@ minio:
 ```diff
 ingressPaths:
   enabled: true
--   hostname: "localhost"
-+   hostname: ""
+- hostname: "localhost"
++ hostname: ""
 ```
 
 ---
