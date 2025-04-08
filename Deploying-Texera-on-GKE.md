@@ -92,7 +92,7 @@ storageClass: standard-rwo
 ```
 
 ### Enable MinIO Ingress
-```
+```yaml
 minio:
   mode: standalone
 
