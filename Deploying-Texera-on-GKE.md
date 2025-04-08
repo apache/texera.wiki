@@ -147,6 +147,6 @@ helm install texera texera-helmchart --namespace texera --create-namespace
 
 ## Done!
 
-You should now be able to access:
+It may take 10-15 minutes to fully launch the deployment. After all services are up, you should now be able to access:
 
 - **Texera Web UI**: `http://<TEXERA_STATIC_IP>`
