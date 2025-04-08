@@ -6,10 +6,23 @@
 - Your cluster should be able to allocate at least 8 vCPUs, 20 GB of memory and 100 GB disk.
 
 ---
+## 0. Create an autopilot GKE cluster(if you did not already have a cluster)
+Navigate to GCP console -> Kubernetes Engine -> Cluster. Click on the `create` button.
+
+<img width="2318" alt="step0 1" src="https://github.com/user-attachments/assets/081720e9-96a2-41cc-bd4c-49363099d3bb" />
+
+Use all default values to create a cluster. You can also customize the cluster accordingly if you need to.
+After 5-10 mins, you should be able to see your cluster in a ready state, with 0 vCPUs and 0 Memory usage.
+<img width="2052" alt="step0 2" src="https://github.com/user-attachments/assets/bd336251-efc8-4611-bc2a-6ca7870b5fbe" />
+Click the 3-dots on the right, choose "connect".
+<img width="2046" alt="step0 3" src="https://github.com/user-attachments/assets/6d1fc432-2dd1-4a9e-a778-b35412613734" />
+In the pop-up window, click "Run in Cloud Shell".
+<img width="995" alt="step0 4" src="https://github.com/user-attachments/assets/e9d3c0e6-6bd9-49ed-8597-cd969e527322" />
+
 
 ## 1. Prepare Texera Installation
 
-Access your cluster using Cloud Shell, execute the following bash commands:
+After accessing your cluster using Cloud Shell, execute the following bash commands:
 
 ```bash
 git clone https://github.com/Texera/texera.git
