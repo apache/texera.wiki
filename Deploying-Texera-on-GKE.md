@@ -67,6 +67,8 @@ Take note of the two IPs: `<TEXERA_STATIC_IP>` and `<MINIO_STATIC_IP>`.
 
 ## 3. Install Two NGINX Ingress Controllers
 
+Execute the following bash commands.
+
 ### Texera Ingress Controller
 
 ```bash
@@ -138,6 +140,8 @@ ingressPaths:
 ---
 
 ## 5. Deploy Texera
+
+Execute the following bash command.
 
 ```bash
 helm install texera texera-helmchart --namespace texera --create-namespace
