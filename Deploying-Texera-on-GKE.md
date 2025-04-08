@@ -20,7 +20,9 @@ After 5-10 mins, you should be able to see your cluster in a ready state, with 0
 Click the 3-dots on the right, choose "connect".
 <img width="2046" alt="step0 3" src="https://github.com/user-attachments/assets/6d1fc432-2dd1-4a9e-a778-b35412613734" />
 In the pop-up window, click "Run in Cloud Shell".
-<img width="995" alt="step0 4" src="https://github.com/user-attachments/assets/e9d3c0e6-6bd9-49ed-8597-cd969e527322" />
+<img width="977" alt="step0 4" src="https://github.com/user-attachments/assets/b367d130-09ef-4017-a501-6e46970ab51b" />
+
+
 
 
 ## 1. Prepare Texera Installation
