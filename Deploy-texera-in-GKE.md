@@ -2,13 +2,15 @@
 
 ## Prerequisites
 
-- You have access to a GKE cluster.
+- You have access to an `autopilot` GKE cluster with default settings.
 - `gcloud`, `kubectl`, and `helm` are installed (Cloud Shell includes these).
 - Permissions to allocate static IPs and deploy Helm charts.
 
 ---
 
-## 1. Clone the Texera Repository
+## 1. Prepare Texera Installation
+
+Access your cluster using Cloud Shell, execute the following bash commands:
 
 ```bash
 git clone https://github.com/Texera/texera.git
