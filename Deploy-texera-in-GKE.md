@@ -5,6 +5,7 @@
 - You have access to an `autopilot` GKE cluster with default settings.
 - `gcloud`, `kubectl`, and `helm` are installed (Cloud Shell includes these).
 - Permissions to allocate static IPs and deploy Helm charts.
+- Your cluster should allow at least 8 vCPUs, 16 GB of memory and 100 GB disk.
 
 ---
 
