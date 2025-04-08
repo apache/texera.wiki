@@ -15,7 +15,7 @@ Navigate to GCP console -> Kubernetes Engine -> Clusters. Click on the `create` 
 <img width="2318" alt="step0 1" src="https://github.com/user-attachments/assets/081720e9-96a2-41cc-bd4c-49363099d3bb" />
 
 Use all default values to create a cluster. You can also customize the cluster accordingly if you need to.
-After 5-10 minutes, you should be able to see the status of your cluster to be a green checkmark(![check-removebg-preview](https://github.com/user-attachments/assets/e949dfb3-9699-40e1-a963-08f1bcdd1f57)) state, with 0 vCPUs and 0 memory usage.
+After 5-10 minutes, you should be able to see the status of your cluster to be a green checkmark(<img width="25" alt="step0 0" src="https://github.com/user-attachments/assets/e949dfb3-9699-40e1-a963-08f1bcdd1f57" />) state, with 0 vCPUs and 0 memory usage.
 <img width="2052" alt="step0 2" src="https://github.com/user-attachments/assets/bd336251-efc8-4611-bc2a-6ca7870b5fbe" />
 Click the 3-dots on the right, choose "connect".
 <img width="2046" alt="step0 3" src="https://github.com/user-attachments/assets/6d1fc432-2dd1-4a9e-a778-b35412613734" />
