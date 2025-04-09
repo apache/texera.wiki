@@ -20,8 +20,7 @@ Texera uses [PostgreSQL](https://www.postgresql.org/) to manage the user data an
 
 4. Create `texera_iceberg_catalog` in Postgres with `core/scripts/sql/iceberg_postgres_catalog.sql` to create the database for storing Iceberg catalogs.
 
-5. Edit `core/workflow-core/src/main/resources/storage.conf`, change `icberg.catalog.type` to postgre
-
+5. Edit `core/workflow-core/src/main/resources/storage.conf`, change `icberg.catalog.type` to postgres.
 
 ### Setup the LakeFS+Minio locally
 
