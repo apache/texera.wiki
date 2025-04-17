@@ -3,7 +3,16 @@
 - You have access to an `autopilot` GKE cluster with default settings.
 - `gcloud`, `kubectl`, and `helm` are installed (Cloud Shell includes these).
 - Permissions to allocate static IPs and deploy Helm charts.
-- Your cluster should be able to allocate at least 8 vCPUs, 20 GB of memory and 100 GB disk.
+- Your cluster should be able to allocate at least 20 vCPUs, and 1 TB of disk.
+
+### Check your Quota
+
+Type "Quota" in the top search bar and click "All Quotas".
+<img width="1417" alt="quota" src="https://github.com/user-attachments/assets/ca397117-07dd-421c-8047-bfbc42f22c38" />
+Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
+<img width="1352" alt="quota2" src="https://github.com/user-attachments/assets/db2c7468-8637-4887-b5bb-db5e4b705592" />
+You should have at least 20 available quota for CPU, and 1 TB available quota for SSD. If not, you need to request a quota increase by clicking the 3-dots button on the right -> "Edit Quota".
+<img width="1351" alt="edit quota" src="https://github.com/user-attachments/assets/4b36a33b-497d-4257-90f7-b03fe015c7a1" />
 
 ---
 ## 0. Create an Autopilot GKE cluster
@@ -69,7 +78,7 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 
 ## 2. Prepare Texera Installation
 
-Execute the following bash command.
+Go back to Cloud Shell and execute the following bash command.
 
 ```bash
 curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
