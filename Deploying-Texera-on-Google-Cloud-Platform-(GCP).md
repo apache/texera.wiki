@@ -10,7 +10,7 @@
 Type "Quota" in the top search bar and click "All Quotas".
 <img width="1417" alt="quota" src="https://github.com/user-attachments/assets/ca397117-07dd-421c-8047-bfbc42f22c38" />
 Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
-<img width="1352" alt="quota2" src="https://github.com/user-attachments/assets/db2c7468-8637-4887-b5bb-db5e4b705592" />
+<img width="1420" alt="quota2" src="https://github.com/user-attachments/assets/cf0c9b41-20df-463a-b15e-9673de29d9fa" />
 You should have at least 20 available quota for CPU, and 1 TB available quota for SSD. If not, you need to request a quota increase by clicking the 3-dots button on the right -> "Edit Quota".
 <img width="1351" alt="edit quota" src="https://github.com/user-attachments/assets/4b36a33b-497d-4257-90f7-b03fe015c7a1" />
 
