@@ -12,7 +12,8 @@ Type "Quota" in the top search bar and click "All Quotas".
 Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
 <img width="1420" alt="quota2" src="https://github.com/user-attachments/assets/cf0c9b41-20df-463a-b15e-9673de29d9fa" />
 You should have at least 20 available quota for CPU, and 1 TB available quota for SSD. If not, you need to request a quota increase by clicking the 3-dots button on the right -> "Edit Quota".
-<img width="1351" alt="edit quota" src="https://github.com/user-attachments/assets/4b36a33b-497d-4257-90f7-b03fe015c7a1" />
+<img width="1528" alt="quota3" src="https://github.com/user-attachments/assets/d9132094-3e35-4a50-9993-d10de5aa6ad4" />
+
 
 ---
 ## 0. Create an Autopilot GKE cluster
