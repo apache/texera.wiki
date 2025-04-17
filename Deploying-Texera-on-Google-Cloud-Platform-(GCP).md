@@ -161,15 +161,28 @@ Texera relies on Postgres, MinIO and LakeFS that require credentials. You can ch
 --set lakefs.secrets.authEncryptSecretKey=random_string_for_lakefs \
 ```
 
-### Allocating CPU and Memory
-If your cluster has more available resources, you can allocate additional CPU and memory to PostgreSQL and computing units to improve their performance.
+### Allocating Resources
+If your cluster has more available resources, you can allocate additional CPU, memory, and disks to Texera to improve the performance.
+
 **Postgres**
+
+To allocate more CPU, Memory and disk to Postgres, do:
 ```
 --set postgresql.primary.resources.requests.cpu=4 \
 --set postgresql.primary.resources.requests.memory=4Gi \
+--set postgresql.primary.persistence.size=50Gi \
+```
+
+**MinIO**
+
+To increase the storage for user's input dataset, do:
+```
+--set minio.persistence.size=100Gi
 ```
 
 **Computing Unit**
+
+# To customize options for the computing unit, do:
 ```bash
 # MAX_NUM_OF_RUNNING_COMPUTING_UNITS_PER_USER
 --set texeraEnvVars[3].value="2" \
