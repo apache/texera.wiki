@@ -78,7 +78,7 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 
 ## 2. Prepare Texera Installation
 
-Go back to Cloud Shell and execute the following bash command.
+Execute the following bash command.
 
 ```bash
 curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
@@ -130,7 +130,15 @@ EOF
 * Once every pod is in a `Running` or `Completed` status, you can execute `echo $TEXERA_IP` to get the public IP of the Texera WebUI.
 * Then you can access Texera using `http://<TEXERA_IP>`.
 
+
+**To remove the Texera deployment from your Kubernetes cluster, execute the following bash command.**
+
+```
+helm uninstall texera -n texera
+```
+
 ---
+
 
 ## Advanced Configuration
 You can customize the deployment by adding the following `--set` flags to your helm install command. These flags allow you to configure authentication, resource limits, and the number of pods for Texera deployment.
@@ -198,4 +206,11 @@ Scale out individual services for high availability or increased performance:
 --set webserver.numOfPods=2 \
 --set workflowCompilingService.numOfPods=2 \
 --set pythonLanguageServer.replicaCount=2 \
+```
+
+
+### Retaining User Data
+By default, all user data stored by Texera will be deleted when the cluster deployment is removed. Since user data is valuable, you can preserve all datasets and files even after uninstalling the cluster by setting:
+```
+--set persistence.removeAfterUninstall=false
 ```
