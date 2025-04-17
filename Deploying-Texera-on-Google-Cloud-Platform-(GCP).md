@@ -89,7 +89,7 @@ helm dependency build texera-cluster
 
 ---
 
-## 5. Deploy Texera
+## 3. Deploy Texera
 
 Execute the following bash command.
 
