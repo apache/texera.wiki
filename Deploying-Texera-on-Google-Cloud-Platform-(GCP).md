@@ -138,6 +138,7 @@ helm uninstall texera -n texera
 helm uninstall nginx-texera -n texera
 helm uninstall nginx-minio -n texera
 ```
+> Note: You also need to release the 2 allocated IP addresses.
 
 ---
 
