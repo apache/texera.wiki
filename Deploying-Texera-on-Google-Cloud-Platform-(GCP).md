@@ -5,13 +5,13 @@
 - Permissions to allocate static IPs and deploy Helm charts.
 - Your cluster should be able to allocate at least 20 vCPUs, and 1 TB of disk.
 
-### Check your Quota
+### Check your quota
 
 Type "Quota" in the top search bar and click "All Quotas".
 <img width="1417" alt="quota" src="https://github.com/user-attachments/assets/ca397117-07dd-421c-8047-bfbc42f22c38" />
 Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
 <img width="1420" alt="quota2" src="https://github.com/user-attachments/assets/cf0c9b41-20df-463a-b15e-9673de29d9fa" />
-You should have at least 20 available quota for CPU, and 1 TB available quota for SSD. If not, you need to request a quota increase by clicking the 3-dots button on the right -> "Edit Quota".
+Your quota should have at least 20 CPUs and 1 TB SSD. If not, you need to request a quota increase by clicking the 3-dot button on the right -> "Edit Quota".
 <img width="1528" alt="quota3" src="https://github.com/user-attachments/assets/d9132094-3e35-4a50-9993-d10de5aa6ad4" />
 
 
