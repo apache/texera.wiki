@@ -1,13 +1,6 @@
-## Prerequisites
+## Prerequisites: Check your quota
 
-- You have access to an `autopilot` GKE cluster with default settings.
-- `gcloud`, `kubectl`, and `helm` are installed (Cloud Shell includes these).
-- Permissions to allocate static IPs and deploy Helm charts.
-- Your cluster should be able to allocate at least 20 vCPUs, and 1 TB of disk.
-
-### Check your quota
-
-Type "Quota" in the top search bar and click "All Quotas".
+Your GCP account should be able to allocate at least 20 vCPUs and 1 TB of SSD. To check your quota, type "Quota" in the top search bar and click "All Quotas".
 <img width="1417" alt="quota" src="https://github.com/user-attachments/assets/ca397117-07dd-421c-8047-bfbc42f22c38" />
 Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
 <img width="1420" alt="quota2" src="https://github.com/user-attachments/assets/cf0c9b41-20df-463a-b15e-9673de29d9fa" />
@@ -16,7 +9,7 @@ Your quota should have at least 20 CPUs and 1 TB SSD. If not, you need to reques
 
 
 ---
-## 0. Create an Autopilot GKE cluster
+## 1. Create an Autopilot GKE cluster
 
 > 💡 Note: If you already have a GKE cluster and wish to use it for deploying Texera, you can skip this step and proceed directly to Step 1.
 
@@ -29,21 +22,21 @@ Navigate to GCP console -> Kubernetes Engine -> Clusters. Click on the `create` 
 Use all default values to create a cluster. You can also customize the cluster accordingly if you need to.
 After 15-20 minutes, you should be able to see the status of your cluster to be a green checkmark(<img width="25" alt="step0 0" src="https://github.com/user-attachments/assets/e949dfb3-9699-40e1-a963-08f1bcdd1f57" />) state, with 0 vCPUs and 0 memory usage.
 <img width="1406" alt="step-0-2" src="https://github.com/user-attachments/assets/9cdf3fc4-8164-477c-a583-e328efd782c0" />
-Click the 3-dots on the right, choose "connect".
+Click the three dots on the right, and choose "connect".
 <img width="1141" alt="step-0-3" src="https://github.com/user-attachments/assets/a0249ee2-9a1d-44c2-93a3-72fa48eb5e08" />
 In the pop-up window, copy the project and region to your clipboard. Then click "Run in Cloud Shell".
 <img width="994" alt="step-0-4" src="https://github.com/user-attachments/assets/085b2147-2192-4766-a3b6-6ba01fac05d2" />
 
 
-## 1. Reserve Two Static IPs (for Texera website and MinIO)
+## 2. Reserve Two Static IPs (for Texera website and MinIO)
 
-After accessing your cluster using Cloud Shell, define the following variables based on your region and project in Step 0.
+After accessing your cluster using Cloud Shell, define the following variables based on your region and project in Step 1.
 ```bash
 REGION="<YOUR_REGION>"
 PROJECT="<YOUR_PROJECT>"
 ```
 
-Execute the following bash commands to reserve 2 Public IP addresses.
+Execute the following bash commands to reserve two Public IP addresses.
 
 ```bash
 gcloud compute addresses create texera-ip  --region=$REGION --project=$PROJECT
@@ -52,7 +45,7 @@ gcloud compute addresses create minio-ip  --region=$REGION --project=$PROJECT
 MINIO_IP=$(gcloud compute addresses describe minio-ip   --region=$REGION --format="get(address)"  --project $PROJECT)
 ```
 
-Execute the following bash commands to create 2 nginx controllers with helm.
+Execute the following bash commands to create two nginx controllers with helm.
 ```bash
 helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
 helm repo update
@@ -77,9 +70,9 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 
 ---
 
-## 2. Prepare Texera Installation
+## 3. Prepare Texera Installation
 
-Execute the following bash command.
+Execute the following bash commands.
 
 ```bash
 curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
@@ -90,7 +83,7 @@ helm dependency build texera-cluster
 
 ---
 
-## 3. Deploy Texera
+## 4. Deploy Texera
 
 Execute the following bash command.
 
