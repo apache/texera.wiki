@@ -131,10 +131,12 @@ EOF
 * Then you can access Texera using `http://<TEXERA_IP>`.
 
 
-**To remove the Texera deployment from your Kubernetes cluster, execute the following bash command.**
+**To remove the Texera deployment from your Kubernetes cluster, execute the following bash commands.**
 
 ```
 helm uninstall texera -n texera
+helm uninstall nginx-texera -n texera
+helm uninstall nginx-minio -n texera
 ```
 
 ---
