@@ -182,7 +182,7 @@ To increase the storage for user's input dataset, do:
 
 **Computing Unit**
 
-# To customize options for the computing unit, do:
+To customize options for the computing unit, do:
 ```bash
 # MAX_NUM_OF_RUNNING_COMPUTING_UNITS_PER_USER
 --set texeraEnvVars[3].value="2" \
