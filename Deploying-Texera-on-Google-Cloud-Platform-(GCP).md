@@ -12,129 +12,71 @@
 
 Navigate to GCP console -> Kubernetes Engine -> Clusters. Click on the `create` button.
 
+> 💡 Note: You may need to enable the Kubernetes API if you haven't done so.
+
 <img width="2318" alt="step0 1" src="https://github.com/user-attachments/assets/081720e9-96a2-41cc-bd4c-49363099d3bb" />
 
 Use all default values to create a cluster. You can also customize the cluster accordingly if you need to.
-After 5-10 minutes, you should be able to see the status of your cluster to be a green checkmark(<img width="25" alt="step0 0" src="https://github.com/user-attachments/assets/e949dfb3-9699-40e1-a963-08f1bcdd1f57" />) state, with 0 vCPUs and 0 memory usage.
-<img width="2052" alt="step0 2" src="https://github.com/user-attachments/assets/bd336251-efc8-4611-bc2a-6ca7870b5fbe" />
+After 15-20 minutes, you should be able to see the status of your cluster to be a green checkmark(<img width="25" alt="step0 0" src="https://github.com/user-attachments/assets/e949dfb3-9699-40e1-a963-08f1bcdd1f57" />) state, with 0 vCPUs and 0 memory usage.
+<img width="1406" alt="step-0-2" src="https://github.com/user-attachments/assets/9cdf3fc4-8164-477c-a583-e328efd782c0" />
 Click the 3-dots on the right, choose "connect".
-<img width="2046" alt="step0 3" src="https://github.com/user-attachments/assets/6d1fc432-2dd1-4a9e-a778-b35412613734" />
-In the pop-up window, click "Run in Cloud Shell".
-<img width="977" alt="step0 4" src="https://github.com/user-attachments/assets/b367d130-09ef-4017-a501-6e46970ab51b" />
+<img width="1141" alt="step-0-3" src="https://github.com/user-attachments/assets/a0249ee2-9a1d-44c2-93a3-72fa48eb5e08" />
+In the pop-up window, copy the project and region to your clipboard. Then click "Run in Cloud Shell".
+<img width="994" alt="step-0-4" src="https://github.com/user-attachments/assets/085b2147-2192-4766-a3b6-6ba01fac05d2" />
 
 
+## 1. Reserve Two Static IPs (for Texera website and MinIO)
 
-
-## 1. Prepare Texera Installation
-
-After accessing your cluster using Cloud Shell, execute the following bash commands:
-
+After accessing your cluster using Cloud Shell, define the following variables based on your region and project in Step 0.
 ```bash
-git clone https://github.com/Texera/texera.git
-cd texera/deployment/k8s
-cd texera-helmchart/
-helm dependency build
-cd ..
+REGION="<YOUR_REGION>"
+PROJECT="<YOUR_PROJECT>"
 ```
 
----
-
-## 2. Reserve Two Static IPs (for Texera and MinIO)
-
-Execute the bash command line by line. Replace `<YOUR_PROJECT_REGION>` and `<YOUR_PROJECT_NAME>` with your values:
+Execute the following bash commands to reserve 2 Public IP addresses.
 
 ```bash
-# Static IP for Texera Ingress
-gcloud compute addresses create texera-ip \
-  --region=<YOUR_PROJECT_REGION> \
-  --project=<YOUR_PROJECT_NAME>
-
-gcloud compute addresses describe texera-ip \
-  --region=<YOUR_PROJECT_REGION> --format="get(address)"
-
-# Static IP for MinIO Ingress
-gcloud compute addresses create minio-ip \
-  --region=<YOUR_PROJECT_REGION> \
-  --project=<YOUR_PROJECT_NAME>
-
-gcloud compute addresses describe minio-ip \
-  --region=<YOUR_PROJECT_REGION> --format="get(address)"
+gcloud compute addresses create texera-ip  --region=$REGION --project=$PROJECT
+TEXERA_IP=$(gcloud compute addresses describe texera-ip --region=$REGION --format="get(address)"  --project $PROJECT)
+gcloud compute addresses create minio-ip  --region=$REGION --project=$PROJECT
+MINIO_IP=$(gcloud compute addresses describe minio-ip   --region=$REGION --format="get(address)"  --project $PROJECT)
 ```
 
-Take note of the two IPs: `<TEXERA_STATIC_IP>` and `<MINIO_STATIC_IP>`.
-
----
-
-## 3. Install Two NGINX Ingress Controllers
-
-Execute the following bash commands.
-
-### Texera Ingress Controller
-
+Execute the following bash commands to create 2 nginx controllers with helm.
 ```bash
+helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+helm repo update
 helm install nginx-texera ingress-nginx/ingress-nginx \
   --namespace texera --create-namespace \
   --set controller.ingressClassResource.name=nginx \
   --set controller.ingressClassResource.controllerValue="k8s.io/ingress-nginx" \
   --set controller.ingressClass=nginx \
-  --set controller.service.loadBalancerIP=<TEXERA_STATIC_IP> \
+  --set controller.service.loadBalancerIP=$TEXERA_IP \
   --set controller.service.annotations."cloud\.google\.com/load-balancer-type"="External" \
   --set rbac.create=true
-```
 
-### MinIO Ingress Controller
-
-```bash
 helm install nginx-minio ingress-nginx/ingress-nginx \
   --namespace texera \
   --set controller.ingressClassResource.name=nginx-minio \
   --set controller.ingressClassResource.controllerValue="k8s.io/nginx-minio" \
   --set controller.ingressClass=nginx-minio \
-  --set controller.service.loadBalancerIP=<MINIO_STATIC_IP> \
+  --set controller.service.loadBalancerIP=$MINIO_IP \
   --set controller.service.annotations."cloud\.google\.com/load-balancer-type"="External" \
   --set rbac.create=true
 ```
 
 ---
 
-## 4. Modify `values.yaml` in `texera-helmchart/`
+## 2. Prepare Texera Installation
 
-In the current directory, open `texera-helmchart/values.yaml` in your preferred editor and apply the following changes:
+Execute the following bash command.
 
-### Find and replace the default storage class
-
-```diff
-- storageClass: local-path
-+ storageClass: standard-rwo
-```
-
-### Enable MinIO Ingress
-```diff
-minio:
-   mode: standalone
-   customIngress:
--    enabled: false
--    ingressClassName: ""
--    texeraHostname: ""
-+    enabled: true
-+    ingressClassName: "nginx-minio"
-+    texeraHostname: "<TEXERA_STATIC_IP>"  # This should be the external IP for Texera
-```
-
-### Update MinIO's pre-signed endpoint
-
-```diff
-- pre_signed_endpoint: http://localhost:31000
-+ pre_signed_endpoint: http://<MINIO_STATIC_IP>
-```
-
-### Disable default hostname for ingress (use static IP)
-
-```diff
-ingressPaths:
-  enabled: true
-- hostname: "localhost"
-+ hostname: ""
+```bash
+curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
+unzip texera.zip -d texera-cluster
+rm texera.zip
+cd texera-cluster/deployment/k8s
+helm dependency build texera-helmchart
 ```
 
 ---
@@ -144,13 +86,95 @@ ingressPaths:
 Execute the following bash command.
 
 ```bash
-helm install texera texera-helmchart --namespace texera --create-namespace
+helm install texera texera-helmchart --namespace texera --create-namespace \
+  --set postgresql.primary.persistence.storageClass=standard-rwo \
+  --set ingress-nginx.enabled=false \
+  --set metrics-server.enabled=false \
+  --set exampleDataLoader.enabled=false \
+  --set minio.customIngress.enabled=true \
+  --set minio.customIngress.ingressClassName=nginx-minio \
+  --set minio.customIngress.texeraHostname="http://$TEXERA_IP" \
+  --set minio.persistence.storageClass=standard-rwo \
+  --set-string lakefs.lakefsConfig="$(cat <<EOF
+database:
+  type: postgres
+blockstore:
+  type: s3
+  s3:
+    endpoint: http://texera-minio:9000
+    pre_signed_expiry: 15m
+    pre_signed_endpoint: http://$MINIO_IP
+    force_path_style: true
+    credentials:
+      access_key_id: texera_minio
+      secret_access_key: password
+EOF
+)" \
+  --set ingressPaths.hostname=""
 ```
 
 ---
 
 ## Done!
 
-It may take 10-15 minutes to fully launch the deployment. After all services are up, you should now be able to access:
+* It may take 10-15 minutes to fully launch the deployment.
+* During the process, you can periodically execute `kubectl get pods -n texera` to see the status of the deployed pods.
+* Once every pod is in a `Running` or `Completed` status, you can execute `echo $TEXERA_IP` to get the public IP of the Texera WebUI.
+* Then you can access Texera using `http://<TEXERA_IP>`.
 
-- **Texera Web UI**: `http://<TEXERA_STATIC_IP>`
+---
+
+## Advanced Configuration
+You can customize the deployment by adding the following `--set` flags to your helm install command. These flags allow you to configure authentication, resource limits, and the number of pods for Texera deployment.
+
+### Texera Credentials
+Texera relies on Postgres, MinIO and LakeFS that require credentials. You can change the default values to make your deployment more secure.
+
+**MinIO Authentication**
+```
+--set minio.auth.rootUser=texera_minio \
+--set minio.auth.rootPassword=password \
+```
+
+**PostgreSQL Authentication (username is always postgres)**
+```
+--set postgresql.auth.postgresPassword=root_password \
+```
+
+> 💡 Note: If you change the PostgreSQL password, you also need to change the following and add it to the install command:
+<pre><code>--set lakefs.secrets.databaseConnectionString="postgres://postgres:<b>root_password</b>@texera-postgresql:5432/texera_lakefs?sslmode=disable" \</code></pre>
+
+**LakeFS Authentication**
+```
+--set lakefs.auth.username=texera-admin \
+--set lakefs.auth.accessKey=AKIAIOSFOLKFSSAMPLES \
+--set lakefs.auth.secretKey=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY \
+--set lakefs.secrets.authEncryptSecretKey=random_string_for_lakefs \
+```
+
+### Allocating CPU and Memory
+If your cluster has more available resources, you can allocate additional CPU and memory to PostgreSQL and computing units to improve their performance.
+**Postgres**
+```
+--set postgresql.primary.resources.requests.cpu=4 \
+--set postgresql.primary.resources.requests.memory=4Gi \
+```
+
+**Computing Unit**
+```bash
+# MAX_NUM_OF_RUNNING_COMPUTING_UNITS_PER_USER
+--set texeraEnvVars[3].value="2" \
+# CPU_OPTION_FOR_COMPUTING_UNIT
+--set texeraEnvVars[4].value="1,2,4" \
+# MEMORY_OPTION_FOR_COMPUTING_UNIT
+--set texeraEnvVars[5].value="2Gi,4Gi,16Gi"
+```
+
+### Adjusting Number of Pods
+Scale out individual services for high availability or increased performance:
+
+```
+--set webserver.numOfPods=2 \
+--set workflowCompilingService.numOfPods=2 \
+--set pythonLanguageServer.replicaCount=2 \
+```
