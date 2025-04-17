@@ -84,8 +84,7 @@ Go back to Cloud Shell and execute the following bash command.
 curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
 unzip texera.zip -d texera-cluster
 rm texera.zip
-cd texera-cluster/deployment/k8s
-helm dependency build texera-helmchart
+helm dependency build texera-cluster
 ```
 
 ---
@@ -95,7 +94,7 @@ helm dependency build texera-helmchart
 Execute the following bash command.
 
 ```bash
-helm install texera texera-helmchart --namespace texera --create-namespace \
+helm install texera texera-cluster --namespace texera --create-namespace \
   --set postgresql.primary.persistence.storageClass=standard-rwo \
   --set ingress-nginx.enabled=false \
   --set metrics-server.enabled=false \
