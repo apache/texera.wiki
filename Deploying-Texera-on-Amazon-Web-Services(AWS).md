@@ -1,29 +1,67 @@
 ## 1. Create an EKS cluster on AWS
-Goto [EKS](https://console.aws.amazon.com/eks/home) and log in with your AWS account. Click "create cluster".
-<img width="1759" alt="eks" src="https://github.com/user-attachments/assets/d115d4c1-bfd4-4565-9431-756cdfb54f68" />
-Create the cluster with default configuration, give the cluster a different name if needed.
-If "Cluster IAM role" and "Node IAM role" are empty, create them by clicking the "create recommanded role" and follow the steps.
-After done, click the "create" button.
-<img width="1653" alt="create" src="https://github.com/user-attachments/assets/a25d289d-d4be-4ba9-b024-fe51b65e1d6b" />
-After creating the cluster, wait for 10-15 mins until the cluster is in `Active` status. 
-You can periodically refresh the dashboard to check it.
-<img width="1650" alt="dashboard" src="https://github.com/user-attachments/assets/93e47083-2c5a-48e4-95cd-97d9a73b19bd" />
-## 2. Install AWS CLI and Helm on your local enviornment
-follow the instructions on [AWS CLI installation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) to install aws cli.
+Go to the [EKS Console](https://console.aws.amazon.com/eks/home) and log in with your AWS account. Click "Create Cluster".
 
-Once completed, create a passkey by click the top right user name -> security credentials:
+<img width="1759" alt="eks" src="https://github.com/user-attachments/assets/d115d4c1-bfd4-4565-9431-756cdfb54f68" />
+
+---
+
+Use the default configuration to create your cluster, and give it a name of your choice.
+If "Cluster IAM role" and "Node IAM role" are empty, click "Create recommended role" and follow the guided steps.
+Then, click "Create".
+
+<img width="1653" alt="create" src="https://github.com/user-attachments/assets/a25d289d-d4be-4ba9-b024-fe51b65e1d6b" />
+
+---
+
+
+Once the cluster is created, it will take about 10–15 minutes to reach the Active state. You can refresh the dashboard to monitor progress.
+
+<img width="1650" alt="dashboard" src="https://github.com/user-attachments/assets/93e47083-2c5a-48e4-95cd-97d9a73b19bd" />
+
+## 2. Install AWS CLI and Helm
+Follow the [AWS CLI installation guide](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) to install the AWS CLI.
+
+Once installed, create a passkey by clicking your account name in the top right corner → Security credentials.
+
 <img width="2250" alt="pass1" src="https://github.com/user-attachments/assets/7517ad37-6ec3-4a35-841a-554264320eed" />
 
-In the security credentials page, click create pass key:
+---
+
+On the security credentials page, click "Create access key".
+
 <img width="1644" alt="pass2" src="https://github.com/user-attachments/assets/4a5327be-18df-4fb5-8f34-caf90f67bedf" />
-following the prompt and copy the created passkey and password, enter them in `aws configure`. 
+
+---
+
+Follow the prompt and copy the access key and secret. Use them in the aws configure command:
+
 <img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
-Also enter the default region showed in your cluster dashboard:
+
+---
+
+Also enter the default region shown on your cluster dashboard:
+
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
-create a enviorment variable `EKS_CLUSTER_NAME = <cluster name showed on dashboard>`
-set the default cluster to the new cluster using `aws eks update-kubeconfig --name $EKS_CLUSTER_NAME`
-use `kubectl get all` to check if the configuration is successful.
-Install helm on your local enviroment by following the [installation guide](https://helm.sh/docs/intro/install/).
+
+---
+
+Then, set the environment variable:
+
+```
+export EKS_CLUSTER_NAME=<your-cluster-name>
+```
+Update your kubeconfig to use the new cluster:
+
+```
+aws eks update-kubeconfig --name $EKS_CLUSTER_NAME
+```
+Verify the connection:
+
+```
+kubectl get all
+```
+
+Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/).
 
 ## 3. Create two Nginx controllers for texera:
 
@@ -50,15 +88,19 @@ helm upgrade --install nginx-minio ingress-nginx/ingress-nginx \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
 ```
 
-After done, wait for 3-5 minutes until `kubectl get svc -n texera` shows external IPs. Then execute the following commands to assign the ip address to environment variables.
-
+Wait 3–5 minutes. Then run:
 ```
-TEXERA_IP=$(kubectl get svc nginx-texera-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}' 2>/dev/null)
-MINIO_IP=$(kubectl get svc nginx-minio-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}' 2>/dev/null)
+kubectl get svc -n texera
 ```
 
-## 4. Create storage class:
-create a file named `ebs-storage.yaml` with the following content:
+When the EXTERNAL-IP fields are populated, assign the hostnames to environment variables:
+```
+TEXERA_IP=$(kubectl get svc nginx-texera-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')
+MINIO_IP=$(kubectl get svc nginx-minio-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')
+```
+
+## 4. Create a StorageClass for Texera
+Create a file named ebs-storage.yaml with the following content:
 ```yaml
 apiVersion: storage.k8s.io/v1
 kind: StorageClass
@@ -72,8 +114,14 @@ parameters:
   type: gp3
   encrypted: "true"
 ```
-then `kubectl apply -f ebs-storage.yaml`.
-use `kubectl get storageclass --all-namespaces` to validate.
+Then apply it:
+```
+kubectl apply -f ebs-storage.yaml
+```
+Validate the StorageClass:
+```
+kubectl get storageclass --all-namespaces
+```
 
 ## 5. Prepare Texera deployment:
 Execute the following bash commands.
