@@ -33,13 +33,13 @@ On the security credentials page, click "Create access key".
 
 ---
 
-Follow the prompt and copy the access key and secret. Use them in the aws configure command:
+Follow the prompt and copy the access key and secret. Enter `aws configure` command in your terminal:
 
 <img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
 
 ---
 
-Also enter the default region shown on your cluster dashboard:
+Also enter the default region shown on your cluster dashboard when prompted:
 
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
 
