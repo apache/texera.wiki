@@ -100,7 +100,7 @@ MINIO_IP=$(kubectl get svc nginx-minio-ingress-nginx-controller -n texera -o jso
 ```
 
 ## 4. Create a StorageClass for Texera
-Create a file named ebs-storage.yaml with the following content:
+Create a file named `ebs-storage.yaml` with the following content:
 ```yaml
 apiVersion: storage.k8s.io/v1
 kind: StorageClass
