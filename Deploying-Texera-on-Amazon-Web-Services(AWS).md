@@ -72,8 +72,8 @@ helm repo update
 helm upgrade --install nginx-texera ingress-nginx/ingress-nginx \
   --namespace texera --create-namespace \
   --set controller.replicaCount=1 \
-  --set controller.ingressClassResource.name=nginx-texera \
-  --set controller.ingressClassResource.controllerValue="k8s.io/ingress-nginx-texera" \
+  --set controller.ingressClassResource.name=nginx \
+  --set controller.ingressClassResource.controllerValue="k8s.io/ingress-nginx" \
   --set controller.ingressClass=nginx \
   --set controller.service.type=LoadBalancer \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
@@ -82,7 +82,7 @@ helm upgrade --install nginx-minio ingress-nginx/ingress-nginx \
   --namespace texera --create-namespace \
   --set controller.replicaCount=1 \
   --set controller.ingressClassResource.name=nginx-minio \
-  --set controller.ingressClassResource.controllerValue="k8s.io/ingress-nginx-minio" \
+  --set controller.ingressClassResource.controllerValue="k8s.io/nginx-minio" \
   --set controller.ingressClass=nginx-minio \
   --set controller.service.type=LoadBalancer \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
