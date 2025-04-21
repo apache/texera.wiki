@@ -88,7 +88,7 @@ helm upgrade --install nginx-minio ingress-nginx/ingress-nginx \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
 ```
 
-Then run:
+Wait for 1-2 minutes, then run:
 ```
 kubectl get svc -n texera
 ```
