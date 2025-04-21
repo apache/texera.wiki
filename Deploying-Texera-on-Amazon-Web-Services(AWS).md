@@ -48,7 +48,7 @@ Also enter the default region shown on your cluster dashboard:
 Then, set the environment variable:
 
 ```
-export EKS_CLUSTER_NAME=<your-cluster-name>
+EKS_CLUSTER_NAME=<your-cluster-name>
 ```
 Update your kubeconfig to use the new cluster:
 
@@ -88,7 +88,7 @@ helm upgrade --install nginx-minio ingress-nginx/ingress-nginx \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
 ```
 
-Wait 1–2 minutes. Then run:
+Then run:
 ```
 kubectl get svc -n texera
 ```
