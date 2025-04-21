@@ -74,7 +74,7 @@ helm upgrade --install nginx-texera ingress-nginx/ingress-nginx \
   --set controller.replicaCount=1 \
   --set controller.ingressClassResource.name=nginx-texera \
   --set controller.ingressClassResource.controllerValue="k8s.io/ingress-nginx-texera" \
-  --set controller.ingressClass=nginx-texera \
+  --set controller.ingressClass=nginx \
   --set controller.service.type=LoadBalancer \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
 
