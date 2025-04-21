@@ -17,6 +17,7 @@ Once completed, create a passkey by click the top right user name -> security cr
 In the security credentials page, click create pass key:
 <img width="1644" alt="pass2" src="https://github.com/user-attachments/assets/4a5327be-18df-4fb5-8f34-caf90f67bedf" />
 following the prompt and copy the created passkey and password, enter them in `aws configure`. 
+<img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
 Also enter the default region showed in your cluster dashboard:
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
 create a enviorment variable `EKS_CLUSTER_NAME = <cluster name showed on dashboard>`
