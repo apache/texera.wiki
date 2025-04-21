@@ -39,7 +39,7 @@ Follow the prompt and copy the access key and secret. Enter `aws configure` comm
 
 ---
 
-Also enter the default region shown on your cluster dashboard when prompted:
+Also enter the default region shown on your cluster dashboard when prompted, leave the "output format" as its default value:
 
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
 
