@@ -26,7 +26,8 @@ use `kubectl get all` to check if the configuration is successful.
 Install helm on your local enviroment by following the [installation guide](https://helm.sh/docs/intro/install/).
 
 ## 3. Create two Nginx controllers for texera:
-```
+
+```bash
 helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
 helm repo update
 
@@ -47,11 +48,14 @@ helm upgrade --install nginx-minio ingress-nginx/ingress-nginx \
   --set controller.ingressClass=nginx-minio \
   --set controller.service.type=LoadBalancer \
   --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
+```
 
-After done, wait for 3-5 minutes until `kubectl get svc -n texera` shows external IPs. Then execute the following commands to assign the ip address to enviorment variables.
+After done, wait for 3-5 minutes until `kubectl get svc -n texera` shows external IPs. Then execute the following commands to assign the ip address to environment variables.
 
+```
 TEXERA_IP=$(kubectl get svc nginx-texera-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}' 2>/dev/null)
 MINIO_IP=$(kubectl get svc nginx-minio-ingress-nginx-controller -n texera -o jsonpath='{.status.loadBalancer.ingress[0].hostname}' 2>/dev/null)
+```
 
 ## 4. Create storage class:
 create a file named `ebs-storage.yaml` with the following content:
