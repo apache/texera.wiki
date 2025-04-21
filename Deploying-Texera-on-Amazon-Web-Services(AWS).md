@@ -63,6 +63,15 @@ kubectl get all
 
 Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/).
 
+By default, AWS does not assign external IPs to LoadBalancers unless the subnets are properly tagged.
+To enable both public and internal LoadBalancers, run the following command to tag your subnets:
+```
+aws ec2 create-tags \
+  --region us-east-1 \
+  --resources $(aws eks describe-cluster --name $EKS_CLUSTER_NAME --query "cluster.resourcesVpcConfig.subnetIds" --output text) \
+  --tags Key=kubernetes.io/role/elb,Value=1 Key=kubernetes.io/role/internal-elb,Value=1
+```
+
 ## 3. Create two Nginx controllers for texera:
 
 ```bash
