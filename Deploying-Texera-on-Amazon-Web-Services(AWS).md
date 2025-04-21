@@ -82,6 +82,8 @@ helm dependency build texera-cluster
 ```
 
 ## 6. Deploy Texera
+
+```bash
 helm install texera texera-cluster --namespace texera --create-namespace \
   --set postgresql.primary.persistence.storageClass="auto-ebs-sc" \
   --set ingress-nginx.enabled=false \
@@ -107,6 +109,7 @@ blockstore:
 EOF
 )" \
   --set ingressPaths.hostname=""
+```
 
 ---
 
