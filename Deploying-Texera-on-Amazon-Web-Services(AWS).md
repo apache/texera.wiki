@@ -12,11 +12,10 @@ You can periodically refresh the dashboard to check it.
 follow the instructions on [AWS CLI installation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) to install aws cli.
 
 Once completed, create a passkey by click the top right user name -> security credentials:
-<img width="2250" alt="pass1" src="https://github.com/user-at
+<img width="2250" alt="pass1" src="https://github.com/user-attachments/assets/7517ad37-6ec3-4a35-841a-554264320eed" />
 
 In the security credentials page, click create pass key:
 <img width="1644" alt="pass2" src="https://github.com/user-attachments/assets/4a5327be-18df-4fb5-8f34-caf90f67bedf" />
-tachments/assets/7517ad37-6ec3-4a35-841a-554264320eed" />
 following the prompt and copy the created passkey and password, enter them in `aws configure`. 
 Also enter the default region showed in your cluster dashboard:
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
