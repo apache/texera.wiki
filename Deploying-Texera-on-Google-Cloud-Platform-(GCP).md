@@ -78,7 +78,7 @@ helm install nginx-minio ingress-nginx/ingress-nginx \
 Execute the following bash commands.
 
 ```bash
-curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.0.1/texera-cluster-1-0-1-release.zip
+curl -L -o texera.zip https://github.com/Texera/texera/releases/download/1.1.0/texera-cluster-1-1-0-release.zip
 unzip texera.zip -d texera-cluster
 rm texera.zip
 helm dependency build texera-cluster
