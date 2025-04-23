@@ -32,7 +32,7 @@ On the security credentials page, click "Create access key".
 
 ---
 
-Follow the prompt and copy the access key and secret. Enter `aws configure` command in your terminal:
+Follow the prompt and copy the access key and secret. Then open a terminal on your computer and enter `aws configure`, paste the copied credentials:
 
 <img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
 
