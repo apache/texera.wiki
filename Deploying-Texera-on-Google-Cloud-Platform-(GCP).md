@@ -12,7 +12,7 @@ If your quota does not have at least 20 CPUs and 1 TB SSD, you need to request a
 
 > 💡 Note: If you already have a GKE cluster and wish to use it for deploying Texera, you can skip this step and proceed directly to Step 2.
 
-Navigate to GCP console -> Kubernetes Engine -> Clusters. Click on the `create` button.
+Navigate to GCP console -> Kubernetes Engine -> [Clusters](https://console.cloud.google.com/kubernetes/list/overview). Click on the `create` button.
 
 > 💡 Note: You may need to enable the Kubernetes API if you haven't done so.
 
@@ -23,7 +23,7 @@ After 15-20 minutes, you should be able to see the status of your cluster to be 
 <img width="1406" alt="step-0-2" src="https://github.com/user-attachments/assets/9cdf3fc4-8164-477c-a583-e328efd782c0" />
 Click the three dots on the right, and choose "connect".
 <img width="1141" alt="step-0-3" src="https://github.com/user-attachments/assets/a0249ee2-9a1d-44c2-93a3-72fa48eb5e08" />
-In the pop-up window, copy the project and region to your clipboard. Then click "Run in Cloud Shell".
+In the pop-up window, copy the **project** and **region** to your clipboard. Then click **"Run in Cloud Shell"**.
 <img width="994" alt="step-0-4" src="https://github.com/user-attachments/assets/085b2147-2192-4766-a3b6-6ba01fac05d2" />
 
 
@@ -131,7 +131,7 @@ helm uninstall texera -n texera
 helm uninstall nginx-texera -n texera
 helm uninstall nginx-minio -n texera
 ```
-> Note: You also need to release the 2 allocated IP addresses.
+> Note: You also need to release the 2 allocated IP addresses on [GCP](https://console.cloud.google.com/networking/addresses/list)
 
 ---
 
