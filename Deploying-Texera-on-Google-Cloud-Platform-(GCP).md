@@ -139,6 +139,8 @@ helm uninstall nginx-minio -n texera
 
 ---
 
+## Advanced Configuration
+You can customize the deployment by adding the following --set flags to your helm install command. These flags allow you to configure authentication, resource limits, and the number of pods for Texera deployment. 
 
 ### Texera Credentials
 Texera relies on Postgres, MinIO and LakeFS that require credentials. You can change the default values to make your deployment more secure.
