@@ -23,7 +23,7 @@ After 15-20 minutes, you should be able to see the status of your cluster to be 
 <img width="1406" alt="step-0-2" src="https://github.com/user-attachments/assets/9cdf3fc4-8164-477c-a583-e328efd782c0" />
 Click the three dots on the right, and choose "connect".
 <img width="1141" alt="step-0-3" src="https://github.com/user-attachments/assets/a0249ee2-9a1d-44c2-93a3-72fa48eb5e08" />
-In the pop-up window, copy the **project** and **region** to your clipboard. Then click **"Run in Cloud Shell"**.
+In the pop-up window, copy the **project** and **region** to your clipboard. Then click **"Run in Cloud Shell"**. Press Enter for the first command shown on the terminal.
 <img width="994" alt="step-0-4" src="https://github.com/user-attachments/assets/085b2147-2192-4766-a3b6-6ba01fac05d2" />
 
 
@@ -141,6 +141,11 @@ You can customize the deployment by adding the following `--set` flags to your h
 
 ### Texera Credentials
 Texera relies on Postgres, MinIO and LakeFS that require credentials. You can change the default values to make your deployment more secure.
+
+**Default Texera Admin User**
+```
+
+```
 
 **MinIO Authentication**
 ```
