@@ -1,6 +1,6 @@
 ## Prerequisites: Check your quota
 
-Your GCP account should be able to allocate at least 20 vCPUs and 1 TB of SSD. To check your quota, go to [GCP Quotas](https://console.cloud.google.com/iam-admin/quotas) page.
+Your GCP account should be able to allocate at least 20 vCPUs and 1 TB of SSD. To check your quota, go to the [GCP Quotas](https://console.cloud.google.com/iam-admin/quotas) page.
 <img width="1417" alt="quota" src="https://github.com/user-attachments/assets/ca397117-07dd-421c-8047-bfbc42f22c38" />
 Search for the quota values of your cluster region, and set the filter condition to CPU or SSD.
 <img width="1420" alt="quota2" src="https://github.com/user-attachments/assets/cf0c9b41-20df-463a-b15e-9673de29d9fa" />
