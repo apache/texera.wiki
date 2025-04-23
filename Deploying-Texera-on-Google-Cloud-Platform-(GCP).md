@@ -146,10 +146,11 @@ Texera relies on Postgres, MinIO and LakeFS that require credentials. You can ch
 **Default Texera Admin User**
 Texera ships with a built-in administrator account (username: texera, password: texera).
 To supply your own credentials during installation, pass the following Helm overrides:
-```
-#USER_SYS_ADMIN_USERNAME
+
+```bash
+# USER_SYS_ADMIN_USERNAME
 --set texeraEnvVars[0].value="<user-name>" \
-#USER_SYS_ADMIN_PASSWORD
+# USER_SYS_ADMIN_PASSWORD
 --set texeraEnvVars[1].value="<password>" \
 ```
 
