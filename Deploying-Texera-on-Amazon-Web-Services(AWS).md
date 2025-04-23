@@ -13,8 +13,7 @@ Then, click "Create".
 
 ---
 
-
-Once the cluster is created, it will take about 10–15 minutes to reach the Active state. You can refresh the dashboard to monitor progress.
+The cluster will take about 15–20 minutes to be created and reach an Active state. You can refresh the dashboard to monitor the progress.
 
 <img width="1650" alt="dashboard" src="https://github.com/user-attachments/assets/93e47083-2c5a-48e4-95cd-97d9a73b19bd" />
 
