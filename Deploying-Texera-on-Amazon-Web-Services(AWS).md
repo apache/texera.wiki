@@ -32,12 +32,12 @@ On the security credentials page, click "Create access key".
 
 ---
 
-Follow the prompt and copy the access key and secret. Then open a terminal on your computer and enter `aws configure`, paste the copied credentials:
+Follow the prompt and copy the access key and secret.
 
 <img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
 
 ---
-
+Then open a terminal on your computer and enter `aws configure`, paste the copied credentials.
 Also enter the default region shown on your cluster dashboard when prompted, leave the "output format" as its default value:
 
 <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
@@ -60,8 +60,6 @@ Verify the connection:
 kubectl get all
 ```
 
-Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/).
-
 By default, AWS does not assign external IPs to LoadBalancers unless the subnets are properly tagged.
 To enable both public and internal LoadBalancers, run the following command to tag your subnets:
 ```
@@ -71,6 +69,8 @@ aws ec2 create-tags \
 ```
 
 ## 3. Create two Nginx controllers for texera:
+
+Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/).
 
 ```bash
 helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
