@@ -70,7 +70,7 @@ aws ec2 create-tags \
 
 ## 3. Create two Nginx controllers for texera:
 
-Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/).
+Install Helm by following the [Helm installation guide](https://helm.sh/docs/intro/install/). Then execute the following commands in your terminal:
 
 ```bash
 helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
