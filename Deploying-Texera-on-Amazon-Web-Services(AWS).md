@@ -197,6 +197,7 @@ You can customize the deployment by adding the following --set flags to your hel
 Texera relies on Postgres, MinIO and LakeFS that require credentials. You can change the default values to make your deployment more secure.
 
 **Default Texera Admin User**
+
 Texera ships with a built-in administrator account (username: texera, password: texera).
 To supply your own credentials during installation, pass the following Helm overrides:
 
