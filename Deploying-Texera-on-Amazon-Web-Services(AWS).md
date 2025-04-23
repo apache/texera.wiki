@@ -191,10 +191,21 @@ helm uninstall nginx-minio -n texera
 
 
 ## Advanced Configuration
-You can customize the deployment by adding the following `--set` flags to your helm install command. These flags allow you to configure authentication, resource limits, and the number of pods for Texera deployment.
+You can customize the deployment by adding the following --set flags to your helm install command. These flags allow you to configure authentication, resource limits, and the number of pods for Texera deployment. 
 
 ### Texera Credentials
 Texera relies on Postgres, MinIO and LakeFS that require credentials. You can change the default values to make your deployment more secure.
+
+**Default Texera Admin User**
+Texera ships with a built-in administrator account (username: texera, password: texera).
+To supply your own credentials during installation, pass the following Helm overrides:
+
+```bash
+# USER_SYS_ADMIN_USERNAME
+--set texeraEnvVars[0].value="<user-name>" \
+# USER_SYS_ADMIN_PASSWORD
+--set texeraEnvVars[1].value="<password>" \
+```
 
 **MinIO Authentication**
 ```
@@ -242,11 +253,13 @@ To increase the storage for user's input dataset, do:
 To customize options for the computing unit, do:
 ```bash
 # MAX_NUM_OF_RUNNING_COMPUTING_UNITS_PER_USER
---set texeraEnvVars[3].value="2" \
+--set texeraEnvVars[5].value="2" \
 # CPU_OPTION_FOR_COMPUTING_UNIT
---set texeraEnvVars[4].value="1,2,4" \
+--set texeraEnvVars[6].value="1,2,4" \
 # MEMORY_OPTION_FOR_COMPUTING_UNIT
---set texeraEnvVars[5].value="2Gi,4Gi,16Gi"
+--set texeraEnvVars[7].value="2Gi,4Gi,16Gi" \
+# GPU_LIMIT_OPTIONS
+--set texeraEnvVars[8].value="0,1" \ # to allow 0 or 1 GPU resource to be allocated
 ```
 
 ### Adjusting Number of Pods
