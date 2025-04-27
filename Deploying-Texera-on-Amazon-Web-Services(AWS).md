@@ -18,33 +18,39 @@ The cluster will take about 15–20 minutes to be created and reach an Active st
 <img width="1650" alt="dashboard" src="https://github.com/user-attachments/assets/93e47083-2c5a-48e4-95cd-97d9a73b19bd" />
 
 ## 2. Install AWS CLI and Helm
-Follow the [AWS CLI installation guide](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) to install the AWS CLI.
+To access the cluster, you have the following 2 options:
 
-Once installed, create a passkey by clicking your account name in the top right corner → Security credentials.
+1. Follow the [AWS CLI installation guide](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) to install the AWS CLI on your local enviornment.
+    Once installed, create a passkey by clicking your account name in the top right corner → Security credentials.
 
-<img width="2250" alt="pass1" src="https://github.com/user-attachments/assets/7517ad37-6ec3-4a35-841a-554264320eed" />
+    <img width="2250" alt="pass1" src="https://github.com/user-attachments/assets/7517ad37-6ec3-4a35-841a-554264320eed" />
 
----
+    ---
 
-On the security credentials page, click "Create access key".
+    On the security credentials page, click "Create access key".
 
-<img width="1644" alt="pass2" src="https://github.com/user-attachments/assets/4a5327be-18df-4fb5-8f34-caf90f67bedf" />
+    <img width="1644" alt="pass2" src="https://github.com/user-attachments/assets/4a5327be-18df-4fb5-8f34-caf90f67bedf" />
 
----
+    ---
 
-Follow the prompt and copy the access key and secret.
+    Follow the prompt and copy the access key and secret.
 
-<img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
+    <img width="1488" alt="pass3" src="https://github.com/user-attachments/assets/f64da71a-9461-4005-a2ea-ba8b24fd029f" />
 
----
-Then open a terminal on your computer and enter `aws configure`, paste the copied credentials.
-Also enter the default region shown on your cluster dashboard when prompted, leave the "output format" as its default value:
+    ---
+    Then open a terminal on your computer and enter `aws configure`, paste the copied credentials.
+    Also enter the default region shown on your cluster dashboard when prompted, leave the "output format" as its default value:
 
-<img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
+    <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
 
----
+    ---
+2. Use [AWS CloudShell](https://aws.amazon.com/cloudshell/) with aws pre-installed. Make sure the cloudshell is running on the same region with your cluster.
+   
+   <img width="2026" alt="cloudshell" src="https://github.com/user-attachments/assets/0de96a2d-7792-4758-bb00-35bd88e0edbe" />
+   
+   ---
 
-Then, set the environment variable:
+Once you have a terminal (either local or CloudShell) ready to run `aws` commands, set the environment variable:
 
 ```
 EKS_CLUSTER_NAME=<your-cluster-name>
