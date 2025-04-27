@@ -44,7 +44,7 @@ To access the cluster, you have the following 2 options:
     <img width="1647" alt="conf1" src="https://github.com/user-attachments/assets/8ae32560-dcca-44ce-97db-00207e491773" />
 
     ---
-2. Use [AWS CloudShell](https://aws.amazon.com/cloudshell/) with aws pre-installed. Make sure the cloudshell is running on the same region with your cluster.
+2. Use [AWS CloudShell](https://aws.amazon.com/cloudshell/). Make sure the cloudshell is running on the same region with your cluster.
    
    <img width="2026" alt="cloudshell" src="https://github.com/user-attachments/assets/0de96a2d-7792-4758-bb00-35bd88e0edbe" />
    
