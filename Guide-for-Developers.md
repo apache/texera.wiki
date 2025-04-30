@@ -225,7 +225,7 @@ This command will fix the formatting of the frontend code.
 <details>
 <summary>
 
-## 4. User Dashboard (Optional)
+## 4. User Dashboard
 </summary>
 
 1. Make sure you have installed the PostgreSQL and  configured your local PostgreSQL instance with the `core/scripts/sql/texera_ddl.sql`
