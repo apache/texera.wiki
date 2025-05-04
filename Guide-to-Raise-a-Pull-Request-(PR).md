@@ -19,7 +19,7 @@
 
 _If you opened a PR, but it is not ready for review yet, please mark the PR as a draft. You can later unmark it to resume the review process._
 
-# Apache License Header
+### Apache License Header
 Every file must include the Apache License as a header. If you are modifying existing files, you can skip this. 
 If you are adding a lot of new files, this can be automated in IntelliJ by adding a Copyright profile:
 
