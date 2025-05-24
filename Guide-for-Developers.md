@@ -212,8 +212,8 @@ This command will fix the formatting of the frontend code.
 ## 3. Python UDF
 </summary>
 
-- Install Python@3.10, it's recommended to create a virtualenv to get a new copy of Python. 
-  **Note**: if you are using Apple's new M1 chip, please install Python through [Anaconda](https://docs.anaconda.com/anaconda/install/mac-os/). 
+- Install Python@3.10, it's recommended to create a virtualenv (follow this [guide](https://virtualenv.pypa.io/en/latest/user_guide.html)) to get a new copy of Python. 
+  **Note**: if you are using Apple's new M1 chip, please install Python through [Anaconda](https://docs.anaconda.com/anaconda/install/mac-os/), then create a virtualenv with this version of Python. 
 - Obtain Python executable path, for example, run `which python` or `where python`, and copy the returned path.
 - Fill the Python executable path into `core/amber/src/main/resources/udf.conf`, under the `path` key.
 - Install dependencies: `pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.txt -r core/amber/r-requirements.txt`.
