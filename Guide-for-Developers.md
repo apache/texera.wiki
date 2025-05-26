@@ -34,7 +34,7 @@ Here are two ways of setting up LakeFS+Minio:
 ```
 cd core/file-service/src/main/resources
 ```
-- Edit `docker-compose.yml`: search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data can lose if containers are deleted
+- Edit `docker-compose.yml`: search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data will be lost if containers are deleted
 - Execute
 ```
 docker compose up
