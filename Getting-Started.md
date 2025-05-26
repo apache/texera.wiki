@@ -1,6 +1,6 @@
 # Texera Documentation
 
-Texera is an open-source system that supports collaborative data analytics at scale using Web-based workflows. This page includes instructions on how to install the system and do a simple workflow.
+Texera is an open-source system that supports collaborative data science at scale using Web-based workflows. This page includes instructions on how to install the system as a developer and do a simple workflow.
 
 ## 1. Prerequisites:
 1. **Java JDK**
@@ -18,6 +18,10 @@ Texera is an open-source system that supports collaborative data analytics at sc
    - On Mac and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 3. **sbt (Scala Build Tool)**
+   - Verify installation:
+     ```console
+     sbt --version
+     ```
    - Install `sbt` for building the project, check https://www.scala-sbt.org/1.x/docs/Setup.html. We recommend using `sdkman` to install sbt if you are using Java 8. Sbt installed using brew has problem with Java 8, as documented [here](https://stackoverflow.com/questions/61271015/sbt-fails-with-string-class-is-broken).
    - If the `sbt --version` command fails on Windows after installation, it is recommended to restart your computer.
 
