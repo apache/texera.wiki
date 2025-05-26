@@ -35,12 +35,10 @@ Here are two ways of setting up LakeFS+Minio:
 cd core/file-service/src/main/resources
 ```
 - Edit `docker-compose.yml`: search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data will be lost if containers are deleted
-- Execute
+- Execute the following command to start LakeFS and Minio:
 ```
 docker compose up
 ```
-to start LakeFS and Minio.
-
 #### 2. Use Binary (Recommended for production deployment, not recommended for local development)
 
 Refer to https://docs.lakefs.io/howto/deploy/ for how to deploy LakeFS, https://min.io/docs/minio/kubernetes/upstream/index.html for how to deploy Minio. Once you finish the deployment, you also need to configure the following items in the `core/workflow-core/src/main/resources/storage.conf`
