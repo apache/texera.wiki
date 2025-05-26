@@ -61,13 +61,13 @@ yarn --cwd core/gui set version 4.5.1
 1. Open a command line and navigate to the cloned repository. If you are on Windows, you need to use [Git Bash](https://gitforwindows.org/) as a Linux bash shell in order to run shell scripts.
 
 2. Navigate to the `core` directory
-     ```console
-     cd core
-     ```
+```console
+cd core
+```
 Then build the project. 
-     ```console
-     ./scripts/build.sh
-     ```
+```console
+./scripts/build.sh
+```
 Depending on your environment, it may take a few minutes (around 2 minutes to 6 minutes).
 * If the shell script outputs an error message related to `pylsp: command not found`, install `pylsp` first and try again.
      ```console
