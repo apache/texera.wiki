@@ -31,8 +31,15 @@ Here are two ways of setting up LakeFS+Minio:
 #### 1. Use Docker (Highly recommended for local development)
 - Install [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) which contains both docker engine and docker compose. Make sure you launch the Docker after installing it.
 - Go to directory: `core/file-service/src/main/resources`
-- **Configure docker-compose.yml to mount the data to your local folder**, you can search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data can lose if containers are deleted
-- Execute ` docker compose up -d` at the directory
+```
+cd core/file-service/src/main/resources
+```
+- Configure docker-compose.yml to mount the data to your local folder, you can search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data can lose if containers are deleted
+- Execute
+```
+docker compose up
+```
+to start LakeFS and Minio.
 
 #### 2. Use Binary (Recommended for production deployment, not recommended for local development)
 
