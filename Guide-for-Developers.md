@@ -119,6 +119,7 @@ Currently we have couple of micro services for different purposes:
 - `WorkflowCompilingService`: propagate the schema and check for static errors during the workflow constructing.
 - `ComputingUnitMaster`: manage workflow execution, and serve as the master node of the computing cluster.
 - `ComputingUnitWorker`: a worker node in the computing cluster. (It is not a web server)
+- `ComputingUnitManagingService`: manages the lifecycle of different types of computing units, and their connections to users' frontend
 
 To be able to run the workflow using Amber, a distributed engine, we need to run the controller process which is `TexeraWebApplication`, and a master node of the computing cluster which is `ComputingUnitMaster`.
 
