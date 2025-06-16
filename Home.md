@@ -2,7 +2,7 @@
 # Getting Started
 
 
-* For users, visit [Step 1 - Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started).
+* For users, visit [Step 1 - Guide to Use Texera](https://github.com/Texera/texera/wiki/Guide-for-how-to-use-Texera).
 * For developers, visit [Step 2 - Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
 ***
