@@ -4,7 +4,7 @@
 
 [Pubs, Talks, and Courses](https://github.com/Texera/texera/wiki/Pubs,-Talks,-and-Courses)
 
-[Step 1 - Guide to Use Texera](https://github.com/Texera/texera/wiki/Getting-Started)
+[Step 1 - Guide to Use Texera](https://github.com/Texera/texera/wiki/Guide-for-how-to-use-Texera)
 
 [Step 2 - Guide for Developers](https://github.com/Texera/texera/wiki/Guide-for-Developers)
 
