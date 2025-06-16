@@ -257,10 +257,11 @@ pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.t
 <details>
 <summary>
 
-## 2. Develop Frontend
+## 2. Launch Frontend
 </summary>
 This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
 
+Before you start, make sure the backend services are all running.
 
 ### Install Angular CLI
 
@@ -275,7 +276,7 @@ yarn install
 
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
-### Develop Frontend in IntelliJ
+### Launch Frontend in IntelliJ for local development
 
 1. In Intellij, open `File -> Open`, then choose the `gui` folder inside `core`. 
 2. IntelliJ should import this project. Wait until the indexing and importing is completed.
@@ -295,7 +296,7 @@ ng test --watch=false
 You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
 The unit tests should be written inside `.spec.ts` file. 
 
-### Deploy the frontend to the production environment
+### Launch Frontend in the production environment
 
 Run the following command
 ```
