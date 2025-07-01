@@ -64,7 +64,7 @@
   - Make [hub.texera.io](https://hub.texera.io) public
   - Make [texera.dknet-ai.org](https://texera.dknet-ai.org) public
 - **Community Programs:**
-  - Integration with DS4ALL summer program for data science education using Texera
+  - Integration with [DS4ALL summer program](https://ds4all.ics.uci.edu/ds4all2025/) for data science education using Texera
 
 ---
 
