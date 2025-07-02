@@ -1,9 +1,12 @@
-1. Create a branch following the [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/), e.g., `feat/new-join-operator`, `fix/ui/workflow-title-hard-to-click`, `chore/dep/bump-numpy-version-2.0.0`.
- Please make sure the branch is under the [Texera/texera](https://github.com/Texera/texera) repo, instead of your own fork, to make it easier for reviewers to test your branch.
+1. Fork the texera repo. 
+2. Create a branch following the [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/), we are using the format of `<type>/<optional-scope>/<short-description>`,  e.g., `feat/add-a-new-join-operator`, `fix/ui/prevent-racing-of-requests`, `chore/dep/bump-numpy-version-2.0.0`.
 2. Create a Pull Request on GitHub.
+  - Make sure to check `Allow edits from maintainers` so that Texera committers can edit your PR (on your own fork).
   - Write a clear and meaningful title for the PR. 
-    We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
-    All PR titles will become a squashed commit message to the master branch, so it has to follow the convention.
+    - We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
+    All PR titles will become a squashed commit message to the master branch, so it has to follow the convention. Some examples:
+    `feat: add a new join operator`, `fix(ui): prevent racing of requests`, `chore(dep): bump numpy version 2.0.0`.
+ 
   - Provide a detailed description of the PR, including 
     - the purpose of the PR
        - if it fixes an issue, reference it with `fixes/closes #<issue_number>`, e.g,. `fixes #123`;
