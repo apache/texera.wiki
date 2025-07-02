@@ -4,7 +4,9 @@
     We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
     All PR titles will become a squashed commit message to the master branch, so it has to follow the convention.
   - Provide a detailed description of the PR, including 
-    - the purpose of the PR, if it fixes an issue, reference it with `fixes/closes #<issue_number>`, e.g,. `fixes #123` ;
+    - the purpose of the PR
+       - if it fixes an issue, reference it with `fixes/closes #<issue_number>`, e.g,. `fixes #123`;
+       - if it is related to an issue or another PR, reference it with the issue/PR number `#<issue_number>` or `#<PR_number>`;
     - a brief description of the changes;
     - possible technical design diagram;
     - and also a gif/screenshot for demonstration purposes.
