@@ -1,10 +1,12 @@
 1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`. Please make sure the branch is under the [Texera/texera](https://github.com/Texera/texera) repo, instead of your own fork, to make it easier for reviewers to test your branch.
 2. Create a Pull Request on GitHub.
   - Write a clear and meaningful title for the PR. 
+    We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
+    All PR titles will become a squashed commit message to the master branch, so it has to follow the convention.
   - Provide a detailed description of the PR, including 
-    - the purpose of the PR, 
-    - a brief description of the changes, 
-    - possible technical design diagram, 
+    - the purpose of the PR, if it fixes an issue, reference it with `fixes/closes #<issue_number>`, e.g,. `fixes #123` ;
+    - a brief description of the changes;
+    - possible technical design diagram;
     - and also a gif/screenshot for demonstration purposes.
 3. Please avoid pushing sensitive information to the PR, including 
    - local configurations (e.g., `python_udf.conf`);
