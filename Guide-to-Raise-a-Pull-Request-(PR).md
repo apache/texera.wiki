@@ -1,4 +1,5 @@
-1. Create a branch with your name as a prefix and a brief description of the task, e.g., `yicong-add-treemap-operator`. Please make sure the branch is under the [Texera/texera](https://github.com/Texera/texera) repo, instead of your own fork, to make it easier for reviewers to test your branch.
+1. Create a branch following the [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/), e.g., `feat/new-join-operator`, `fix/ui/workflow-title-hard-to-click`, `chore/dep/bump-numpy-version-2.0.0`.
+ Please make sure the branch is under the [Texera/texera](https://github.com/Texera/texera) repo, instead of your own fork, to make it easier for reviewers to test your branch.
 2. Create a Pull Request on GitHub.
   - Write a clear and meaningful title for the PR. 
     We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
