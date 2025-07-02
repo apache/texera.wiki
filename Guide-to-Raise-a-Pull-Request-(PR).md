@@ -1,5 +1,4 @@
-1. Fork the texera repo. 
-2. Create a branch following the [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/), we are using the format of `<type>/<optional-scope>/<short-description>`,  e.g., `feat/add-a-new-join-operator`, `fix/ui/prevent-racing-of-requests`, `chore/dep/bump-numpy-version-2.0.0`.
+1. Fork the texera repo and create a branch on your own fork.
 2. Create a Pull Request on GitHub.
   - Make sure to check `Allow edits from maintainers` so that Texera committers can edit your PR (on your own fork).
   - Write a clear and meaningful title for the PR. 
