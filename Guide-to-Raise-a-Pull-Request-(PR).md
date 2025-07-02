@@ -6,6 +6,7 @@
     - We are adopting [Conventional Commits spec](https://www.conventionalcommits.org/en/v1.0.0/) for PR title and commit messages. 
     All PR titles will become a squashed commit message to the master branch, so it has to follow the convention. Some examples:
     `feat: add a new join operator`, `fix(ui): prevent racing of requests`, `chore(dep): bump numpy version 2.0.0`.
+  - In IntelliJ, you can use the plugin called `Conventional Commits` to help you generate the commit messages following this convention.
  
   - Provide a detailed description of the PR, including 
     - the purpose of the PR
