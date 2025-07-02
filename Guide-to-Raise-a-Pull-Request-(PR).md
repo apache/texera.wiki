@@ -10,7 +10,7 @@
  
   - Provide a detailed description of the PR, including 
     - the purpose of the PR
-       - if it fixes an issue, reference it with `fixes/closes #<issue_number>`, e.g,. `fixes #123`;
+       - If a PR is related to an issue, adding Closes #1234 in the PR description will automatically close the issue and helps keep the project clean;
        - if it is related to an issue or another PR, reference it with the issue/PR number `#<issue_number>` or `#<PR_number>`;
     - a brief description of the changes;
     - possible technical design diagram;
