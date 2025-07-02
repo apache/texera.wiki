@@ -23,8 +23,8 @@
 5. Add a proper label to the PR, e.g., `fix`, `enhancement`, etc.
 6. Request at least a reviewer and start the review process.
 7. Make sure your PR passes all CI tests (in [GitHub Action](https://github.com/Texera/texera/actions)). 
-8. After being approved and passing all CI tests, fully test your PR locally before merging it.
-9. Finally, use the GitHub `Squash and merge` feature to merge the PR into the master branch.
+8. After being approved and passing all CI tests, fully test your PR locally.
+9. Finally, a member of [Texere Committer](https://github.com/orgs/Texera/teams/committer) will merge the PR.
 
 _If you opened a PR, but it is not ready for review yet, please mark the PR as a draft. You can later unmark it to resume the review process._
 
