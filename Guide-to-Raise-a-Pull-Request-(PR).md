@@ -1,1 +1,0 @@
-Please see [CONTRIBUTING.md](https://github.com/Texera/texera/blob/master/CONTRIBUTING.md) for how to contribute to Texera. 
