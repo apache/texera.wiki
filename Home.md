@@ -15,7 +15,7 @@ Texera supports operators in Java and Python natively. Additionally, Python oper
 
 ***
 # Contributing to the Project
-* [Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/Texera/texera/wiki/Guide-to-Raise-a-Pull-Request-(PR))
+* [Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/Texera/texera/blob/master/CONTRIBUTING.md)
 
 ***
 # Available Visualization Operator tasks
