@@ -11,7 +11,7 @@ Migrating notebook code into Texera operators, then wiring those operators with 
 
 
 
-## 2. A Example: convert tweet analysis notebook into a workflow
+## 2. Example: convert tweet analysis notebook into a workflow
 
 > The [notebook](https://hub.texera.io/dashboard/user/dataset/124), [dataset](https://hub.texera.io/dashboard/user/dataset/124) and [workflow](https://hub.texera.io/dashboard/user/workspace/1162) in this example are available on [TexeraHub](https://hub.texera.io/dashboard/about).
 
@@ -120,10 +120,9 @@ class TextLengthStatsOperator(UDFTableOperator):
         print(length_stats)
         yield None
 ```
-![Screenshot 2025-07-10 at 4.30.28 PM](https://hackmd.io/_uploads/r1_7T66Bgg.png)
+<img width="1549" height="742" alt="Screenshot 2025-07-10 at 4 30 28 PM" src="https://github.com/user-attachments/assets/77bb0de3-7e9f-4f44-ac73-1f29e34a7401" />
 
-
-2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream. The result will be shown in the "Result" tab:
+2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream (make sure to declare the output schema in the operator panel). The result will be shown in the "Result" tab:
 ```python
 from typing import Iterator, Optional
 from pytexera import *
@@ -138,11 +137,7 @@ class TextLengthStatsOperator(UDFTableOperator):
         length_stats = table['text_length'].agg(['min', 'max', 'mean'])
         yield length_stats
 ```
-![Screenshot 2025-07-10 at 4.28.59 PM](https://hackmd.io/_uploads/rkqRn6prll.png)
-
-
-If you choose this path, declare the output schema in the operator panel so Texera knows the data types:
-![Screenshot 2025-07-10 at 3.33.17 PM](https://hackmd.io/_uploads/HkFayTargg.png)
+<img width="1375" height="757" alt="Screenshot 2025-07-10 at 9 38 24 PM" src="https://github.com/user-attachments/assets/d246f929-e6b9-4828-afc2-4ae3eae92847" />
 
 
 ### Step 4: Annotate some operators as ‘View Result’ to display the same results as Notebook
@@ -150,9 +145,9 @@ Jupyter displays the output of every cell, whereas Texera shows only sink-operat
 
 To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow: (TODO: add a GIF)
 
-Texera will now persist that operator’s output in the result panel just as Jupyter would. 
+Texera will now persist that operator’s output in the result panel. 
+<img width="1376" height="767" alt="Screenshot 2025-07-10 at 9 41 25 PM" src="https://github.com/user-attachments/assets/9e600e5f-f2a9-41dc-a8a5-9f261d45ac43" />
 
-![Screenshot 2025-07-10 at 4.22.14 PM](https://hackmd.io/_uploads/HJvEjp6Heg.png)
 
 ## 3. Tips
 Here are some tips you may refer to during the migration
