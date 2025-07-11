@@ -1,0 +1,174 @@
+This document provides you with some guidelines on how to migrate a Jupyter notebook to a Texera workflow.
+
+## 1. Overview
+Jupyter Notebook is an open-source, browser-based environment for interactive computing that blends executable code with rich media in a single document. Work is organized into discrete cells that can be run individually, with each cell’s output persisted in the notebook.
+
+Texera Workflow provides an operator-centric abstraction for data-science pipelines. A workflow is defined as a directed acyclic graph (DAG) in which every node is an operator—such as CSV Scan, Projection, Filter, Aggregate, Python UDF, or ML Model—and edges represent the flow of data between them.
+
+Migrating notebook code into Texera operators, then wiring those operators with links, transforms ad-hoc analyses into shareable, pipeline-oriented workflows that enable collaboration and scalable execution.
+
+
+
+## 2. A Example: convert tweet analysis notebook into a workflow
+### Notebook Overview
+We will use a Tweet-Analysis notebook to demonstrate the migration process. The notebook has three cells:
+- Cell 1
+```python
+import pandas as pd
+import plotly.express as px
+
+file_path = 'clean_tweets.csv'
+df = pd.read_csv(file_path)
+df
+```
+- Cell 2
+```python
+df_projection = df[['tweet_id', 'create_at_month']]
+df_aggregated = df_projection.groupby('create_at_month').agg(**{'#tweets': ('tweet_id', 'count')}).reset_index()
+df_sorted = df_aggregated.sort_values(by='create_at_month', ascending=True)
+fig = px.bar(df_sorted,
+             x='create_at_month',
+             y='#tweets',
+             color='#tweets',
+             color_continuous_scale='thermal',
+             labels={'create_at_month': 'Month', '#tweets': '# of Tweets'})
+fig.show()
+```
+- Cell 3
+```python
+df['text_length'] = df['text'].astype(str).str.len()
+length_stats = df['text_length'].agg(['min', 'max', 'mean'])
+print(length_stats)
+```
+
+### 2.1. Identify the data files and upload them to a Texera dataset
+From cell 1, we see the notebook reads `clean_tweets.csv`.
+```python
+#...
+file_path = 'clean_tweets.csv'
+df = pd.read_csv(file_path)
+df
+```
+
+To let Texera read the same file, create a dataset in Texera, drag-and-drop the CSV file into it, and create a version:
+(TODO: add the GIF)
+
+
+
+### 2.2. Read the source data using data input operators
+After the file is in a dataset, create a workflow and add a data-input operator that reads the file. 
+
+Because the file is CSV, we should use **CSVFileScanOperator** and specify the file path. Running the workflow should display the same table as Cell1 in the result panel.
+(TODO: add the GIF)
+
+After this step, we have succesfully converted the cell 1 into an operator within the Texera workflow.
+
+### 2.3. Migrate data processing logic into operators and links
+#### Case 1: Use native operators for common processing logics
+Cell 2 performs a sequence of operations after reading the data source: projection to keep only two columns, aggregation to calculate the number of tweets per month, sort based on count, and then visualizing using the bar chart:
+```python
+df_projection = df[['tweet_id', 'create_at_month']]
+df_aggregated = df_projection.groupby('create_at_month').agg(**{'#tweets': ('tweet_id', 'count')}).reset_index()
+df_sorted = df_aggregated.sort_values(by='create_at_month', ascending=True)
+fig = px.bar(df_sorted,
+             x='create_at_month',
+             y='#tweets',
+             color='#tweets',
+             color_continuous_scale='thermal',
+             labels={'create_at_month': 'Month', '#tweets': '# of Tweets'})
+fig.show()
+```
+These operations are very common in data science pipelines. And Texera provides several native operators that have the exact same functionalities and are easy to use:
+* **Projection operator** → `df[['tweet_id', 'create_at_month']]`  
+* **Aggregate operator** → `groupby('create_at_month').agg(...).reset_index()`  
+* **Sort operator** → `sort_values(by='create_at_month', ascending=True)`
+* **Barchart operator** → `px.bar(...)`
+
+Therefore, we can drag-n-drop these operators out, connect them sequentially after the CSVFileScan. Running the workflow should display the same bar chart as in Cell 2.
+
+Now we have successfully migrated the cell 2 into Texera.
+
+#### Case 2: Use UDF operators for complex processing logics
+According to cell 3, a new column is added to the original tweets data table to represent the length of the text column. After that, min, max, mean of the text_length column are calculated. 
+```python
+df['text_length'] = df['text'].astype(str).str.len()
+length_stats = df['text_length'].agg(['min', 'max', 'mean'])
+print(length_stats.rename({'min': 'min_len', 'max': 'max_len', 'mean': 'avg_len'}))
+```
+
+For code that involves column addition/removal and other complex data operations, Texera support UDF operators that allows users to write custom logics as an operator that processes the data.
+
+In this example, we can add a **PythonUDF operator** **after** the CSVScanOperator. Inside the UDF we use TableAPI as it involves the table-level column addition. Since in the `pytexera` package, Table supports most of the pandas Dataframe APIs, so we can simply adjust the code in Cell 3 and put it into UDF as the processing logic. There are two ways to show the final result:
+1. Use `print` statement in the UDF code block. The result will be shown in the "Console" tab:
+```python
+from typing import Iterator, Optional
+from pytexera import *
+import pandas as pd
+class TextLengthStatsOperator(UDFTableOperator):
+    @overrides
+    def process_table(self, table: Table, port: int) -> Iterator[Optional[TableLike]]:
+        # add a new column text_length
+        table['text_length'] = table['text'].astype(str).str.len()
+
+        # Aggregate min, max, and mean
+        length_stats = table['text_length'].agg(['min', 'max', 'mean'])
+        print(length_stats)
+        yield None
+```
+![Screenshot 2025-07-10 at 4.30.28 PM](https://hackmd.io/_uploads/r1_7T66Bgg.png)
+
+
+2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream. The result will be shown in the "Result" tab:
+```python
+from typing import Iterator, Optional
+from pytexera import *
+import pandas as pd
+class TextLengthStatsOperator(UDFTableOperator):
+    @overrides
+    def process_table(self, table: Table, port: int) -> Iterator[Optional[TableLike]]:
+        # add a new column text_length
+        table['text_length'] = table['text'].astype(str).str.len()
+
+        # Aggregate min, max, and mean
+        length_stats = table['text_length'].agg(['min', 'max', 'mean'])
+        yield length_stats
+```
+![Screenshot 2025-07-10 at 4.28.59 PM](https://hackmd.io/_uploads/rkqRn6prll.png)
+
+
+If you choose this path, declare the output schema in the operator panel so Texera knows the data types:
+![Screenshot 2025-07-10 at 3.33.17 PM](https://hackmd.io/_uploads/HkFayTargg.png)
+
+
+### Step 4: Annotate some operators as ‘View Result’ to display the same results as Notebook
+Jupyter displays the output of every cell, whereas Texera shows only sink-operator outputs by default.
+
+To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow: (TODO: add a GIF)
+
+Texera will now persist that operator’s output in the result panel just as Jupyter would. 
+
+![Screenshot 2025-07-10 at 4.22.14 PM](https://hackmd.io/_uploads/HJvEjp6Heg.png)
+
+## 3. Tips
+Here are some tips you may refer to during the migration
+
+**Utilize Texera native operators as much as possible**
+Texera contains more than 110 built-in operators that cover data loading, cleaning, wrangling, visualization, and AI/ML. Replacing custom code with native operators makes workflows clearer and usually improves performance.
+
+
+**Identify the data dependencies in the Python code in order to connect operators**
+In Texera, data flows strictly along links. Before wiring operators, review the notebook to understand which variables feeds which; then reproduce those dependencies via links so the executions matches the original notebook.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
