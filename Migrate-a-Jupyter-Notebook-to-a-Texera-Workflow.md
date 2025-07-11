@@ -120,7 +120,7 @@ class TextLengthStatsOperator(UDFTableOperator):
         print(length_stats)
         yield None
 ```
-<img width="1549" height="742" alt="Screenshot 2025-07-10 at 4 30 28 PM" src="https://github.com/user-attachments/assets/77bb0de3-7e9f-4f44-ac73-1f29e34a7401" />
+<img width="1600" height="742" alt="Screenshot 2025-07-10 at 4 30 28 PM" src="https://github.com/user-attachments/assets/77bb0de3-7e9f-4f44-ac73-1f29e34a7401" />
 
 2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream (make sure to declare the output schema in the operator panel). The result will be shown in the "Result" tab:
 ```python
@@ -137,7 +137,7 @@ class TextLengthStatsOperator(UDFTableOperator):
         length_stats = table['text_length'].agg(['min', 'max', 'mean'])
         yield length_stats
 ```
-<img width="1375" height="757" alt="Screenshot 2025-07-10 at 9 38 24 PM" src="https://github.com/user-attachments/assets/d246f929-e6b9-4828-afc2-4ae3eae92847" />
+<img width="1600" height="757" alt="Screenshot 2025-07-10 at 9 38 24 PM" src="https://github.com/user-attachments/assets/d246f929-e6b9-4828-afc2-4ae3eae92847" />
 
 
 ### Step 4: Annotate some operators as ‘View Result’ to display the same results as Notebook
@@ -146,7 +146,7 @@ Jupyter displays the output of every cell, whereas Texera shows only sink-operat
 To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow: (TODO: add a GIF)
 
 Texera will now persist that operator’s output in the result panel. 
-<img width="1376" height="767" alt="Screenshot 2025-07-10 at 9 41 25 PM" src="https://github.com/user-attachments/assets/9e600e5f-f2a9-41dc-a8a5-9f261d45ac43" />
+<img width="1600" height="767" alt="Screenshot 2025-07-10 at 9 41 25 PM" src="https://github.com/user-attachments/assets/9e600e5f-f2a9-41dc-a8a5-9f261d45ac43" />
 
 
 ## 3. Tips
