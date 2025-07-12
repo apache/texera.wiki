@@ -1,6 +1,4 @@
-# Migrate a Jupyter Notebook to a Texera Workflow
-
-This document provides you with some guidelines on how to migrate a Jupyter notebook to a Texera workflow.
+This document provides the guidelines on how to migrate a Jupyter notebook to a Texera workflow.
 
 ## 1. Overview
 Jupyter Notebook is an open-source, browser-based environment for interactive computing that blends executable code with rich media in a single document. Work is organized into discrete cells that can be run individually, with each cell’s output persisted in the notebook.
@@ -45,6 +43,9 @@ df['text_length'] = df['text'].astype(str).str.len()
 length_stats = df['text_length'].agg(['min', 'max', 'mean'])
 print(length_stats)
 ```
+Below is the screenshot of the notebook after the execution:
+<img width="1500" height="800" alt="Screenshot 2025-07-07 at 2 29 03 PM" src="https://github.com/user-attachments/assets/6c821187-22f7-4f91-bf6a-f946100a964e" />
+
 
 ### 2.1. Identify the data files and upload them to a Texera dataset
 From cell 1, we see the notebook reads `clean_tweets.csv`.
@@ -56,17 +57,22 @@ df
 ```
 
 To let Texera read the same file, create a dataset in Texera, drag-and-drop the CSV file into it, and create a version:
-(TODO: add the GIF)
+
+<img width="1200" height="500" alt="Screenshot 2025-07-11 at 10 28 57 PM" src="https://github.com/user-attachments/assets/f6913e36-0f5b-4506-8096-6c1b61af694d" />
+<img width="1200" height="500" alt="Screenshot 2025-07-11 at 10 33 19 PM" src="https://github.com/user-attachments/assets/49b0eeee-8aad-4683-86d8-8540e7021220" />
+
 
 
 
 ### 2.2. Read the source data using data input operators
 After the file is in a dataset, create a workflow and add a data-input operator that reads the file. 
 
-Because the file is CSV, we should use **CSVFileScanOperator** and specify the file path. Running the workflow should display the same table as Cell1 in the result panel.
-(TODO: add the GIF)
+Because the file is CSV, we should use **CSVFileScanOperator** and specify the file path. Running the workflow should display the same table as Cell 1 in the result panel:
+![2025-07-10 13 53 56](https://github.com/user-attachments/assets/5efa28b6-3e72-488a-8abf-a001a5e6136d)
 
-After this step, we have succesfully converted the cell 1 into an operator within the Texera workflow.
+
+
+After this step, we have successfully converted the cell 1 into an operator within the Texera workflow.
 
 ### 2.3. Migrate data processing logic into operators and links
 #### Case 1: Use native operators for common processing logics
@@ -90,6 +96,8 @@ These operations are very common in data science pipelines. And Texera provides 
 * **Barchart operator** → `px.bar(...)`
 
 Therefore, we can drag-n-drop these operators out, connect them sequentially after the CSVFileScan. Running the workflow should display the same bar chart as in Cell 2.
+
+![2025-07-10 13 55 12](https://github.com/user-attachments/assets/46b0481b-f9ac-40dd-8c83-ae0a4781b397)
 
 Now we have successfully migrated the cell 2 into Texera.
 
@@ -143,20 +151,21 @@ class TextLengthStatsOperator(UDFTableOperator):
 ### Step 4: Annotate some operators as ‘View Result’ to display the same results as Notebook
 Jupyter displays the output of every cell, whereas Texera shows only sink-operator outputs by default.
 
-To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow: (TODO: add a GIF)
+To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow:
+
+![2025-07-10 16 20 50](https://github.com/user-attachments/assets/e2238f32-8b12-4e2a-ae5d-8eb8506edbee)
 
 Texera will now persist that operator’s output in the result panel. 
 <img width="1600" height="767" alt="Screenshot 2025-07-10 at 9 41 25 PM" src="https://github.com/user-attachments/assets/9e600e5f-f2a9-41dc-a8a5-9f261d45ac43" />
 
 
 ## 3. Tips
-Here are some tips you may refer to during the migration
 
-**Utilize Texera native operators as much as possible**
+- **Utilize Texera native operators as much as possible**
 Texera contains more than 110 built-in operators that cover data loading, cleaning, wrangling, visualization, and AI/ML. Replacing custom code with native operators makes workflows clearer and usually improves performance.
 
 
-**Identify the data dependencies in the Python code in order to connect operators**
+- **Identify the data dependencies in the Python code in order to connect operators**
 In Texera, data flows strictly along links. Before wiring operators, review the notebook to understand which variables feeds which; then reproduce those dependencies via links so the executions matches the original notebook.
 
 
