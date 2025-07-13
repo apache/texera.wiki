@@ -1,15 +1,15 @@
-This document provides the guidelines on how to migrate a Jupyter notebook to a Texera workflow.
+This document provides guidelines on how to migrate a Jupyter notebook to a Texera workflow.
 
 ## 1. Overview
 Jupyter Notebook is an open-source, browser-based environment for interactive computing that blends executable code with rich media in a single document. Work is organized into discrete cells that can be run individually, with each cell’s output persisted in the notebook.
 
-Texera Workflow provides an operator-centric abstraction for data-science pipelines. A workflow is defined as a directed acyclic graph (DAG) in which every node is an operator—such as CSV Scan, Projection, Filter, Aggregate, Python UDF, or ML Model—and edges represent the flow of data between them.
+A Texera workflow provides an operator-centric abstraction for data-science pipelines. A workflow is a directed acyclic graph (DAG) in which every node is an operator, such as CSV Scan, Projection, Filter, Aggregate, Python UDF, or ML Model, and an edge represents the flow of data between operators.
 
 Migrating notebook code into Texera operators, then wiring those operators with links, transforms ad-hoc analyses into shareable, pipeline-oriented workflows that enable collaboration and scalable execution.
 
 
 
-## 2. Example: convert tweet analysis notebook into a workflow
+## 2. Example: convert a "tweet analysis" notebook into a workflow
 
 > The [notebook](https://hub.texera.io/dashboard/user/dataset/124), [dataset](https://hub.texera.io/dashboard/user/dataset/124) and [workflow](https://hub.texera.io/dashboard/user/workspace/1162) in this example are available on [TexeraHub](https://hub.texera.io/dashboard/about).
 
