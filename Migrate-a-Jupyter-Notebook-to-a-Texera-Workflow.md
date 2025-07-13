@@ -95,23 +95,23 @@ These operations are very common in data science pipelines. And Texera provides 
 * **Sort operator** → `sort_values(by='create_at_month', ascending=True)`
 * **Barchart operator** → `px.bar(...)`
 
-Therefore, we can drag-n-drop these operators out, connect them sequentially after the CSVFileScan. Running the workflow should display the same bar chart as in Cell 2.
+Therefore, we can drag-n-drop these operators, connect them after the CSVFileScan. Running the workflow should display the same bar chart as in Cell 2.
 
 ![2025-07-10 13 55 12](https://github.com/user-attachments/assets/46b0481b-f9ac-40dd-8c83-ae0a4781b397)
 
-Now we have successfully migrated the cell 2 into Texera.
+Now we have successfully migrate cell 2 into Texera.
 
-#### Case 2: Use UDF operators for complex processing logics
-According to cell 3, a new column is added to the original tweets data table to represent the length of the text column. After that, min, max, mean of the text_length column are calculated. 
+#### Case 2: Use UDF operators for complex processing logic
+According to cell 3, a new column is added to the original tweet data table to represent the length of the text column. After that, min, max, mean of the text_length column are calculated. 
 ```python
 df['text_length'] = df['text'].astype(str).str.len()
 length_stats = df['text_length'].agg(['min', 'max', 'mean'])
 print(length_stats.rename({'min': 'min_len', 'max': 'max_len', 'mean': 'avg_len'}))
 ```
 
-For code that involves column addition/removal and other complex data operations, Texera support UDF operators that allows users to write custom logics as an operator that processes the data.
+For code that involves column addition/removal and other complex data operations, Texera supports UDF operators that allow users to write custom logic as an operator that processes the data.
 
-In this example, we can add a **PythonUDF operator** **after** the CSVScanOperator. Inside the UDF we use TableAPI as it involves the table-level column addition. Since in the `pytexera` package, Table supports most of the pandas Dataframe APIs, so we can simply adjust the code in Cell 3 and put it into UDF as the processing logic. There are two ways to show the final result:
+In this example, we can add a **PythonUDF operator** **after** the CSVScanOperator. Inside the UDF we use TableAPI as it involves the table-level column addition. Since in the `pytexera` package, Table supports most of the pandas Dataframe APIs, we can simply adjust the code in Cell 3 and put it into UDF as the processing logic. There are two ways to show the final result:
 1. Use `print` statement in the UDF code block. The result will be shown in the "Console" tab:
 ```python
 from typing import Iterator, Optional
@@ -130,7 +130,7 @@ class TextLengthStatsOperator(UDFTableOperator):
 ```
 <img width="1600" height="742" alt="Screenshot 2025-07-10 at 4 30 28 PM" src="https://github.com/user-attachments/assets/77bb0de3-7e9f-4f44-ac73-1f29e34a7401" />
 
-2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream (make sure to declare the output schema in the operator panel). The result will be shown in the "Result" tab:
+2. Yield the result as a table with columns `min`, `max`, and `mean` to the downstream. Make sure to declare the output schema in the operator panel. The result will be shown in the "Result" tab:
 ```python
 from typing import Iterator, Optional
 from pytexera import *
@@ -151,11 +151,11 @@ class TextLengthStatsOperator(UDFTableOperator):
 ### Step 4: Annotate some operators as ‘View Result’ to display the same results as Notebook
 Jupyter displays the output of every cell, whereas Texera shows only sink-operator outputs by default.
 
-To view intermediate result, for example, the result after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow:
+To view intermediate results, for example, the results after SortOperator, right-click the operator, select "View Result" shown in the drop-down menu, and re-run the workflow:
 
 ![2025-07-10 16 20 50](https://github.com/user-attachments/assets/e2238f32-8b12-4e2a-ae5d-8eb8506edbee)
 
-Texera will now persist that operator’s output in the result panel. 
+Texera will now show the operator’s output in the result panel. 
 <img width="1600" height="767" alt="Screenshot 2025-07-10 at 9 41 25 PM" src="https://github.com/user-attachments/assets/9e600e5f-f2a9-41dc-a8a5-9f261d45ac43" />
 
 
