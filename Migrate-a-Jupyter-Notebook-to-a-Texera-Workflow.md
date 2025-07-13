@@ -162,11 +162,13 @@ Texera will now show the operator’s output in the result panel.
 ## 3. Tips
 
 - **Utilize Texera native operators as much as possible**
+
 Texera contains more than 110 built-in operators that cover data loading, cleaning, wrangling, visualization, and AI/ML. Replacing custom code with native operators makes workflows clearer and usually improves performance.
 
 
 - **Identify the data dependencies in the Python code in order to connect operators**
-In Texera, data flows strictly along links. Before wiring operators, review the notebook to understand which variables feeds which; then reproduce those dependencies via links so the executions matches the original notebook.
+
+In Texera, data flows along links. Before wiring operators, review the notebook to understand which variables feed which; then reproduce those dependencies via links so the executions matches the original notebook.
 
 
 
