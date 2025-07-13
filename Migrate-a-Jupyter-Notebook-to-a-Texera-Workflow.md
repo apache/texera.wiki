@@ -72,10 +72,10 @@ Because the file is CSV, we should use **CSVFileScanOperator** and specify the f
 
 
 
-After this step, we have successfully converted the cell 1 into an operator within the Texera workflow.
+After this step, we have successfully converted cell 1 into a Texera operator.
 
-### 2.3. Migrate data processing logic into operators and links
-#### Case 1: Use native operators for common processing logics
+### 2.3. Migrate data-processing logic into operators and links
+#### Case 1: Use native operators for common processing logic
 Cell 2 performs a sequence of operations after reading the data source: projection to keep only two columns, aggregation to calculate the number of tweets per month, sort based on count, and then visualizing using the bar chart:
 ```python
 df_projection = df[['tweet_id', 'create_at_month']]
