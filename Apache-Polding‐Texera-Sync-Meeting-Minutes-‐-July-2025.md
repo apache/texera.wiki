@@ -2,7 +2,7 @@
 
 **Date:** July 30, 2025  
 **Chair:** Chen Li  
-**Participants:** Chen Li, Anzhi Zhang, Seongjin Yoon, Yichen Ren, Ali Risheh, Yicong Huang, Yunyan Ding, Meng Wang, Matthew Ball, Sarah Asad, Xinyuan Lin, Ryan Zhang, Dhriti Soni
+**Participants:** Chen Li, Anzhi Zhang, Seongjin Yoon, Yichen Ren, Ali Risheh, Yicong Huang, Yunyan Ding, Meng Wang, Matthew Ball, Sarah Asad, Xinyuan Lin, Ryan Zhang, Dhriti Soni, Jae Yun Kim
 
 ## 1. Apache Incubation Status Overview
 
