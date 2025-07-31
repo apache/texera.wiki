@@ -6,49 +6,64 @@
 
 ## 1. Apache Incubation Status Overview
 
-- **Incubation Start Date:** April 12, 2025  
-- **Mentors Assigned:** 4  
-- **PPMC Members:** 13  
-- **Committers:** 13 (same as PPMC)  
-- **External Contributors:** 100+  
-- **System Architecture:** Cloud Infrastructure  
-- **Project Logo:** New logo based on a peacock motif  
-- **Website:** [https://texera.io](https://texera.io)  
-- **Tutorial Videos** are being developed to onboard new users.  
+- **Incubation Start Date:** April 12, 2025
+- **Mentors Assigned:** 4
+- **PPMC Members:** 13
+- **Committers:** 13 (same as PPMC)
+- **External Contributors:** 100+
+- **System Architecture:** Cloud Infrastructure
+- **Project Logo:** New logo based on a peacock motif
+- **Website:** [https://texera.io](https://texera.io)
+- **Tutorial Videos** are being developed to onboard new users.
 - **Use Cases from the Medical Domain**, including NIH and ADA data pipelines, are being documented and integrated.
 
 ---
 
-## Updates
-* We deployed our software on AWS EKS and could scale it for over 20 students.
-* Share write access of a computing unit between users.
-* Add sklearn training operators.
-* Allow dynamic configuration on the UI.
-* Improve UI for operator-port metrics.
-* Add a configuration "max-concurrent-regions".
-* Improve the performance of retrieving hub resources.
-* Outreach activities: 
-1- [Data Science for All](https://ds4all.ics.uci.edu/ds4all2025/) with 34 students from high-schools and community colleges. We used hub.texera.io to teach data science and AI/ML. 
-2- Teaching data science to middle school students in 7/21/2025 with 32 students
-3- Online summer camp for teaching data science for biology for undergraduate and graduate students with low to no background in coding.
-4- The platform is now deployed in department of Ophthalmology in UCI
+## 2. Recent Accomplishments
 
+### Core System Enhancements
 
-TODO for Ali: add slide 14 about role explanation
+* **Cloud Deployment:** Successfully deployed Texera on AWS EKS, demonstrating scalability for over 20 concurrent students.
+* **Collaborative Features:** Implemented shared write access for computing units among different users.
+* **Machine Learning Integration:** Added new operators for `scikit-learn` model training.
+* **User Experience (UI/UX):**
+    * Enabled dynamic workflow configuration directly from the user interface.
+    * Improved UI for displaying operator and port-level metrics.
+    * Enhanced performance for retrieving resources from the Texera Hub.
+* **System Configuration:** Introduced a new configuration parameter, `max-concurrent-regions`, to manage resource allocation.
 
-## 2. Incubation Graduation Requirements and Status
+### Community and Outreach
 
-### TODO 1: Software Grant Agreement (SGA)
-- **Status:** UCI License office and Chen Li signed the copyright release form and waiting for Apache feedback
+* **Data Science for All ([DS4ALL](https://ds4all.ics.uci.edu/ds4all2025/)):** Utilized `hub.texera.io` to teach data science and AI/ML concepts to 34 students from high schools and community colleges.
+* **Middle School Program:** Taught a data science workshop to 32 middle school students on July 21, 2025.
+* **Biology Summer Camp:** Hosted an online summer camp on data science for biology, targeting undergraduate and graduate students with limited coding backgrounds.
+* **Academic Deployment:** The platform is now officially deployed and in use at the UCI Department of Ophthalmology.
 
-### TODO 2: Documentation
-- **Ongoing:** Need to consolidate user guides, developer setup, and governance policies in Apache-compliant format. We checked systems like Flink and Spark to use the easiest way to load the information both in source and website if needed. We are also looking at solutions for the users to provide documentation for their datasets.
+## 3. Project Roles and Responsibilities
 
+The Texera project follows the standard Apache meritocracy model. The table below outlines the key roles, their permissions, and the process for joining.
 
-### TODO 3. Reporting Schedule
+| Role            | Key Permissions                                         | How to Join                                                |
+| :-------------- | :------------------------------------------------------ | :--------------------------------------------------------- |
+| **Contributor** | Submit issues & PRs, join discussions                   | Start contributing — no formal process required.           |
+| **Committer** | Merge PRs, push code, vote on code changes              | Voted in by the PPMC based on quality contributions.       |
+| **PPMC Member** | Governance, vote on releases & new committers/PPMC      | Voted in by current PPMC members.                          |
+| **Mentor** | Guide the project, oversee releases, ensure Apache policies followed | Appointed by the Incubator PMC; must be an experienced ASF member. |
 
-- **Next Monthly Report Due:** August 06, 2025  
-    Next sync meeting will be at end of August, to sync and discuss about August report.
-- **Quarterly Reporting Starts:** November 2025
+## 4. Incubation Graduation Action Items
 
+### Software Grant Agreement (SGA)
 
+* **Status:** **In Progress**
+* **Details:** The copyright release form has been signed by the UCI Licensing Office and Chen Li. We are currently awaiting feedback from the Apache Foundation.
+
+### Documentation
+
+* **Status:** **In Progress**
+* **Details:** Work is underway to consolidate user guides, developer setup instructions, and governance policies into an Apache-compliant format. We are analyzing the documentation structures of projects like Apache Flink and Spark to ensure an optimal user experience. We are also exploring solutions for community-contributed documentation for public datasets.
+
+### Reporting Schedule
+
+* **Next Monthly Report Due:** August 6, 2025
+* **Next Sync Meeting:** A meeting will be held at the end of August to prepare the August report.
+* **First Quarterly Report Due:** November 2025
