@@ -65,5 +65,5 @@ The Texera project follows the standard Apache meritocracy model. The table belo
 ### Reporting Schedule
 
 * **Next Monthly Report Due:** August 6, 2025
-* **Next Sync Meeting:** A meeting will be held at the end of August to prepare the August report.
+* **Next Sync Meeting:** A meeting will be held at the end of August to prepare the September report.
 * **First Quarterly Report Due:** November 2025
