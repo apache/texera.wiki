@@ -1,5 +1,5 @@
 # Project Lead
-![Chen Li](https://docs.google.com/drawings/d/1PIQwRDWhX66nWYO1hAGn7DA3T5KnARz5S-FKeiJzHvs/pub?w=200&h=200)  
+![Chen Li](https://chenli.ics.uci.edu/wp-content/uploads/2022/11/chen-li.png)  
 [Chen Li](https://github.com/chenlica)  
 
 
