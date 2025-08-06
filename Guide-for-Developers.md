@@ -205,12 +205,6 @@ This will generate proto-specified codes. And the IntelliJ indexing should start
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
-### Your PR should pass scalafix check (lint) and scalafmt check. 
-- To check lint, under `core` run command `sbt "scalafixAll --check"`; to fix lint issues, run `sbt scalafixAll`.
-- To check format, under `core` run command `sbt scalafmtCheckAll`; to fix format, run `sbt scalafmtAll`. 
-- When you need to execute both, scalafmt is supposed to be executed after scalafix.
-
-
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes:
@@ -261,13 +255,6 @@ cd texera
 pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.txt -r core/amber/r-requirements.txt
 ```
 
-### Testing the backend
-1. The test framework is `scalatest`, for the amber engine, tests are located under `core/amber/src/test`; for `WorkflowCompilingService`, tests are located under `core/workflow-compiling-service`. You can find unit tests and e2e tests.
-2. To execute it, navigate to `core` directory in the command line and execute `sbt test`.
-3. If using IntelliJ to execute the test cases please make sure to be at the correct working directory.
-* For the amber engine's tests, the working directory should be `core/amber`
-* For the other services' tests, the working directory should be `core`
-
 </details>
 
 
@@ -303,17 +290,6 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
 
-### Testing the frontend 
-Before merging your code to the master branch, you need to pass the existing unit tests first.
-1. Open a command line. Navigate to the `core/gui` directory.
-2. Start the test:
-```
-ng test --watch=false
-```
-3. Wait for some time and the test will get started.
-You should also write some unit tests to cover your code. When others need to change your code, they will have to pass these unit tests so that you can keep your features safe.
-The unit tests should be written inside `.spec.ts` file. 
-
 ### Launch Frontend in the production environment
 
 Run the following command
@@ -323,12 +299,6 @@ yarn run build
 This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
 
-### Formatting frontend code
-Run the following command
-```
-yarn format:fix
-```
-This command will fix the formatting of the frontend code.
 </details>
 
 
