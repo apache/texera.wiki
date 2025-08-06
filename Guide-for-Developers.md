@@ -208,13 +208,13 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes:
-- `ConfigService`: host the system configurations to let the frontend retrieve these configurations.
-- `TexeraWebApplication`: provide user login, community resources read & write, and loading of available operators metadata.
-- `FileService`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
-- `WorkflowCompilingService`: propagate the schema and check for static errors during the workflow constructing.
-- `ComputingUnitMaster`: manage workflow execution, and serve as the master node of the computing cluster. **It must start before `ComputingUnitWorker` can start**.
-- `ComputingUnitWorker`: a worker node in the computing cluster. (It is not a web server)
-- `ComputingUnitManagingService`: manages the lifecycle of different types of computing units, and their connections to users' frontend
+- `ConfigService` in `core/config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala`: host the system configurations to let the frontend retrieve these configurations.
+- `TexeraWebApplication` in `core/amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`: provide user login, community resources read & write, and loading of available operators metadata.
+- `FileService` in `core/file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
+- `WorkflowCompilingService` in `core/workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala`: propagate the schema and check for static errors during the workflow constructing.
+- `ComputingUnitMaster` in `core/amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala`: manage workflow execution, and serve as the master node of the computing cluster. **It must start before `ComputingUnitWorker` can start**.
+- `ComputingUnitWorker` in `core/amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala`: a worker node in the computing cluster. (It is not a web server)
+- `ComputingUnitManagingService` in `core/computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala`: manages the lifecycle of different types of computing units, and their connections to users' frontend
 
 To run each of the above web service, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
 
