@@ -6,7 +6,14 @@ Follow these steps to transition your storage from MinIO to S3.
 
 ## 1. Create an S3 Bucket
 1. Create a bucket in AWS S3.
+
+<img width="2876" height="1529" alt="create-bucket" src="https://github.com/user-attachments/assets/9e51f0d1-1261-48ab-9571-eede57cb4908" />
+
+
 2. Leave all options as default, but ensure to **uncheck the box: "Block all public access"**.
+
+<img width="2816" height="1076" alt="access-by-public" src="https://github.com/user-attachments/assets/0988dd0f-d735-44e7-afbe-d435bfa9dfbe" />
+
 
 ---
 
@@ -34,13 +41,23 @@ Follow these steps to transition your storage from MinIO to S3.
         ]
     }
     ```
+    
+    An example S3 policy can be
+    
+<img width="2864" height="1514" alt="s3-policy" src="https://github.com/user-attachments/assets/9782903a-7259-4959-9f6a-f039cc986a91" />
+
 
 ---
 
 ## 3. Create a User
 1. Create a new user in AWS.
+
 2. Choose the option: **"Attach Policies Directly"**.
+
 3. In the **Permission Policies** section, check the box of that policy you just created to attach it to the new user.
+
+<img width="2878" height="1528" alt="attach-user-policy" src="https://github.com/user-attachments/assets/c01d1e78-ee27-491b-974b-953e17161fa0" />
+
 
 ---
 
@@ -75,6 +92,10 @@ Follow these steps to transition your storage from MinIO to S3.
     }
     ```
     
+
+    
+<img width="2879" height="1540" alt="bucket-policy" src="https://github.com/user-attachments/assets/101b4920-a844-4269-85ba-28d31e711072" />
+
     *(for user ARN, you can find it by clicking on the user that you created and navigate to "summary" section on the top. ARN is on the top left)*
 
 ---
@@ -106,12 +127,19 @@ Follow these steps to transition your storage from MinIO to S3.
         }
     ]
     ```
+    
+
+<img width="2879" height="1525" alt="CORS-config" src="https://github.com/user-attachments/assets/202ba5fe-9115-4b33-98f3-a63d94fe17fc" />
 
 ---
 
 ## 6. Generate Access Keys
 1. Generate an **Access Key** and a **Secret Access Key** for the user.
+
 2. Select the option: **"Application running outside AWS"**.
+
+
+<img width="2877" height="1524" alt="access-key" src="https://github.com/user-attachments/assets/4f16d994-a5ab-4995-bb94-839925c26edc" />
 
 ---
 
@@ -136,6 +164,9 @@ Follow these steps to transition your storage from MinIO to S3.
             secret_access_key: SECRETACCESSKEYSAMPLE  # Replace with your AWS secret access key
     ```
 
+<img width="2019" height="1151" alt="lakefs-policy" src="https://github.com/user-attachments/assets/1a27a470-7f7e-4a2a-acf8-d47d0a5ee345" />
+
+
 3. Scroll down to the **`texeraEnvVars`** section and add the following environment variables:
 
     ```yaml
@@ -154,6 +185,9 @@ Follow these steps to transition your storage from MinIO to S3.
     - name: STORAGE_LAKEFS_BLOCK_STORAGE_BUCKET_NAME
       value: "texera-user6"  # Replace with your S3 bucket name
     ```
+    
+<img width="1864" height="1151" alt="texera-env-config" src="https://github.com/user-attachments/assets/bbede892-77ac-43a4-993e-8c242a3c0126" />
+
 
 ---
 
