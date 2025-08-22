@@ -286,7 +286,7 @@ Before you start, make sure the backend services are all running.
 Enable Yarn 4.5.1 and install gui dependencies:
 ```console
 cd core
-corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd core/gui set version 4.5.1
+corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd gui set version 4.5.1
 
 cd gui
 yarn install
