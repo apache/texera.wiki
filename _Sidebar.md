@@ -14,7 +14,7 @@
 
 [Step 5 - Guide to Implement a Python Native Operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
 
-[Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/Texera/texera/wiki/Guide-to-Raise-a-Pull-Request-(PR))
+[Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/apache/texera/blob/main/CONTRIBUTING.md)
 
 
 [Interesting and Important reads](https://github.com/Texera/texera/wiki/Interesting-and-Important-reads)
