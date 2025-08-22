@@ -202,12 +202,12 @@ This will generate proto-specified codes. And the IntelliJ indexing should start
 
 <img width="516" alt="Screenshot 2025-06-16 at 3 35 12 PM" src="https://github.com/user-attachments/assets/ee971b8e-77ae-44d1-8017-fdc8988b4e91" />
 
-5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Use scalafmt formatted".
+5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Enable".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
-Currently we have couple of micro services for different purposes:
+Currently we have couple of micro services for different purposes. If one microservice failed after running, it may have dependency to another microservice, so wait for other ones to start, also make sure to run LakeFS docker compose:
 - `ConfigService` in `core/config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala`: host the system configurations to let the frontend retrieve these configurations.
 - `TexeraWebApplication` in `core/amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`: provide user login, community resources read & write, and loading of available operators metadata.
 - `FileService` in `core/file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
