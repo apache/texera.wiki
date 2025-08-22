@@ -120,6 +120,19 @@ Do the following changes to the configuration files:
      }
  }
 ```
+Also, use your Postgres credentials.
+```diff
+    jdbc {
+
+-        username = "postgres"
++        username = <Postgres username you have>
+        username = ${?STORAGE_JDBC_USERNAME}
+
+-        password = ""
++        password = <Postgres password you have>
+        password = ${?STORAGE_JDBC_PASSWORD}
+    }
+```
 
 - Edit `core/config/src/main/resources/user-system.conf` to enable the user-system:
 ```diff
@@ -249,7 +262,7 @@ scripts/terminate-daemon.sh
 
 ### Enable Python-based Operators
 
-Texera has lots of Python-based operators like visualizations, and UDF operators. To enable them, install python dependencies by executing:
+Texera has lots of Python-based operators like visualizations, and UDF operators. To enable them, install python dependencies by executing, you also need to install R in your system:
 ```console
 cd texera
 pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.txt -r core/amber/r-requirements.txt
