@@ -231,6 +231,7 @@ Currently we have couple of micro services for different purposes. If one micros
 
 To run each of the above web service, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
 
+In addition to the microservices, you need to run the `JooqCodeGenerator` located at `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
 
 For `TexeraWebApplication`, the following message indicates that it is successfully running:
 ```
