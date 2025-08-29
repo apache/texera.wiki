@@ -218,6 +218,8 @@ This will generate proto-specified codes. And the IntelliJ indexing should start
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Enable".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
+6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
+
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes. If one microservice failed after running, it may have dependency to another microservice, so wait for other ones to start, also make sure to run LakeFS docker compose:
@@ -230,8 +232,6 @@ Currently we have couple of micro services for different purposes. If one micros
 - `ComputingUnitManagingService` in `core/computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala`: manages the lifecycle of different types of computing units, and their connections to users' frontend
 
 To run each of the above web service, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
-
-In addition to the microservices, you need to run the `JooqCodeGenerator` located at `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
 
 For `TexeraWebApplication`, the following message indicates that it is successfully running:
 ```
