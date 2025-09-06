@@ -90,19 +90,7 @@ git clone git@github.com:Texera/texera.git
 ```
 
 Do the following changes to the configuration files:
-- Edit `core/config/src/main/resources/storage.conf` to set the catalog type to be `postgres`
-```diff
- storage {
-     # ...
-     iceberg {
-         catalog {
--            type = hadoop # either hadoop, rest, or postgres
-+            type = postgres
-         }
-     }
- }
-```
-Also, use your Postgres credentials.
+- Edit `core/config/src/main/resources/storage.conf` to use your Postgres credentials.
 ```diff
     jdbc {
 
