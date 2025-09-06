@@ -74,24 +74,6 @@ corepack enable
 corepack prepare yarn@4.5.1 --activate
 ```
 
-#### **winutils.exe (Windows users only)**
-Download the `hadoop-3.3.1/bin` folder from the [WinUtils GitHub repo](https://github.com/kontext-tech/winutils).
-
-Place the `bin` folder into your local Hadoop folder. For Texera, Hadoop is installed under:
- ```
-C:\Users\username\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\apache\hadoop
-```
-In your system variables, set `HADOOP_HOME` to that Hadoop root, and append` %HADOOP_HOME%\bin` to your `PATH`.
-
-Verify the installation by:
-```console
-winutils.exe
-```
-Create `C:\tmp` and run:
-```console
-winutils.exe chmod 777 C:\tmp
-```
-
 </details>
 
 <summary>
