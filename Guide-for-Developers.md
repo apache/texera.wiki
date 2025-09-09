@@ -293,13 +293,11 @@ This command will optimize the frontend code to make it run faster. This step wi
 
 </summary>
 
-This part is optional, you only need to do this if you are working on a specific task.
-
+This part is optional; you only need to do this if you are working on a specific task.
 
 ### To create a new database table and write queries using Java through Jooq
 1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
 2. Run `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` to generate the classes for the new table.
-3. Create a helper class under `core/amber/src/main/scala/edu/uci/ics/texera/web/resource/dashboard`.
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
