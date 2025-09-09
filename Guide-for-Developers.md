@@ -252,17 +252,6 @@ This is for developers that work on the frontend part of the project. This step 
 
 Before you start, make sure the backend services are all running.
 
-### Install Angular CLI
-
-Enable Yarn 4.5.1 and install gui dependencies:
-```console
-cd core
-corepack enable && corepack prepare yarn@4.5.1 --activate && yarn --cwd gui set version 4.5.1
-
-cd gui
-yarn install
-```
-
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
 ### Launch Frontend in IntelliJ for local development
