@@ -98,7 +98,7 @@ Do the following changes to the configuration files:
 +        username = <Postgres username you have>
         username = ${?STORAGE_JDBC_USERNAME}
 
--        password = ""
+-        password = "postgres"
 +        password = <Postgres password you have>
         password = ${?STORAGE_JDBC_PASSWORD}
     }
