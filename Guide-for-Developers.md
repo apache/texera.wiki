@@ -64,16 +64,6 @@ Verify the installation by:
 ```console
 ng version
 ```
-
-#### **Yarn**
-
-Install `yarn` package manager: https://classic.yarnpkg.com/en/docs/install/. Use Yarn@4.5.1.
-```console
-npm install -g yarn
-corepack enable
-corepack prepare yarn@4.5.1 --activate
-```
-
 </details>
 
 <summary>
@@ -251,6 +241,13 @@ pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.t
 This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
 
 Before you start, make sure the backend services are all running.
+
+### Install Angular CLI
+```console
+cd core
+cd gui
+yarn install
+```
 
 Ignore those warnings (warnings are usually marked in yellow color or start with `WARN`).
 
