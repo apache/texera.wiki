@@ -278,10 +278,9 @@ This command will optimize the frontend code to make it run faster. This step wi
 ## 3. Email Notification (Optional)
 </summary>
 
-1. Set `smtp` in `core/config/src/main/resources/user-system.conf`.
-2. Login to Texera with an admin account.
+1. Set `smtp` in `core/config/src/main/resources/user-system.conf`. You need an App password if the account has 2FA.
+2. Log in to Texera with an admin account.
 3. Open the Gmail dashboard under the admin tab.
-4. Authorize a Google account for sending emails.
 5. Send a test email.
 
 </details>
