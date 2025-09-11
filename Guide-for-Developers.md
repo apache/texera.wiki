@@ -130,11 +130,8 @@ Execute `core/scripts/sql/iceberg_postgres_catalog.sql`  to create the database 
 
 ### Setup the LakeFS+Minio locally
 
-Texera requires [LakeFS](https://lakefs.io/) and S3([Minio](https://min.io/docs/minio/kubernetes/upstream/index.html) is one of the implementations) as the dataset storage. Setting up these two storage services locally are required to make Texera's dataset feature functioning. You may also refer to [this PR](https://github.com/Texera/texera/pull/3296) to see how we introduce them as the underlying storage and the architecture.
+Texera requires [LakeFS](https://lakefs.io/) and S3([Minio](https://min.io/docs/minio/kubernetes/upstream/index.html) is one of the implementations) as the dataset storage. Setting up these two storage services locally are required to make Texera's dataset feature functioning.
 
-Here are two ways of setting up LakeFS+Minio:
-
-#### 1. Use Docker (Highly recommended for local development)
 Install [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-install/) which contains both docker engine and docker compose. Make sure you launch the Docker after installing it.
 
 In the terminal, enter the directory containing the docker-compose file:
@@ -149,13 +146,6 @@ Execute the following command to start LakeFS and Minio:
 docker compose up
 ```
 
-And you are all set for LakeFS+Minio!
-
-#### 2. Use Binary (Not recommended for local development)
-
-Refer to https://docs.lakefs.io/howto/deploy/ for how to deploy LakeFS, https://min.io/docs/minio/kubernetes/upstream/index.html for how to deploy Minio. Once you finish the deployment, you also need to change the related configurations in the `core/config/src/main/resources/storage.conf`
-
-Now you have successfully setup the storage services used by Texera.
 ### Import the Core project into IntelliJ
 
 
