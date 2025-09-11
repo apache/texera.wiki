@@ -13,10 +13,9 @@ export JAVA_HOME=$(/usr/libexec/java_home -v 11)
 ```
 On Windows, add a system environment variable called `JAVA_HOME` that points to the JDK directory.
 
-#### Python@3.10
+#### Python@3.12
 
-We recommended you to create a virtualenv (follow this [guide](https://virtualenv.pypa.io/en/latest/user_guide.html)) to get a new copy of Python. 
-  **Note**: if you are using Apple's new M1 chip, please install Python through [Anaconda](https://docs.anaconda.com/anaconda/install/mac-os/), then create a virtualenv with this version of Python. 
+Install Python 3.12 from the official site or your preferred package manager.
 
 #### **Git**
 
