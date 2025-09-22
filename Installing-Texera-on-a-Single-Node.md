@@ -40,7 +40,7 @@ Download [texera-single-node-release](https://github.com/apache/texera/releases/
 
 Go to the extracted directory using the following command:
 ```
-cd texera-single-node-release-1-0-0
+cd texera-single-node-release-1-1-0
 ```
 
 Run the following command to start Texera:
@@ -110,7 +110,7 @@ Before making any of the changes below, please [stop Texera](#stop) first. Once 
 All changes are to the `docker-compose.yml` file in the installation folder.
 
 ### Enable Support of the R Programming Language
-To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `single-node-release-1-0-0` to `single-node-release-1-0-0-R`.
+To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `single-node-release-1-1-0` to `single-node-release-1-1-0-R`.
 
 ### Run Texera on other ports
 By default, Texera uses:
