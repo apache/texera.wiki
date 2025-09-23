@@ -76,13 +76,12 @@ http://localhost:8080
 ```
 
 An account `texera` with password `texera` is already setup and pre-filled for you. You can click on the `Sign In` button to login: 
-
-<img width="1862" alt="Screenshot 2025-04-07 at 11 03 15 AM" src="https://github.com/user-attachments/assets/647c90c5-9f3f-4b77-a8fc-25a61e099bb5" />
+<img width="1000" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
 
 
 You should see the following page:
+<img width="1000" height="500" alt="texera-workspace" src="https://github.com/user-attachments/assets/fb90d706-9ee1-40c2-af67-0aad540d4718" />
 
-<img width="1707" alt="Screenshot 2025-04-04 at 11 22 39 AM" src="https://github.com/user-attachments/assets/9e9753d4-0f59-4340-962d-5f1828b2dff3" />
 
 > Note: Texera does NOT support R operators by default. To enable R support, refer to the [Advanced Settings](#advanced-settings) section.
 
