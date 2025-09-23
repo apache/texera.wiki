@@ -115,7 +115,7 @@ Before making any of the changes below, please [stop Texera](#stop) first. Once 
 All changes are to the `docker-compose.yml` file in the installation folder.
 
 ### Enable Support of the R Programming Language
-To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `single-node-release-1-1-0` to `single-node-release-1-1-0-R`.
+To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `release-1-1-0` to `release-1-1-0-R`.
 
 ### Run Texera on other ports
 By default, Texera uses:
