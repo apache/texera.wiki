@@ -50,6 +50,8 @@ docker compose up
 ```
 > If you see the error message like `unable to get image 'nginx:alpine': Cannot connect to the Docker daemon at unix:///Users/kunwoopark/.docker/run/docker.sock. Is the docker daemon running?`, please make sure Docker Desktop is installed and running
 
+> When you start Texera for the first time, it will take around 5 minutes to download needed images. If you enable the [R support](#advanced-settings), it will take around 20 minutes
+
 The system is ready when you see the following messages:
 ```
 ......
