@@ -18,7 +18,7 @@ You also need to install and launch Docker Desktop on your computer. Choose the 
 | Windows | [Docker Desktop for Windows](https://docs.docker.com/desktop/install/windows-install/) |
 | Linux | [Docker Desktop for Linux](https://docs.docker.com/desktop/install/linux-install/) |
 
-After installing Docker Desktop, verify that Docker and Docker Compose are available by running the following commands from the command line:
+After installing and launching Docker Desktop, verify that Docker and Docker Compose are available by running the following commands from the command line:
 ```bash
 docker --version
 docker compose version
@@ -48,10 +48,11 @@ Run the following command to start Texera:
 ```bash
 docker compose up
 ```
+> If you see the error message like `unable to get image 'nginx:alpine': Cannot connect to the Docker daemon at unix:///Users/kunwoopark/.docker/run/docker.sock. Is the docker daemon running?`, please make sure Docker Desktop is installed and running
 
 The system is ready when you see the following messages:
 ```
-...
+......
 texera-access-message              | ===============================================
 texera-access-message              | Texera is ready!
 texera-access-message              | ===============================================
@@ -64,6 +65,9 @@ texera-access-message              |     Username: texera
 texera-access-message              |     Password: texera
 texera-access-message              | 
 texera-access-message              | ===============================================
+......
+some health check messages
+......
 ```
 
 Open your browser and navigate to:
@@ -146,3 +150,10 @@ By default, Docker manages Texera's data locations. To change them to your own l
        o: bind
        device: /Users/johndoe/texera/data
    ```
+
+If you already launched texera and want to change the data locations, existing data volumes need to be recreated and override in the next boot-up, i.e. select `y` when running `docker compose up` again:
+```
+$ docker compose up
+? Volume "texera-single-node-release-1-1-0_workflow_result_data" exists but doesn't match configuration in compose file. Recreate (data will be lost)? (y/N)
+y // answer y to this prompt
+```
