@@ -34,13 +34,13 @@ Docker Compose version v2.23.0-desktop.1
 
 ## Download Texera Installer (a few kilobytes)
 
-Download [texera-single-node-release](https://github.com/apache/texera/releases/download/1.1.0/texera-single-node-release-1-1-0.zip) and extract it.
+Download [texera-single-node-release](https://github.com/apache/texera/releases/download/1.1.0/apache-texera-incubating-release-1-1-0-single-node.zip) and extract it.
 
 ## Launch Texera
 
 Go to the extracted directory using the following command:
 ```
-cd texera-single-node-release-1-1-0
+cd apache-texera-incubating-release-1-1-0-single-node
 ```
 
 Run the following command to start Texera:
