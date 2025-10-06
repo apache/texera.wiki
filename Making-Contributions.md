@@ -4,4 +4,4 @@ We welcome interested developers to participate in the project and make contribu
 1. Follow the steps in https://github.com/apache/texera/wiki to get on board and raise a pull request PR).  It will be reviewed by the team before it can be merged.
 1. Check issues in https://github.com/apache/texera/issues and see if you can fix some of them.  Focus on the easy ones first.
 
-After you make enough contributions, you will be promoted to a committer.  We may also add you to our Slack workspace.
+After you make enough contributions, you will be promoted to a committer.  If you prefer, we can also add you to our Slack workspace and invite you to join our meetings.
