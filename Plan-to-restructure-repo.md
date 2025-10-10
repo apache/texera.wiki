@@ -26,7 +26,6 @@
 │   │   ├── build.sbt
 │   │   └── src
 │   ├── build.sbt
-│   ├── clean_real_emails.txt
 │   ├── computing-unit-managing-service
 │   │   ├── build.sbt
 │   │   ├── project
@@ -40,8 +39,6 @@
 │   ├── dao
 │   │   ├── build.sbt
 │   │   └── src
-│   ├── dedup.py
-│   ├── emails.txt
 │   ├── file-service
 │   │   ├── build.sbt
 │   │   └── src
@@ -58,10 +55,8 @@
 │   │   ├── package.json
 │   │   ├── proxy.config.json
 │   │   ├── src
-│   │   ├── test.csv
 │   │   ├── tsconfig.json
 │   │   └── yarn.lock
-│   ├── non_real_emails.txt
 │   ├── project
 │   │   ├── build.properties
 │   │   ├── plugins.sbt
