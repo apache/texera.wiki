@@ -101,7 +101,7 @@ git clone git@github.com:Texera/texera.git
 ```
 
 Do the following changes to the configuration files:
-- Edit `core/config/src/main/resources/storage.conf` to use your Postgres credentials.
+- Edit `common/config/src/main/resources/storage.conf` to use your Postgres credentials.
 ```diff
     jdbc {
 
@@ -115,16 +115,7 @@ Do the following changes to the configuration files:
     }
 ```
 
-- Edit `core/config/src/main/resources/user-system.conf` to enable the user-system:
-```diff
-user-sys {
-- enabled = false
-+ enabled = true 
-  # ...
-}
-```
-
-- Edit `core/config/src/main/resources/udf.conf` to use the correct python executable path(can be obtained by command `which python` or `where python`):
+- Edit `common/config/src/main/resources/udf.conf` to use the correct python executable path(can be obtained by command `which python` or `where python`):
 ```diff
 python {
 -   path = 
@@ -145,9 +136,9 @@ Install [Pgroonga](https://pgroonga.github.io/install/) for enabling full-text s
 brew install pgroonga
 ```
 
-Execute `core/scripts/sql/texera_ddl.sql`  to create `texera_db` database for storing user system data & metadata storage
+Execute `sql/texera_ddl.sql`  to create `texera_db` database for storing user system data & metadata storage
 
-Execute `core/scripts/sql/iceberg_postgres_catalog.sql`  to create the database for storing Iceberg catalogs.
+Execute `sql/iceberg_postgres_catalog.sql`  to create the database for storing Iceberg catalogs.
 
 
 ### Setup the LakeFS+Minio locally
@@ -158,7 +149,7 @@ Install [Docker Desktop](https://docs.docker.com/desktop/setup/install/mac-insta
 
 In the terminal, enter the directory containing the docker-compose file:
 ```
-cd core/file-service/src/main/resources
+cd file-service/src/main/resources
 ```
 
 Edit `docker-compose.yml` by: search for `volumes` in the file and follow the instructions in the comment. This step is required otherwise your data will be lost if containers are deleted
@@ -168,39 +159,39 @@ Execute the following command to start LakeFS and Minio:
 docker compose up
 ```
 
-### Import the Core project into IntelliJ
+### Import the project into IntelliJ
 
 
 Before you import the project, you need to have "Scala", and "SBT Executor" plugins installed in Intellij.
 <img width="479" alt="Screenshot 2024-12-02 at 5 59 34 PM" src="https://github.com/user-attachments/assets/415f2130-e885-499e-8f16-44ea48942406">
 
 
-1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `core` folder.
+1. In Intellij, open `File -> New -> Project From Existing Source`, then choose the `texera` folder.
 2. In the next window, select `Import Project from external model`, then select `sbt`. 
 3. In the next window, make sure `Project JDK` is set. Click OK. 
-4. IntelliJ should import and build this Scala project. In the terminal under `core`, run:
+4. IntelliJ should import and build this Scala project. In the terminal under `texera`, run:
 ```
 sbt clean protocGenerate
 ```
-This will generate proto-specified codes. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `core` project and couple of sub projects under `core`: 
+This will generate proto-specified codes. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `texera` project and couple of sub projects: 
 
-<img width="516" alt="Screenshot 2025-06-16 at 3 35 12 PM" src="https://github.com/user-attachments/assets/ee971b8e-77ae-44d1-8017-fdc8988b4e91" />
+<img width="616" height="859" alt="image" src="https://github.com/user-attachments/assets/4e916543-a991-4e64-aa4f-b7775eb6b106" />
 
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Enable".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
-6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
+6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `common/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
 
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes. If one microservice failed after running, it may have dependency to another microservice, so wait for other ones to start, also make sure to run LakeFS docker compose:
-- `ConfigService` in `core/config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala`: host the system configurations to let the frontend retrieve these configurations.
-- `TexeraWebApplication` in `core/amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`: provide user login, community resources read & write, and loading of available operators metadata.
-- `FileService` in `core/file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
-- `WorkflowCompilingService` in `core/workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala`: propagate the schema and check for static errors during the workflow constructing.
-- `ComputingUnitMaster` in `core/amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala`: manage workflow execution, and serve as the master node of the computing cluster. **It must start before `ComputingUnitWorker` can start**.
-- `ComputingUnitWorker` in `core/amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala`: a worker node in the computing cluster. (It is not a web server)
-- `ComputingUnitManagingService` in `core/computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala`: manages the lifecycle of different types of computing units, and their connections to users' frontend
+- `ConfigService` in `config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala`: host the system configurations to let the frontend retrieve these configurations.
+- `TexeraWebApplication` in `amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala`: provide user login, community resources read & write, and loading of available operators metadata.
+- `FileService` in `file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala`: provide dataset-related endpoints, including datasets management, access control and read&write files across datasets.
+- `WorkflowCompilingService` in `workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala`: propagate the schema and check for static errors during the workflow constructing.
+- `ComputingUnitMaster` in `amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala`: manage workflow execution, and serve as the master node of the computing cluster. **It must start before `ComputingUnitWorker` can start**.
+- `ComputingUnitWorker` in `amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala`: a worker node in the computing cluster. (It is not a web server)
+- `ComputingUnitManagingService` in `computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala`: manages the lifecycle of different types of computing units, and their connections to users' frontend
 
 To run each of the above web service, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
 
