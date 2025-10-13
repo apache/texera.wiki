@@ -200,7 +200,7 @@ For `TexeraWebApplication`, the following message indicates that it is successfu
 [main] [akka.remote.Remoting] Remoting now listens on addresses:
 org.eclipse.jetty.server.Server: Started
 ```
-* If IntelliJ displays CreateProcess error=206, The filename or extension is too long : [add the -Didea.dynamic.classpath=true in Help | Edit Custom VM Options and restart the IDE](https://youtrack.jetbrains.com/issue/IDEA-285090)
+* If IntelliJ displays CreateProcess error=206, the filename or extension is too long : [add the -Didea.dynamic.classpath=true in Help | Edit Custom VM Options and restart the IDE](https://youtrack.jetbrains.com/issue/IDEA-285090)
 
 
 For `ComputingUnitMaster`, the following prompt indicates that it is successfully running:
@@ -209,26 +209,12 @@ For `ComputingUnitMaster`, the following prompt indicates that it is successfull
 ---------Now we have 1 node in the cluster---------
 ``` 
 
-
-### Run the backend engine in the command line (optional)
-An alternative to run the backend engine is to run it in the command line. 
-
-Navigate to `core` folder in terminal window, then run:
-```console
-scripts/deploy-daemon.sh
-```
-
-It will launch all micro services as background processes; to terminate them, run 
-```console
-scripts/terminate-daemon.sh
-```
-
 ### Enable Python-based Operators
 
 Texera has lots of Python-based operators like visualizations, and UDF operators. To enable them, install python dependencies by executing, you also need to install R in your system:
 ```console
 cd texera
-pip install -r core/amber/requirements.txt -r core/amber/operator-requirements.txt -r core/amber/r-requirements.txt
+pip install -r amber/requirements.txt -r amber/operator-requirements.txt -r amber/r-requirements.txt
 ```
 
 </details>
