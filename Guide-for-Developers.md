@@ -232,8 +232,7 @@ Before you start, make sure the backend services are all running.
 
 ### Install Angular CLI
 ```console
-cd core
-cd gui
+cd frontend
 yarn install
 ```
 
