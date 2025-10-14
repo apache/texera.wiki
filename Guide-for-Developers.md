@@ -260,7 +260,7 @@ This command will optimize the frontend code to make it run faster. This step wi
 <details>
 <summary>
 
-## 4. Misc (Optional)
+## 4. Misc
 
 </summary>
 
@@ -283,5 +283,28 @@ There are two types of permissions for the backend endpoints:
 1. @RolesAllowed(Array("Role"))
 2. @PermitAll
 Please don't leave the permission setting blank. If the permission is missing for an endpoint, it will be @PermitAll by default.
+
+#### **Windows: enable long paths**
+
+Some workflows create deep directories (e.g., when writing `metadata.json` via Python/ICEBERG). On Windows, this can exceed the legacy `MAX_PATH` (~260 chars) and cause failures like:
+
+```
+[WinError 3] The system cannot find the path specified.
+```
+
+Enable long paths support (per machine) by running PowerShell **as Administrator**:
+
+```powershell
+New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
+```
+
+Verify the setting (expected value: `1`):
+
+```powershell
+Get-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled"
+```
+
+> If you cannot change this policy (e.g., on managed devices), keep your workspace path short (e.g., `C:\src\texera`) to reduce overall path length.
+
 
 </details>
