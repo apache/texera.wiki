@@ -218,8 +218,11 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 
 ### Launch Frontend in IntelliJ for local development
 
-1. Click on the Green Run button next to the `Angular CLI Server`.
-2. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
+1. Click on the Green Run button next to the `start` in `frontend/package.json`.
+2. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.\
+
+<img width="1237" height="206" alt="image" src="https://github.com/user-attachments/assets/baa09302-646d-4120-a1b7-6a3ccbf2b232" />
+
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
 
