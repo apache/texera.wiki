@@ -173,6 +173,7 @@ Currently we have couple of micro services for different purposes. If one micros
 | **ComputingUnitMaster**          | `amber/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`web/ComputingUnitMaster.scala`                                        | Manages workflow execution and acts as the master node of the computing cluster.<br>**Must start before `ComputingUnitWorker`.** |
 | **ComputingUnitWorker**          | `amber/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`web/ComputingUnitWorker.scala`                                        | A worker node in the computing cluster (not a web server).                                                                       |
 | **ComputingUnitManagingService** | `computing-unit-managing-service/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`service/ComputingUnitManagingService.scala` | Manages the lifecycle of different types of computing units and their connections to users’ frontends.                           |
+| **AccessControlService** | `access-control-service/src/main/scala/org/apache/` <br> `texera/service/AccessControlService.scala` | Authorize requests sent to computing unit, currently not needed to run for local development, it is only used in Kubernetes setup |
 
 
 
