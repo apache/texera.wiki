@@ -178,15 +178,9 @@ Provides dataset-related endpoints including dataset management, access control,
 WorkflowCompilingService | 
 workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala | 
 Propagates schema and checks for static errors during workflow construction.
-ComputingUnitMaster | 
-amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala | 
-Manages workflow execution and acts as the master node of the computing cluster.Must start before ComputingUnitWorker.
-ComputingUnitWorker | 
-amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala | 
-A worker node in the computing cluster (not a web server).
-ComputingUnitManagingService | 
-computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala | 
-Manages the lifecycle of different types of computing units and their connections to users’ frontends.
+ComputingUnitMaster | amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala | Manages workflow execution and acts as the master node of the computing cluster.Must start before ComputingUnitWorker.
+ComputingUnitWorker | amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala | A worker node in the computing cluster (not a web server).
+ComputingUnitManagingService | computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala | Manages the lifecycle of different types of computing units and their connections to users’ frontends.
 
 To run each of the above web service, go to the corresponding scala file(i.e. for `TexeraWebApplication`, go find TexeraWebApplication.scala), then run the main function by pressing on the green run button and wait for the process to start up. 
 
