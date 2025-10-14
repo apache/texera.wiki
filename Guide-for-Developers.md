@@ -164,14 +164,13 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes. If one microservice failed after running, it may have dependency to another microservice, so wait for other ones to start, also make sure to run LakeFS docker compose:
 
-
 Component | File Path | Purpose / Functionality
 -- | -- | --
 ConfigService | config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala | Hosts the system configurations to allow the frontend to retrieve configuration data.
 TexeraWebApplication | amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala | Provides user login, community resource read/write operations, and loads metadata for available operators.
 FileService | file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala | Provides dataset-related endpoints including dataset management, access control, and read/write operations across datasets.
 WorkflowCompilingService | workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala | Propagates schema and checks for static errors during workflow construction.
-ComputingUnitMaster | amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala | Manages workflow execution and acts as the master node of the computing cluster. Must start before ComputingUnitWorker.
+ComputingUnitMaster | amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitMaster.scala | Manages workflow execution and acts as the master node of the computing cluster.Must start before ComputingUnitWorker.
 ComputingUnitWorker | amber/src/main/scala/edu/uci/ics/texera/web/ComputingUnitWorker.scala | A worker node in the computing cluster (not a web server).
 ComputingUnitManagingService | computing-unit-managing-service/src/main/scala/edu/uci/ics/texera/service/ComputingUnitManagingService.scala | Manages the lifecycle of different types of computing units and their connections to users’ frontends.
 
