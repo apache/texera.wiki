@@ -221,7 +221,7 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 1. Click on the Green Run button next to the `start` in `frontend/package.json`.
 2. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.\
 
-<img width="1496" height="518" alt="image" src="https://github.com/user-attachments/assets/9809ffad-6991-4e9f-855a-a081e7d684d7" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/9809ffad-6991-4e9f-855a-a081e7d684d7" />
 
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
