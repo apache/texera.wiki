@@ -166,7 +166,7 @@ Currently we have couple of micro services for different purposes. If one micros
 
 Component | File Path | Purpose / Functionality
 -- | -- | -- 
-ConfigService | config-service/src/main/scala/edu/uci/ics/texera/service/ConfigService.scala | Hosts the system configurations to allow the frontend to retrieve configuration data.
+ConfigService | config-service/src/<br>main/scala/edu/uci/ics/texera/service/ConfigService.scala | Hosts the system configurations to allow the frontend to retrieve configuration data.
 TexeraWebApplication | amber/src/main/scala/edu/uci/ics/texera/web/TexeraWebApplication.scala | Provides user login, community resource read/write operations, and loads metadata for available operators.
 FileService | file-service/src/main/scala/edu/uci/ics/texera/service/FileService.scala | Provides dataset-related endpoints including dataset management, access control, and read/write operations across datasets.
 WorkflowCompilingService | workflow-compiling-service/src/main/scala/edu/uci/ics/texera/service/WorkflowCompilingService.scala | Propagates schema and checks for static errors during workflow construction.
