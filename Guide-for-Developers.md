@@ -240,10 +240,8 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 
 ### Launch Frontend in IntelliJ for local development
 
-1. In Intellij, open `File -> Open`, then choose the `gui` folder inside `core`. 
-2. IntelliJ should import this project. Wait until the indexing and importing is completed.
-3. Click on the Green Run button next to the `Angular CLI Server`.
-4. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
+1. Click on the Green Run button next to the `Angular CLI Server`.
+2. Wait for some time and the server will get started. Open a browser and access `http://localhost:4200`. You should see the Texera UI with a canvas.
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
 
@@ -265,7 +263,7 @@ This command will optimize the frontend code to make it run faster. This step wi
 ## 3. Email Notification (Optional)
 </summary>
 
-1. Set `smtp` in `core/config/src/main/resources/user-system.conf`. You need an App password if the account has 2FA.
+1. Set `smtp` in `config/src/main/resources/user-system.conf`. You need an App password if the account has 2FA.
 2. Log in to Texera with an admin account.
 3. Open the Gmail dashboard under the admin tab.
 5. Send a test email.
@@ -282,16 +280,16 @@ This command will optimize the frontend code to make it run faster. This step wi
 This part is optional; you only need to do this if you are working on a specific task.
 
 ### To create a new database table and write queries using Java through Jooq
-1. Create the needed new table in MySQL and update `core/scripts/sql/texera_ddl.sql` to include the new table.
-2. Run `core/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` to generate the classes for the new table.
+1. Create the needed new table in MySQL and update `sql/texera_ddl.sql` to include the new table.
+2. Run `common/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` to generate the classes for the new table.
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
 ### Disable password login
-Edit `core/gui/src/environments/environment.default.ts`, change `localLogin` to `false`.
+Edit `frontend/src/environments/environment.default.ts`, change `localLogin` to `false`.
 
 ### Enforce invite only
-Edit `core/gui/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
+Edit `frontend/src/environments/environment.default.ts`, change `inviteOnly` to `true`.
 
 ### Backend endpoints Role Annotation
 There are two types of permissions for the backend endpoints:
