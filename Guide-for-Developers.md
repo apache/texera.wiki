@@ -65,28 +65,6 @@ ng version
 ```
 </details>
 
-#### **Windows: enable long paths (recommended)**
-
-Some workflows create deep directories (e.g., when writing `metadata.json` via Python/ICEBERG). On Windows, this can exceed the legacy `MAX_PATH` (~260 chars) and cause failures like:
-
-```
-[WinError 3] The system cannot find the path specified.
-```
-
-Enable long paths support (per machine) by running PowerShell **as Administrator**:
-
-```powershell
-New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
-```
-
-Verify the setting (expected value: `1`):
-
-```powershell
-Get-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled"
-```
-
-> If you cannot change this policy (e.g., on managed devices), keep your workspace path short (e.g., `C:\src\texera`) to reduce overall path length.
-
 <summary>
 
 ## 1. Setup Backend Development.
