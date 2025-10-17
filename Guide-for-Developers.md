@@ -284,7 +284,7 @@ There are two types of permissions for the backend endpoints:
 2. @PermitAll
 Please don't leave the permission setting blank. If the permission is missing for an endpoint, it will be @PermitAll by default.
 
-#### **Windows: enable long paths**
+### **Windows: enable long paths**
 
 Some workflows create deep directories (e.g., when writing `metadata.json` via Python/ICEBERG). On Windows, this can exceed the legacy `MAX_PATH` (~260 chars) and cause failures like:
 
@@ -305,6 +305,40 @@ Get-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name
 ```
 
 > If you cannot change this policy (e.g., on managed devices), keep your workspace path short (e.g., `C:\src\texera`) to reduce overall path length.
+
+### **Windows: Fix `HADOOP_HOME` errors**
+
+On Windows, if you encounter the following error when executing a workflow:
+
+```
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset
+```
+
+here are the steps to solve this issue:
+
+**Steps**
+
+1. Obtain a `winutils.exe` matching your Hadoop line (Texera currently uses Hadoop 3.3.x).
+    - Suggested source (use any equivalent source approved for your environment):
+      https://github.com/cdarlint/winutils/tree/master/hadoop-3.3.5/bin
+2. Create the directory and place the binary:
+   ```
+   C:\hadoop\bin\winutils.exe
+   ```
+3. In IntelliJ, add this **VM option** to the **FileService** run configuration:
+   ```
+   -Dhadoop.home.dir="C:\hadoop"
+   ```
+4. (Optional) Also set a system environment variable and restart the IDE/terminal:
+   ```
+   HADOOP_HOME=C:\hadoop
+   ```
+
+**Notes**
+
+- This issue may happen only on **Windows**; macOS/Linux do not need `winutils.exe`.
+- Ensure the `winutils.exe` you use matches your Hadoop major/minor (e.g., 3.3.x).
+- After configuring, the prior read/write and “unset” errors should disappear.
 
 
 </details>
