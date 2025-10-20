@@ -2,6 +2,7 @@
 
 * [Videos](https://github.com/apache/texera/wiki/Videos)
 * [Pubs, Talks, and Courses](https://github.com/apache/texera/wiki/Pubs,-Talks,-and-Courses)
+* [Contributors](https://github.com/Texera/texera/wiki/Contributors)
 * [Interesting and Important reads](https://github.com/apache/texera/wiki/Interesting-and-Important-reads)
 
 User Guide
@@ -13,4 +14,3 @@ Contributor Guide (followed by user guide)
 * [Step 4 - Guide to Use a Python UDF](https://github.com/apache/texera/wiki/Guide-to-Use-a-Python-UDF)
 * [Step 5 - Guide to Implement a Python Native Operator](https://github.com/apache/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
 * [Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/apache/texera/blob/main/CONTRIBUTING.md)
-
