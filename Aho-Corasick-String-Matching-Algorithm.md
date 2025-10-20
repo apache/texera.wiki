@@ -17,3 +17,7 @@ The output list stores all the words ending at current node and its failure node
 When executing on the input text, the algorithm traverse the graph by firstly following the success transactions to the child node, if it doesn't exist, then following the failure transactions to its proper suffix node.        
  
 When the algorithm reaches a node with a non-empty output keyword list, it outputs all the matched dictionary entires that ends at current character position in the input text.
+
+
+=====
+The content of this page has been moved to https://github.com/apache/texera/discussions/3951
