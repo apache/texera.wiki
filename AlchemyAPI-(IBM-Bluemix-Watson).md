@@ -89,3 +89,8 @@ More functions can be found here: http://www.ibm.com/watson/developercloud/doc/a
 
 **Language** - It detects the natural language in which input text, HTML, or web-based content is written. Language identification functions can identify English, German, French, Italian, Portuguese, Russian, Spanish and Swedish. These functions enable applications to categorize or filter content based on the language in which it was written.
 "Microformats" processes microformat information that is included in the HTML of some webpages to add semantic information and to enable easier scanning and processing of those pages by software. The information extracted from web pages by the Microformats method can be used for tasks such as webpage categorization and content discovery.
+
+
+=====
+
+The content has been moved to https://github.com/apache/texera/discussions/3952 .
