@@ -29,3 +29,7 @@
 | Sripad Kowshik Subramanyam | Sudeep Meduri | Varun Bharill | Vinay Bagade |
 | ![Yang Jiao](https://docs.google.com/drawings/d/1w3AiX3CY80a3LJKCapXgxPq0OX5NX30ZfnKCJvnTtJg/pub?w=400&h=400) | ![Yashaswini Amaresh](https://docs.google.com/drawings/d/1WuWD5DBK02tqLiBCH49B19jBvwShFgWMZDeM06-8rk8/pub?w=400&h=400) | ![Zhenfeng(Dennis) Qi](https://docs.google.com/drawings/d/1Zas67Eo5LenYQ_UfGU0qweNqZ7WLTDRaEv1p_edqasM/pub?w=400&h=400) | ![]() |
 | Yang Jiao | Yashaswini Amaresh | Zhenfeng(Dennis) Qi |  |
+
+
+==== 
+Content moved to https://github.com/apache/texera/discussions/3953
