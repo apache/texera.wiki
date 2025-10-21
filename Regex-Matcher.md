@@ -61,3 +61,7 @@ Machine setting: Macbook Air (mid-2013), Intel Core i7 (4650U), SSD hard drive, 
 * Design and implement algorithm to compare two boolean expressions. The basic idea is to format boolean expressions into [DNF](https://en.wikipedia.org/wiki/Disjunctive_normal_form), and check the equivalence of two DNFs. There is a PR for this task: https://github.com/Texera/texera/pull/127 **FINISHED**
 * Use token position information to generate a more selective query to reduce the number of candidate documents.
 
+
+
+===
+Moved to https://github.com/apache/texera/discussions/3983
