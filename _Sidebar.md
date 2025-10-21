@@ -1,10 +1,3 @@
-[Overview of Wiki](https://github.com/apache/texera/wiki)
-
-* [Videos](https://github.com/apache/texera/wiki/Videos)
-* [Pubs, Talks, and Courses](https://github.com/apache/texera/wiki/Pubs,-Talks,-and-Courses)
-* [Contributors](https://github.com/Texera/texera/wiki/Contributors)
-* [Interesting and Important reads](https://github.com/apache/texera/wiki/Interesting-and-Important-reads)
-
 User Guide
 * [Step 1 - Guide to Use Texera](https://github.com/apache/texera/wiki/Guide-for-how-to-use-Texera)
 
