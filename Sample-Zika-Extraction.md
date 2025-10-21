@@ -50,3 +50,6 @@ distance: 100
 
 
 Here's a screenshot of the query plan: ![](https://cloud.githubusercontent.com/assets/12578068/22418680/e257b9b8-e68e-11e6-8139-0f491c35c92c.png)
+
+===
+Moved to https://github.com/apache/texera/discussions/3984
