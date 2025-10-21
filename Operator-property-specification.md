@@ -123,3 +123,6 @@ The JSON format representing the operator graph will be:
 }
 
 ```
+
+====
+Moved to https://github.com/apache/texera/discussions/3977
