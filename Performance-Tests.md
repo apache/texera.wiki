@@ -56,3 +56,7 @@ The "Commit Number" column is empty because we choose to let the Python script f
 ### Display result data
 We use an open source Java package called "dashbuilder" to display the results. DashBuilder will automatically read the results produced by the python script, and display the results. We have an internal documentation file to describe how to set up the dashbuilder.
 
+
+
+====
+Moved to https://github.com/apache/texera/discussions/3978
