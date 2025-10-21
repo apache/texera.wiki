@@ -13,3 +13,7 @@
 11. To change a branch, execute `git checkout branch_name`
 12. If someone other than yourself update your current branch, in order to receive the update, run `git pull` command to pull the new changes to your local repository.
 13. If you are merging your branch with other branch, run `git pull origin "branch_to_pull_from"`.
+
+===
+
+Moved to https://github.com/apache/texera/discussions/3967
