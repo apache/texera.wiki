@@ -1,9 +1,10 @@
-User Guide
-* [Step 1 - Guide to Use Texera](https://github.com/apache/texera/wiki/Guide-for-how-to-use-Texera)
+Getting Started
+* [Guide to Use Texera](https://github.com/apache/texera/wiki/Guide-for-how-to-use-Texera)
+* [Guide for Developers](https://github.com/apache/texera/wiki/Guide-for-Developers)
 
-Contributor Guide (followed by user guide)
-* [Step 2 - Guide for Developers](https://github.com/apache/texera/wiki/Guide-for-Developers)
-* [Step 3 - Guide to Implement a Java Native Operator](https://github.com/apache/texera/wiki/Guide-to-Implement-a-Java-Native-Operator)
-* [Step 4 - Guide to Use a Python UDF](https://github.com/apache/texera/wiki/Guide-to-Use-a-Python-UDF)
-* [Step 5 - Guide to Implement a Python Native Operator](https://github.com/apache/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
-* [Step 6 - Guide to Raise a Pull Request (PR)](https://github.com/apache/texera/blob/main/CONTRIBUTING.md)
+Implementing an Operator
+* [Guide to Implement a Java Native Operator](https://github.com/apache/texera/wiki/Guide-to-Implement-a-Java-Native-Operator)
+* [Guide to Use a Python UDF](https://github.com/apache/texera/wiki/Guide-to-Use-a-Python-UDF)
+* [Guide to Implement a Python Native Operator](https://github.com/apache/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
+Contributing to the Project
+* [Guide to Raise a Pull Request (PR)](https://github.com/apache/texera/blob/main/CONTRIBUTING.md)
