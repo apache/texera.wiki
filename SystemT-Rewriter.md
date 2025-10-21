@@ -47,3 +47,7 @@ The purpose of this task is to write a parser for the SystemT language so that w
 * For students who are interested in building extractors via UI, via BlueMix as instructed here: http://researcher.watson.ibm.com/researcher/view_group_subpage.php?id=6335
 
 * SystemT is a proprietary product of IBM.  With the kind support from our IBM colleagues, we can access it for education purposes. If you want to access the package, please contact the instructor (Prof. Chen Li).
+
+
+==
+Moved to https://github.com/apache/texera/discussions/3986
