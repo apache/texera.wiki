@@ -9,3 +9,7 @@ RapidMiner server can be used to
   * Connecting to databases to fetch data to be analysed
   * Set triggers to execute a process (like validation of data) everytime a file changes (maybe due to some other process)
   * Expose a process as a service - When the URL is clicked the process will be executed and result will be given to us as XML.
+
+
+===
+Moved to https://github.com/apache/texera/discussions/3982
