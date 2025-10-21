@@ -24,3 +24,6 @@ edu.uci.ics.texera.dataflow.connector
 OneToNBroadcastConnector "broadcast" the tuples from an operator to different operators. This connector caches the tuples from input operator in an in-memory list (for now). 
 
 ![one to n broadcast connector](https://docs.google.com/drawings/d/11Mp__aO0ChRukEVVcgXEGY0n4kDjfmjUSfIMcPfUAZs/pub?w=480&h=360)
+
+==
+Moved to https://github.com/apache/texera/discussions/3976
