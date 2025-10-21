@@ -36,3 +36,8 @@ Data Analytics at Scale". Here are the [slides](https://docs.google.com/presenta
 # Courses:
 * (Spring, 2017) [CS290: "Text Analytics in the Big Data Era", Spring 2017, UC Irvine](https://github.com/Texera/texera/wiki/CS290-Spring-2017)
 * (Spring, 2016) [CS290: "Text Analytics in the Big Data Era", Spring 2016, UC Irvine](https://github.com/Texera/texera/wiki/CS290-Spring-2016)
+
+
+===
+
+Moved to https://github.com/apache/texera/discussions/3993
