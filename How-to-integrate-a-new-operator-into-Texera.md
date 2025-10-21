@@ -30,3 +30,6 @@ It is a good idea to write a test function for your operator in `dataflow/src/ma
 
 ## Check the result
 Use [Running Texera GUI](https://github.com/Texera/texera/wiki/Running-Texera-GUI) to compile and run backend/frontend
+
+=== 
+Moved to https://github.com/apache/texera/discussions/3969
