@@ -31,3 +31,7 @@ Lets say, a phrase "University of california" appears in a certain document d1. 
 
 Presentation on Token based fuzzy matching - 
 https://docs.google.com/presentation/d/123dmjHnazpfU82TVmlT3OXfcCGlK6o0NgLUWAUGj_ns/edit#slide=id.g12b64ffe2d_0_259
+
+
+===
+Moved to https://github.com/apache/texera/discussions/3989
