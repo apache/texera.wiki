@@ -39,3 +39,6 @@
 
 #### Twitter futures
 * [Finagle API blog](https://twitter.github.io/finagle/guide/Futures.html)
+
+===
+Moved to https://github.com/apache/texera/discussions/3972
