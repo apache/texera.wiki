@@ -3,7 +3,7 @@
 
 
 * For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Guide-for-how-to-use-Texera).
-* For developers, visit [Step 1 - Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
+* For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
 ***
 
