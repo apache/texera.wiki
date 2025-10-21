@@ -8,3 +8,6 @@ A table called `twitter` is available to use. The main information (tweet) is in
 3. Link `ScanSource` and `KeywordMatcher` by first click on the output of `ScanSource`, then click on the input of `KeywordMatcher`
 4. Drag the `View Results` operator and link `KeywordMatcher` with `View Results`. 
 5. Click "Run", you'll see the results displayed on the webpage. You can open each of the results by clicking on it.
+
+==
+Moved to https://github.com/apache/texera/discussions/3990
