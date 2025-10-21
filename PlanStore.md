@@ -50,3 +50,7 @@ Set of public methods in this module is as follows.
 ## TODOs
 
 * Integrate this module with `texera-gui`.
+
+
+====
+Moved to https://github.com/apache/texera/discussions/3979
