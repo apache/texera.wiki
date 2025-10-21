@@ -29,3 +29,6 @@ The operator inserts spaces to a query string to find likely words in order to r
 
 ## Presentation
 [Query Rewriter Dynamic Programming Algorithm](https://docs.google.com/presentation/d/1-Ufi_1G2JYYdHCOWeSRxxchhKYXAP2AMHhBDOvTQyVw/pub?start=true&loop=true&delayms=10000)
+
+===
+Moved to https://github.com/apache/texera/discussions/3981
