@@ -76,3 +76,6 @@ More results are available in the following links:
 Source: https://java.libhunt.com/project/corenlp/vs/apache-opennlp
 
 
+===
+
+Moved to https://github.com/apache/texera/discussions/3965
