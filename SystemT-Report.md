@@ -136,3 +136,6 @@ Our initial experiment on SystemT has helped us gain insights in this field. Our
 #### Acknowledgements
 
 We want to thank IBM for providing their software package for free for education purpose and the SystemT team for their great help during the process of this project.
+
+===
+Moved to https://github.com/apache/texera/discussions/3985
