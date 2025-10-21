@@ -73,3 +73,6 @@ Lucene Query time: 6.8490 seconds
 Match time: 18.4780 seconds
 
 Total: 514 results
+
+===
+Moved to https://github.com/apache/texera/discussions/3975
