@@ -66,3 +66,7 @@ Machine setting: Macbook Pro (Late-2015), Intel Core i5, SSD hard drive, 8GB mem
 ##Stanford NLP package License: 
 [GNU General Public License](http://www.gnu.org/licenses/gpl-2.0.html)
 
+
+
+===
+Moved to https://github.com/apache/texera/discussions/3971
