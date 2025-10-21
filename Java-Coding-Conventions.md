@@ -26,3 +26,6 @@ public void sampleFunction(int x) {
 }
 
 ```
+
+===
+Moved to https://github.com/apache/texera/discussions/3973
