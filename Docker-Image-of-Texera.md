@@ -33,3 +33,6 @@ In order to update the Texera Docker container as we make code changes, we will 
 5. Once the above command has been executed successfully, the container is then ready to be pushed to DockerHub using the command, `docker push texera/texera`
 
 **NOTE** - The last section only applies to developers who have push permission on the Docker Texera organization. 
+
+==
+Moved to https://github.com/apache/texera/discussions/3991
