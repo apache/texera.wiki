@@ -1,1 +1,0 @@
-The page is moved to https://github.com/Texera/texera/wiki/Getting-Started
