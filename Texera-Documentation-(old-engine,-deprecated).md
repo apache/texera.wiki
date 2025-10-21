@@ -33,3 +33,7 @@
 
 * [Docker Usage, Download and Updating Instructions](https://github.com/Texera/texera/wiki/Docker-Image-of-Texera)
 
+
+
+===
+Moved to https://github.com/apache/texera/discussions/3987
