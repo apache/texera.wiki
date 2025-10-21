@@ -49,3 +49,6 @@ Given below is a setting and corresponding examples to use `JoinDistancePredicat
 ## TODOs
 * Implement sorting of spans of the results in order to improve the performance of the operator.
 * Implement other kinds of predicates to increase the robustness and utility of the operator.
+
+===
+Moved to https://github.com/apache/texera/discussions/3974
