@@ -114,3 +114,7 @@ Machine configuration : MacBook Pro, 2.7 GHz Intel Core i5, 8 GB 1867 MHz DDR3
 * Lucene Query time: 0.5950 seconds
 * Match time: 5.6970 seconds
 * Total: 36528 results
+
+
+=== 
+Moved to https://github.com/apache/texera/discussions/3963
