@@ -76,3 +76,7 @@ Spark will never do any Transformation until it is asked to perform an Action.
 So in the example given, if the last line with `collect()` is removed. No `map()` or `filter()` will be executed when you run the program. 
 
 Be wary if the Spark program has multiple Actions that refer to the RDDs that are computed before the previous Actions, the RDDs will be recomputed unless been `persist()` or `cache()`. 
+
+=====
+
+Moved to [page](https://github.com/apache/texera/discussions/3966) 
