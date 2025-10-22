@@ -2,16 +2,16 @@
 # Getting Started
 
 
-* For users, visit [Guide to Use Texera](https://github.com/Texera/texera/wiki/Guide-for-how-to-use-Texera).
-* For developers, visit [Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
+* For users, visit [Step 0 - Guide to Use Texera](https://github.com/Texera/texera/wiki/Guide-for-how-to-use-Texera).
+* For developers, visit [Step 1 - Guide to Develop Texera](https://github.com/Texera/texera/wiki/Guide-for-Developers).
 
 ***
 
 # Implementing an Operator
 Texera supports operators in Java and Python natively. Additionally, Python operators can be implemented as a Python UDF for a quick extension.
-* [Guide to Implement a Java Native Operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator)
-* [Guide to Use a Python UDF](https://github.com/Texera/texera/wiki/Guide-to-Use-a-Python-UDF)
-* [Guide to Implement a Python Native Operator (converting from a Python UDF)](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
+* [Step 2 - Guide to Implement a Java Native Operator](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Java-Native-Operator)
+* [Step 3 - Guide to Use a Python UDF](https://github.com/Texera/texera/wiki/Guide-to-Use-a-Python-UDF)
+* [Step 4 - Guide to Implement a Python Native Operator (converting from a Python UDF)](https://github.com/Texera/texera/wiki/Guide-to-Implement-a-Python-Native-Operator-(converting-from-a-Python-UDF))
 
 ***
 # Contributing to the Project
@@ -20,7 +20,7 @@ To track any proposed changes to the codebase, developers should first create a 
 
 ## 2. Include Final Design in the Pull Request (PR) Description
 
-[Guide to Raise a Pull Request (PR)](https://github.com/Texera/texera/blob/master/CONTRIBUTING.md)
+[Step 5 - Guide to Raise a Pull Request (PR)](https://github.com/Texera/texera/blob/master/CONTRIBUTING.md)
 
 If a design document exists for a particular feature or change, it should be included or summarized in the PR description. This ensures the context and rationale for changes are clearly visible during the review process.
 
