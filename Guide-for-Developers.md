@@ -106,7 +106,7 @@ python {
 Texera uses [PostgreSQL](https://www.postgresql.org/) to manage the user data and system metadata. To install and configure it:
 Install [Postgres](https://www.postgresql.org/download/). If you are using Mac, simply execute:
 ```console
-brew install postgres
+brew install postgresql
 ```
 
 Install [Pgroonga](https://pgroonga.github.io/install/) for enabling full-text search, if you are using Mac, simply execute:
