@@ -1,5 +1,3 @@
-# How to run Texera on local Kubernetes
-
 This document explains how to run Texera on Kubernetes locally for development purposes.
 
 ---
