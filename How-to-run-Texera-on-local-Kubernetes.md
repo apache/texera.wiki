@@ -99,3 +99,30 @@ To test custom changes, you can update the `bin/k8s/values.yaml` file to use you
 ```bash
 helm upgrade texera k8s --namespace texera-dev
 ```
+
+
+## 6. Security Recommendation
+For any deployment, especially in production, it's crucial to apply the principle of least privilege to limit potential damage from a security vulnerability. While the OS user deploying the chart needs kubectl and helm permissions, a more critical concern is the user running the application inside the containers.
+
+### Run Containers as a Non-Root User
+By default, many container images run as the root user. If an attacker exploits a vulnerability in an application (like the running code on computing unit), they would gain root privileges within the container, giving them full control to access or modify its contents and potentially attack other services.
+
+To prevent this, you should configure the Kubernetes deployments to run the processes as a specific, unprivileged user.
+
+The following is a sample template you can use:
+```yaml
+spec:
+  template:
+    spec:
+      securityContext:
+        # Run as a non-root user (e.g., user 1001)
+        runAsUser: 1001
+        runAsGroup: 1001
+        # Enforce that the container cannot run as root
+        runAsNonRoot: true
+        # Make the root filesystem read-only
+        readOnlyRootFilesystem: true
+      containers:
+      - name: texera-webserver
+        image: ...
+```
