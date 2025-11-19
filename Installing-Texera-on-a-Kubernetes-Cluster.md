@@ -5,7 +5,7 @@ This document describes the **five main parts** that users are expected to confi
 ## Prerequisites
 Before configuring and deploying the Texera platform, ensure the following prerequisites are met:
 
-1. **Kubernetes Cluster**: A working Kubernetes cluster (e.g., local `minikube`, or a cloud-based cluster). There should be at least 16 free CPU cores and 8 GB of RAM available. 
+1. **Kubernetes Cluster**: A working Kubernetes cluster (e.g., local `minikube`, or a cloud-based cluster). There should be at least 10 free CPU cores and 8 GB of RAM available. 
 2. **Helm Installed**: Helm v3 or later must be installed on your system to deploy the chart.
 3. **Custom Hostnames**: 
   - In production environment with HTTPS support, two valid hostnames must be available—one for the Texera services and another for MinIO access. For example, `texera.my.org` for Texera services and `minio.my.org` for Minio should be available for deployment and external access.
