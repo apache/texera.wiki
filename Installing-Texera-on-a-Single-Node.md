@@ -32,60 +32,38 @@ Docker Compose version v2.23.0-desktop.1
 ```
 
 
-## Download Texera Installer (a few kilobytes)
+## Download Texera Source Release
 
-Download [texera-single-node-release](https://github.com/apache/texera/releases/download/1.1.0/apache-texera-incubating-release-1-1-0-single-node.zip) and extract it.
+Download [apache-texera-1.1.0-incubating-rc1-src.tar.gz](https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC1/apache-texera-1.1.0-incubating-rc1-src.tar.gz) and extract it:
+```bash
+tar -xzf apache-texera-1.1.0-incubating-rc1-src.tar.gz
+```
 
 ## Launch Texera
 
-Go to the extracted directory using the following command:
+Go to the single-node directory using the following command:
 ```
-cd apache-texera-incubating-release-1-1-0-single-node
+cd texera/bin/single-node
 ```
 
 Run the following command to start Texera:
-
 ```bash
 docker compose up
 ```
 > If you see the error message like `unable to get image 'nginx:alpine': Cannot connect to the Docker daemon at unix:///Users/kunwoopark/.docker/run/docker.sock. Is the docker daemon running?`, please make sure Docker Desktop is installed and running
 
-> When you start Texera for the first time, it will take around 5 minutes to download needed images. If you enable the [R support](#advanced-settings), it will take around 20 minutes
+> When you start Texera for the first time, it will take around 5 minutes to download needed images.
 
-The system is ready when you see the following messages:
-```
-......
-texera-access-message              | ===============================================
-texera-access-message              | Texera is ready!
-texera-access-message              | ===============================================
-texera-access-message              | 
-texera-access-message              | To access Texera, open your browser and navigate to:
-texera-access-message              |     http://localhost:8080
-texera-access-message              | 
-texera-access-message              | The following account has been created for you:
-texera-access-message              |     Username: texera
-texera-access-message              |     Password: texera
-texera-access-message              | 
-texera-access-message              | ===============================================
-......
-some health check messages
-......
-```
+If there are no error messages popped up, the system should be ready around 1.5 minutes. 
 
 Open your browser and navigate to:
 ```
 http://localhost:8080
 ```
 
-An account `texera` with password `texera` is already setup and pre-filled for you. You can click on the `Sign In` button to login: 
+An account `texera` with password `texera` is already setup for you. You can click on the `Sign In` button to login: 
 <img width="1100" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
 
-
-You should see the following page:
-<img width="1100" height="500" alt="texera-workspace" src="https://github.com/user-attachments/assets/fb90d706-9ee1-40c2-af67-0aad540d4718" />
-
-
-> Note: Texera does NOT support R operators by default. To enable R support, refer to the [Advanced Settings](#advanced-settings) section.
 
 ## Stop, Restart, and Uninstall Texera
 
@@ -114,9 +92,6 @@ Before making any of the changes below, please [stop Texera](#stop) first. Once 
 
 All changes are to the `docker-compose.yml` file in the installation folder.
 
-### Enable Support of the R Programming Language
-To support R user-defined-function (UDF) operators, find the `computing-unit-master` section and change the image tag from `release-1-1-0` to `release-1-1-0-R`.
-
 ### Run Texera on other ports
 By default, Texera uses:
 - Port 8080 for its web service
@@ -133,24 +108,23 @@ To change these ports:
 ### Change the locations of Texera data
 By default, Docker manages Texera's data locations. To change them to your own locations:
 - Find the `persistent volumes` section. For each data volume you want to specify, add the following configuration:
-   ```yaml
+```yaml
    volume_name:
      driver: local
      driver_opts:
        type: none
        o: bind
        device: /path/to/your/local/folder
-   ```
+```
    For example, to change the folder of storing `workflow_result_data` to `/Users/johndoe/texera/data`, add the following:
-
-   ```yaml
+```yaml
    workflow_result_data:
      driver: local
      driver_opts:
        type: none
        o: bind
        device: /Users/johndoe/texera/data
-   ```
+```
 
 If you already launched texera and want to change the data locations, existing data volumes need to be recreated and override in the next boot-up, i.e. select `y` when running `docker compose up` again:
 ```
