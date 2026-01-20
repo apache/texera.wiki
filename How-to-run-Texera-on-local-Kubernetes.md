@@ -15,7 +15,7 @@ Before you begin, you will need a local Kubernetes cluster manager. We use **Min
     ```bash
     kubectl get nodes
     ```
-
+4. [Install Helm](https://helm.sh/docs/intro/install/).
 ---
 
 ## 2. Install Texera using Helm
