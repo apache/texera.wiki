@@ -16,6 +16,10 @@ Before you begin, you will need a local Kubernetes cluster manager. We use **Min
     kubectl get nodes
     ```
 4. [Install Helm](https://helm.sh/docs/intro/install/).
+5. Install local path plugin:
+   ```bash
+   kubectl apply -f https://raw.githubusercontent.com/rancher/local-path-provisioner/master/deploy/local-path-storage.yaml
+   ```
 ---
 
 ## 2. Install Texera using Helm
