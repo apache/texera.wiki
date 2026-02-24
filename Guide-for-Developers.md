@@ -168,16 +168,16 @@ If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom r
 The easiest way to run backend services is in IntelliJ. 
 Currently we have couple of micro services for different purposes. If one microservice failed after running, it may have dependency to another microservice, so wait for other ones to start, also make sure to run LakeFS docker compose:
 
-| **Component**                    | **File Path**                                                                                                              | **Purpose / Functionality**                                                                                                      |
-| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| **ConfigService**                | `config-service/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`service/ConfigService.scala`                                 | Hosts the system configurations to allow the frontend to retrieve configuration data.                                            |
-| **TexeraWebApplication**         | `amber/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`web/TexeraWebApplication.scala`                                       | Provides user login, community resource read/write operations, and loads metadata for available operators.                       |
-| **FileService**                  | `file-service/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`service/FileService.scala`                                     | Provides dataset-related endpoints including dataset management, access control, and read/write operations across datasets.      |
-| **WorkflowCompilingService**     | `workflow-compiling-service/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`service/WorkflowCompilingService.scala`          | Propagates schema and checks for static errors during workflow construction.                                                     |
-| **ComputingUnitMaster**          | `amber/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`web/ComputingUnitMaster.scala`                                        | Manages workflow execution and acts as the master node of the computing cluster.<br>**Must start before `ComputingUnitWorker`.** |
-| **ComputingUnitWorker**          | `amber/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`web/ComputingUnitWorker.scala`                                        | A worker node in the computing cluster (not a web server).                                                                       |
-| **ComputingUnitManagingService** | `computing-unit-managing-service/src/main/`<br>`scala/edu/uci/ics/texera/`<br>`service/ComputingUnitManagingService.scala` | Manages the lifecycle of different types of computing units and their connections to users’ frontends.                           |
-| **AccessControlService** | `access-control-service/src/main/scala/org/apache/` <br> `texera/service/AccessControlService.scala` | Authorize requests sent to computing unit, currently not needed to run for local development, it is only used in Kubernetes setup |
+| **Component** | **File Path** | **Purpose / Functionality** |
+|---|---|---|
+| **ConfigService** | `config-service/src/main/scala/`<br>`org/apache/texera/service/`<br>`ConfigService.scala` | Hosts the system configurations to allow the frontend to retrieve configuration data. |
+| **TexeraWebApplication** | `amber/src/main/scala/`<br>`org/apache/texera/web/`<br>`TexeraWebApplication.scala` | Provides user login, community resource read/write operations, and loads metadata for available operators. |
+| **FileService** | `file-service/src/main/scala/`<br>`org/apache/texera/service/`<br>`FileService.scala` | Provides dataset-related endpoints including dataset management, access control, and read/write operations across datasets. |
+| **WorkflowCompilingService** | `workflow-compiling-service/src/main/scala/`<br>`org/apache/texera/service/`<br>`WorkflowCompilingService.scala` | Propagates schema and checks for static errors during workflow construction. |
+| **ComputingUnitMaster** | `amber/src/main/scala/`<br>`org/apache/texera/web/`<br>`ComputingUnitMaster.scala` | Manages workflow execution and acts as the master node of the computing cluster.<br>**Must start before `ComputingUnitWorker`.** |
+| **ComputingUnitWorker** | `amber/src/main/scala/`<br>`org/apache/texera/web/`<br>`ComputingUnitWorker.scala` | A worker node in the computing cluster (not a web server). |
+| **ComputingUnitManagingService** | `computing-unit-managing-service/src/main/scala/`<br>`org/apache/texera/service/`<br>`ComputingUnitManagingService.scala` | Manages the lifecycle of different types of computing units and their connections to users' frontends. |
+| **AccessControlService** | `access-control-service/src/main/scala/`<br>`org/apache/texera/service/`<br>`AccessControlService.scala` | Authorize requests sent to computing unit, currently not needed to run for local development, it is only used in Kubernetes setup. |
 
 
 
