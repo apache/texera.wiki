@@ -115,9 +115,13 @@ brew install pgroonga
 ```
 
 Execute `sql/texera_ddl.sql`  to create `texera_db` database for storing user system data & metadata storage
-
+```console
+psql -U postgres -f "sql/texera_ddl.sql"
+```
 Execute `sql/iceberg_postgres_catalog.sql`  to create the database for storing Iceberg catalogs.
-
+```console
+psql -U postgres -f "sql/iceberg_postgres_catalog.sql"
+```
 
 ### Setup the LakeFS+Minio locally
 
@@ -158,7 +162,7 @@ This will generate proto-specified codes. And the IntelliJ indexing should start
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Enable".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
-6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `common/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
+6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `common/dao/src/main/scala/org/apache/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
 
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
@@ -231,6 +235,10 @@ Ignore those warnings (warnings are usually marked in yellow color or start with
 
 
 Every time you save the changes to the frontend code, the browser will automatically refresh to show the latest UI.
+You can also run frontend using command line:
+```console
+yarn start
+```
 
 ### Launch Frontend in the production environment
 
@@ -268,7 +276,7 @@ This part is optional; you only need to do this if you are working on a specific
 
 ### To create a new database table and write queries using Java through Jooq
 1. Create the needed new table in MySQL and update `sql/texera_ddl.sql` to include the new table.
-2. Run `common/dao/src/main/scala/edu/uci/ics/texera/dao/JooqCodeGenerator.scala` to generate the classes for the new table.
+2. Run `common/dao/src/main/scala/org/apache/texera/dao/JooqCodeGenerator.scala` to generate the classes for the new table.
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
 
