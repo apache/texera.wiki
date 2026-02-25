@@ -202,7 +202,7 @@ For `ComputingUnitMaster`, the following prompt indicates that it is successfull
 Texera has lots of Python-based operators like visualizations, and UDF operators. To enable them, install python dependencies by executing, you also need to install R in your system:
 ```console
 cd texera
-pip install -r amber/requirements.txt -r amber/operator-requirements.txt -r amber/r-requirements.txt
+pip install -r amber/requirements.txt -r amber/operator-requirements.txt
 ```
 
 </details>
