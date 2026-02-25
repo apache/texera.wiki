@@ -32,21 +32,16 @@ Docker Compose version v2.23.0-desktop.1
 ```
 
 
-## Download Texera Source Release
+## Download the docker compose tarball from the release
 
-Download [apache-texera-1.1.0-incubating-rc1-src.tar.gz](https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC1/apache-texera-1.1.0-incubating-rc1-src.tar.gz) and extract it:
-```bash
-tar -xzf apache-texera-1.1.0-incubating-rc1-src.tar.gz
-```
+Release candidates are available at: https://dist.apache.org/repos/dist/dev/incubator/texera/; official releases are available at: https://dist.apache.org/repos/dist/release/incubator/texera/.
+ 
+
+Download the file named `apache-texera-{version}-docker-compose.tar.gz`, and then extract it.
 
 ## Launch Texera
 
-Go to the single-node directory using the following command:
-```
-cd texera/bin/single-node
-```
-
-Run the following command to start Texera:
+Enter the extracted directory and run the following command to start Texera:
 ```bash
 docker compose up
 ```
@@ -61,7 +56,7 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-An account `texera` with password `texera` is already setup for you. You can click on the `Sign In` button to login: 
+Input the default account `texera` with password `texera`, and then click on the `Sign In` button to login: 
 <img width="1100" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
 
 
