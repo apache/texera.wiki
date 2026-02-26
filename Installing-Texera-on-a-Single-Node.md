@@ -34,8 +34,7 @@ Docker Compose version v2.23.0-desktop.1
 
 ## Download the docker compose tarball from the release
 
-Release candidates are available at: https://dist.apache.org/repos/dist/dev/incubator/texera/; official releases are available at: https://dist.apache.org/repos/dist/release/incubator/texera/.
- 
+Go to: https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC3/
 
 Download the file named `apache-texera-{version}-docker-compose.tar.gz`, and then extract it.
 
