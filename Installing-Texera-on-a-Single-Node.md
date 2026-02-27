@@ -32,6 +32,20 @@ Docker Compose version v2.23.0-desktop.1
 ```
 
 
+By default, Texera services require ports **8080** and **9000** to be free. If either port is already in use, the services will fail to start.
+
+On macOS or Linux, run the following commands to check:
+
+```
+lsof -i :8080
+lsof -i :9000
+```
+
+If either command produces output, that port is occupied by another process. You will need to either stop that process or change Texera's port configuration. See [Advanced Settings > Run Texera on other ports](#run-texera-on-other-ports) for instructions.
+
+---
+
+
 ## Download the docker compose tarball from the release
 
 Go to: https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC3/
@@ -80,6 +94,7 @@ docker compose down -v
 ```
 > ⚠️ Warning: This will permanently delete all the data used by Texera.
 
+
 ## Advanced Settings
 
 Before making any of the changes below, please [stop Texera](#stop) first. Once you finish the changes, [restart Texera](#restart) to apply them.
@@ -126,3 +141,29 @@ $ docker compose up
 ? Volume "texera-single-node-release-1-1-0_workflow_result_data" exists but doesn't match configuration in compose file. Recreate (data will be lost)? (y/N)
 y // answer y to this prompt
 ```
+
+## Troubleshooting
+
+### Port conflicts
+
+If Texera fails to start, a common cause is that ports 8080 or 9000 are already in use by another application. Check which ports are occupied:
+
+```
+lsof -i :8080
+lsof -i :9000
+```
+
+Stop the conflicting process, or change Texera's ports following the instructions in [Advanced Settings > Run Texera on other ports](#run-texera-on-other-ports).
+
+### Volume conflicts
+
+PostgreSQL only runs the database initialization scripts on first startup (when its data volume is empty). If you previously started Texera and then ran `docker compose down` (without `-v`), the data volume still exists. On the next `docker compose up`, the initialization is skipped, which can cause services like lakeFS to fail because their required databases were never created.
+
+To resolve this, remove all existing volumes and start fresh:
+
+```
+docker compose down -v
+docker compose up
+```
+
+> ⚠️ Warning: `docker compose down -v` permanently deletes all Texera data.
