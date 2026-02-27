@@ -62,9 +62,20 @@ docker compose up
 
 > When you start Texera for the first time, it will take around 5 minutes to download needed images.
 
-If there are no error messages popped up, the system should be ready around 1.5 minutes. 
+The system should be ready around 1.5 minutes. After seeing several messages like:
+```
+...
+texera-workflow-compiling-service                | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+texera-access-control-service                    | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 1
+texera-config-service                            | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+texera-web-application                           | 127.0.0.1 - - [27/Feb/2026:07:53:38 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+texera-config-service                            | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 1
+texera-file-service                              | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+texera-workflow-computing-unit-managing-service  | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+...
+```
 
-Open your browser and navigate to:
+you can open the browser and navigate to:
 ```
 http://localhost:8080
 ```
