@@ -60,23 +60,17 @@ docker compose up
 
 > When you start Texera for the first time, it will take around 5 minutes to download needed images.
 
-The system should be ready around 1.5 minutes. After seeing several messages like:
+The system should be ready around 1.5 minutes. After seeing the following startup message:
 ```
 ...
-texera-workflow-compiling-service                | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
-texera-access-control-service                    | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 1
-texera-config-service                            | 127.0.0.1 - - [27/Feb/2026:07:53:37 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
-texera-web-application                           | 127.0.0.1 - - [27/Feb/2026:07:53:38 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
-texera-config-service                            | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 1
-texera-file-service                              | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
-texera-workflow-computing-unit-managing-service  | 127.0.0.1 - - [27/Feb/2026:07:53:42 +0000] "GET /api/healthcheck HTTP/1.1" 200 15 "-" "curl/7.81.0" 2
+=========================================
+  Texera is starting up!
+  Access at: http://localhost:8080
+=========================================
 ...
 ```
 
-you can open the browser and navigate to:
-```
-http://localhost:8080
-```
+you can open the browser and navigate to the URL shown in the message.
 
 Input the default account `texera` with password `texera`, and then click on the `Sign In` button to login:
 <img width="1100" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
