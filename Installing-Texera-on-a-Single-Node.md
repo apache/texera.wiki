@@ -78,14 +78,14 @@ you can open the browser and navigate to:
 http://localhost:8080
 ```
 
-Input the default account `texera` with password `texera`, and then click on the `Sign In` button to login: 
+Input the default account `texera` with password `texera`, and then click on the `Sign In` button to login:
 <img width="1100" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
 
 
 ## Stop, Restart, and Uninstall Texera
 
 ### Stop
-Press `Ctrl+C` in the terminal to stop Texera. 
+Press `Ctrl+C` in the terminal to stop Texera.
 
 If you already closed the terminal, you can go to the installation folder and run:
 ```bash
@@ -108,20 +108,16 @@ docker compose down -v
 
 Before making any of the changes below, please [stop Texera](#stop) first. Once you finish the changes, [restart Texera](#restart) to apply them.
 
-All changes are to the `docker-compose.yml` file in the installation folder.
+All changes below are to the `.env` file in the installation folder, unless otherwise noted.
 
 ### Run Texera on other ports
 By default, Texera uses:
 - Port 8080 for its web service
 - Port 9000 for its MinIO storage service
 
-To change these ports:
-- For the web service port (8080): 
-  - Find the `nginx` service section and change the port mapping from `"8080:8080"` to your desired port mapping, e.g., `"8081:8080"`.
-  - Find the `texera-access-message` service section and change the port in `${TEXERA_HOST}:8080` to your desired port, e.g. `${TEXERA_HOST}:8081`
-- For the MinIO port (9000): 
-  - Find the `minio` service section and change the port mapping from `"9000:9000"` to your desired port mapping, e.g., `"9001:9000"`.
-  - Find the `lakefs` service section and update the port number of the `LAKEFS_BLOCKSTORE_S3_PRE_SIGNED_ENDPOINT` from `9000` to your desired port, e.g., `9001`.
+To change these ports, open the `.env` file and update the corresponding variables:
+- For the web service port (8080): change `TEXERA_PORT=8080` to your desired port, e.g., `TEXERA_PORT=8081`.
+- For the MinIO port (9000): change `MINIO_PORT=9000` to your desired port, e.g., `MINIO_PORT=9001`.
 
 ### Change the locations of Texera data
 By default, Docker manages Texera's data locations. To change them to your own locations:
@@ -134,7 +130,7 @@ By default, Docker manages Texera's data locations. To change them to your own l
        o: bind
        device: /path/to/your/local/folder
 ```
-   For example, to change the folder of storing `workflow_result_data` to `/Users/johndoe/texera/data`, add the following:
+For example, to change the folder of storing `workflow_result_data` to `/Users/johndoe/texera/data`, add the following:
 ```yaml
    workflow_result_data:
      driver: local
