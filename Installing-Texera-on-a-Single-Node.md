@@ -54,11 +54,20 @@ Download by clicking: https://dist.apache.org/repos/dist/dev/incubator/texera/1.
 
 Enter the extracted directory and run the following command to start Texera:
 ```bash
-docker compose up
+docker compose --profile examples up
 ```
+
+This command will start docker containers that host the  Texera services, and pre-create two example workflows and datasets. 
+
+If you don't want to have these examples pre-created, run the following command instead:
+```bash
+docker compose up
+``` 
+
 > If you see the error message like `unable to get image 'nginx:alpine': Cannot connect to the Docker daemon at unix:///Users/kunwoopark/.docker/run/docker.sock. Is the docker daemon running?`, please make sure Docker Desktop is installed and running
 
 > When you start Texera for the first time, it will take around 5 minutes to download needed images.
+
 
 The system should be ready around 1.5 minutes. After seeing the following startup message:
 ```
