@@ -73,7 +73,7 @@ The system should be ready around 1.5 minutes. After seeing the following startu
 ```
 ...
 =========================================
-  Texera is starting up!
+  Texera has started successfully!
   Access at: http://localhost:8080
 =========================================
 ...
