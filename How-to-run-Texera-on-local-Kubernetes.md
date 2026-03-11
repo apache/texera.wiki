@@ -73,7 +73,7 @@ Once the deployments are running, you can access the Texera web interface.
     If you get a "connection refused" error, you may need to manually forward the ingress port. Open a new terminal and run:
 
     ```bash
-    kubectl port-forward -n texera-dev service/texera-ingress-nginx-controller 30080:80
+    kubectl port-forward -n envoy-gateway-system service/$(kubectl get svc -n envoy-gateway-system -l gateway.envoyproxy.io/owning-gateway-name=texera-gateway -o jsonpath='{.items[0].metadata.name}') 30080:80
     ```
 
 2.  **Login**
