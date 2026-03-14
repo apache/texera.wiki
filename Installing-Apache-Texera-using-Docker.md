@@ -48,7 +48,7 @@ If either command produces output, that port is occupied by another process. You
 
 ## Download the docker compose tarball from the release
 
-Download by clicking [here](https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC4/apache-texera-1.1.0-incubating-docker-compose.tar.gz) and extract it.
+Download by clicking [here](https://dist.apache.org/repos/dist/dev/incubator/texera/1.1.0-incubating-RC5/apache-texera-1.1.0-incubating-docker-compose.tar.gz) and extract it.
 
 ## Launch Texera
 
