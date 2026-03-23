@@ -1,4 +1,4 @@
-This guide explains how to enable the AI Copilot feature in Texera. For detailed explanation about this feature, see https://github.com/apache/texera/pull/4020.
+This guide explains how to enable the AI agent feature in Texera. For detailed explanation about this feature, see https://github.com/apache/texera/pull/4020.
 
 ## Prerequisites
 - Already know how to setup Texera
@@ -40,16 +40,16 @@ By default, LiteLLM runs on `http://0.0.0.0:4000`.
 
 > To customize available models, edit `bin/litellm-config.yaml`. See [LiteLLM documentation](https://docs.litellm.ai/docs/proxy/quick_start) for more options. Also see [LiteLLM Model Configuration](https://docs.litellm.ai/docs/providers) for supported providers and model formats.
 
-## Step 4: Enable Copilot in Configuration
+## Step 4: Enable agent in Configuration
 
-Modify `common/config/src/main/resources/gui.conf` to enable the copilot feature:
+Modify `common/config/src/main/resources/gui.conf` to enable the agent feature:
 
 ```diff
  gui {
    workflow-workspace {
      # ... other settings ...
 
-     # whether AI copilot feature is enabled
+     # whether AI agent feature is enabled
 -    copilot-enabled = false
 +    copilot-enabled = true
    }
