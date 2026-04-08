@@ -1,33 +1,34 @@
-This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by Texera for storing workflow results and statistics. For the broader context, see [Issue #4126](https://github.com/apache/texera/issues/4126) and it's sub-issues.                                                               
+This guide goes through the process of setting up Lakekeeper, which can be used as the REST Catalog service for Texera's workflow result storage. 
+
+For the broader context, see [Issue #4126](https://github.com/apache/texera/issues/4126) and it's sub-issues.                                                               
                                                                                                                                              
   ## Prerequisites
                                                                                                                                              
+  - **OS: macOS or Linux**
   - Already know how to setup Texera                                                                                                         
-  - **macOS or Linux** — Lakekeeper does not publish Windows binaries
-  - A running PostgreSQL instance (the same one Texera uses is fine)                                                                         
-  - An accessible S3 Bucket
-  - The AWS CLI (`awscli`) installed
+  - A running PostgreSQL instance                                                                        
+  - An accessible S3 Bucket Endpoint
+  - [awscli](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) needs to be installed
                                                                                                                                              
   ## Step 1: Install Lakekeeper
                                                                                                                                              
-  **macOS / Linux:**
+  On macOS / Linux, run
 
   ```bash
   brew install lakekeeper
   ```
 
-  Verify the installation:
+  Verify the installation by running:
 
   ```bash
   lakekeeper --version
   ```
                                                                                                                                              
-  > Alternatively, download a pre-built binary from the https://github.com/lakekeeper/lakekeeper/releases and place it on your $PATH.        
-  Pre-built binaries are available for macOS ARM64, Linux x86_64, and Linux ARM64.                                                           
+  > Alternatively, you can download a pre-built binary from the https://github.com/lakekeeper/lakekeeper/releases and place it on your $PATH.        
                                                                                                                                              
-  ## Step 2: Create the Lakekeeper Database                                                                                                     
+  ## Step 2: Create a Database for Lakekeeper in Postgres                                                                                                  
   
-  Lakekeeper stores its metadata in PostgreSQL. Create the database using the SQL schema in the Texera repository:        
+  Create a database using the SQL script in Texera's repository:        
                    
   ```bash
   psql -f sql/texera_lakekeeper.sql
@@ -46,9 +47,9 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   +LAKEKEEPER__PG_DATABASE_URL_WRITE="postgres://<user>:<urlencoded_password>@<host>:5432/texera_lakekeeper"
   ```           
 
-  If you have customized storage-related values in `common/config/src/main/resources/storage.conf` (for example, the bucket name, S3 endpoint, or MinIO credentials), update the default values after `:-` in the corresponding `STORAGE_*` settings below so they stay consistent with `storage.conf`.
+  If you have customized storage-related values in `common/config/src/main/resources/storage.conf` (for example, the bucket name, S3 endpoint, or MinIO credentials), check the below environment variables in the script and modify their values accordingly:
 
-  ```bash
+```shell
   # Storage settings — must stay in sync with storage.conf
   # if needed, update the default values after `:-` to match storage.conf
 STORAGE_ICEBERG_CATALOG_REST_URI="${STORAGE_ICEBERG_CATALOG_REST_URI:-http://localhost:8181/catalog}"
@@ -62,8 +63,9 @@ STORAGE_S3_AUTH_PASSWORD="${STORAGE_S3_AUTH_PASSWORD:-password}"
                   
   ## Step 4: Run the Bootstrap Script                                                                                                           
   
+  Run the following script in Texera repo:
   ```bash  
-  ./bin/bootstrap-lakekeeper.sh  
+  bash bin/bootstrap-lakekeeper.sh  
   ```
                                                                                                             
   The script will:
@@ -76,25 +78,24 @@ STORAGE_S3_AUTH_PASSWORD="${STORAGE_S3_AUTH_PASSWORD:-password}"
                   
   ## Step 5: Verify
 
-  Check that Lakekeeper is healthy:
+  Check that Lakekeeper is healthy by running:
 
   ```bash
   curl http://localhost:8181/health
   ```
 
-  You should see a JSON response with "health":"ok".                                                                                         
+  You should see a JSON response with `"health":"ok"`.                                                                                         
   
-  List the warehouses:                                                                                                                       
-                  
+  Verify that the warehouse has been created by running:                                                                                                                          
   ```bash
   curl http://localhost:8181/management/v1/warehouse
   ```
 
-  You should see texera in the response.
+  You should see a warehouse in the response.
 
   ## Step 6: Switch Texera to use the REST catalog 
 
-  To make Texera actually use the Lakekeeper REST catalog you just set up, edit common/config/src/main/resources/storage.conf:
+  To make Texera actually use the Lakekeeper REST catalog you just set up, `edit common/config/src/main/resources/storage.conf`:
   
   ```diff                                                                                                                                 
     storage {                                                                                                                               
@@ -110,4 +111,4 @@ STORAGE_S3_AUTH_PASSWORD="${STORAGE_S3_AUTH_PASSWORD:-password}"
   
   ## Done!                                                                                                                                      
   
-  Lakekeeper is now ready. Texera workflows that produce Iceberg results will write to the texera-iceberg MinIO bucket via the Lakekeeper REST catalog.   
+  Lakekeeper is now your service of managing Iceberg RESTCatalog. Texera workflows that produce Iceberg results will write to the S3 bucket via the Iceberg RESTCatalog.   
