@@ -46,10 +46,11 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   +LAKEKEEPER__PG_DATABASE_URL_WRITE="postgres://<user>:<urlencoded_password>@<host>:5432/texera_lakekeeper"
   ```           
 
-  If you have customized storage-related values in common/config/src/main/resources/storage.conf (for example, the bucket name, S3 endpoint), make sure the corresponding STORAGE_* values in bin/bootstrap-lakekeeper.sh stay in sync. 
+  If you have customized storage-related values in `common/config/src/main/resources/storage.conf` (for example, the bucket name, S3 endpoint, or MinIO credentials), update the default values after `:-` in the corresponding `STORAGE_*` settings below so they stay consistent with `storage.conf`.
 
   ```bash
   # Storage settings — must stay in sync with storage.conf
+  # if needed, update the default values after `:-` to match storage.conf
 STORAGE_ICEBERG_CATALOG_REST_URI="${STORAGE_ICEBERG_CATALOG_REST_URI:-http://localhost:8181/catalog}"
 STORAGE_ICEBERG_CATALOG_REST_WAREHOUSE_NAME="${STORAGE_ICEBERG_CATALOG_REST_WAREHOUSE_NAME:-texera}"
 STORAGE_ICEBERG_CATALOG_REST_REGION="${STORAGE_ICEBERG_CATALOG_REST_REGION:-us-west-2}"
