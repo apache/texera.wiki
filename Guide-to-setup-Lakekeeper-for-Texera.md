@@ -6,7 +6,7 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   - **macOS or Linux** — Lakekeeper does not publish Windows binaries
   - A running PostgreSQL instance (the same one Texera uses is fine)                                                                         
   - An accessible S3 Bucket
-  - awscli
+  - The AWS CLI (`awscli`) installed
                                                                                                                                              
   ## Step 1: Install Lakekeeper
                                                                                                                                              
@@ -33,7 +33,7 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   psql -f sql/texera_lakekeeper.sql
   ```
                                                                                                                                              
-  ## Step 3: Configure PostgreSQL Connection URLs
+  ## Step 3: Configure the Bootstrap Script
                                                                                                                                              
   Lakekeeper needs read and write connection URLs for its database. Edit them in the User Configuration section at the top of bin/bootstrap-lakekeeper.sh:
                                      
@@ -42,7 +42,9 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   -LAKEKEEPER__PG_DATABASE_URL_WRITE=""                                                                                                      
   +LAKEKEEPER__PG_DATABASE_URL_READ="postgres://<user>:<urlencoded_password>@<host>:5432/texera_lakekeeper"
   +LAKEKEEPER__PG_DATABASE_URL_WRITE="postgres://<user>:<urlencoded_password>@<host>:5432/texera_lakekeeper"
-  ```                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+  ```           
+
+  > If you've customized values in common/config/src/main/resources/storage.conf (e.g. bucket name, S3 endpoint, MinIO credentials), you also need to update the matching STORAGE_* defaults in the script's User Configuration section, or export them as environment variables. The bootstrap script does not read storage.conf directly.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
                   
   ## Step 4: Run the Bootstrap Script                                                                                                           
   
@@ -56,8 +58,7 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   2. Bootstrap the Lakekeeper server (creates the default project)
   3. Create the texera-iceberg bucket in MinIO if it doesn't exist                                                                           
   4. Register the texera warehouse with Lakekeeper, pointing at that bucket                                                                                                            
-                  
-  > If you've customized values in common/config/src/main/resources/storage.conf (e.g. bucket name, S3 endpoint, MinIO credentials), you also need to update the matching STORAGE_* defaults in the script's User Configuration section, or export them as environment variables. The bootstrap script does not read storage.conf directly.                                                                                      
+                                                                                                      
                   
   ## Step 5: Verify
 
