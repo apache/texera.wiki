@@ -35,8 +35,7 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
                                                                                                                                              
   ## Step 3: Configure PostgreSQL Connection URLs
                                                                                                                                              
-  Lakekeeper needs read and write connection URLs for its database. Either edit them in the User Configuration section at the top of         
-  bin/bootstrap-lakekeeper.sh:
+  Lakekeeper needs read and write connection URLs for its database. Either edit them in the User Configuration section at the top of bin/bootstrap-lakekeeper.sh:
                                      
   ```bash                                                                                                        
   -LAKEKEEPER__PG_DATABASE_URL_READ=""
