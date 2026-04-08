@@ -162,7 +162,7 @@ This will generate proto-specified codes. And the IntelliJ indexing should start
 5. When IntelliJ prompts "Scalafmt configuration detected in this project" in the bottom right corner, select "Enable".
 If you missed the IntelliJ prompt, you can check the `Event Log` on the bottom right
 
-6. In addition to the microservices, you need to run the `JooqCodeGenerator` located at `common/dao/src/main/scala/org/apache/texera/dao/JooqCodeGenerator.scala` before starting the microservices for the first time, or each time you make changes to the database.
+6. In addition to the microservices, you need to run the JOOQ code generation using `sbt DAO/jooqGenerate`, make sure to provide Postgres credentials.
 
 ### Run the backend micro services in IntelliJ
 The easiest way to run backend services is in IntelliJ. 
