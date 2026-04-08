@@ -63,13 +63,17 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
 
   Check that Lakekeeper is healthy:
 
+  ```bash
   curl http://localhost:8181/health
+  ```
 
   You should see a JSON response with "health":"ok".                                                                                         
   
   List the warehouses:                                                                                                                       
                   
+  ```bash
   curl http://localhost:8181/management/v1/warehouse
+  ```
 
   You should see texera in the response.
 
