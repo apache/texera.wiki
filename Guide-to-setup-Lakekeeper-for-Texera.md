@@ -6,6 +6,7 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   - **macOS or Linux** — Lakekeeper does not publish Windows binaries
   - A running PostgreSQL instance (the same one Texera uses is fine)                                                                         
   - An accessible S3 Bucket
+  - awscli
                                                                                                                                              
   ## Step 1: Install Lakekeeper
                                                                                                                                              
