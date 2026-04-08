@@ -1,6 +1,6 @@
 This guide goes through the process of setting up Lakekeeper, which can be used as the REST Catalog service for Texera's workflow result storage. 
 
-For the broader context, see [Issue #4126](https://github.com/apache/texera/issues/4126) and it's sub-issues.                                                               
+For more information of why using RESTCatalog, see [Issue #4126](https://github.com/apache/texera/issues/4126).                                                               
                                                                                                                                              
   ## Prerequisites
                                                                                                                                              
