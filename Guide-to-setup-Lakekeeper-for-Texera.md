@@ -101,8 +101,8 @@ STORAGE_S3_AUTH_PASSWORD="${STORAGE_S3_AUTH_PASSWORD:-password}"
     storage {                                                                                                                               
         iceberg {
             catalog {                                                                                                                       
-  -             type = postgres # either hadoop, rest, or postgres
-  +             type = rest # either hadoop, rest, or postgres
+  -             type = postgres
+  +             type = rest
                 ...                                                                                                                         
             }
         }                                                                                                                                   
