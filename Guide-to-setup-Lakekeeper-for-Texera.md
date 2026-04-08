@@ -35,7 +35,9 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
                                                                                                                                              
   ## Step 3: Configure the Bootstrap Script
                                                                                                                                              
-  Lakekeeper needs read and write connection URLs for its database. Edit them in the User Configuration section at the top of bin/bootstrap-lakekeeper.sh:
+  Edit the **User Configuration** section at the top of `bin/bootstrap-lakekeeper.sh`.
+
+  First, set the PostgreSQL connection URLs used by Lakekeeper:
                                      
   ```diff                                                                                                      
   -LAKEKEEPER__PG_DATABASE_URL_READ=""
@@ -44,7 +46,18 @@ This guide explains how to set up Lakekeeper, the Iceberg REST catalog used by T
   +LAKEKEEPER__PG_DATABASE_URL_WRITE="postgres://<user>:<urlencoded_password>@<host>:5432/texera_lakekeeper"
   ```           
 
-  > If you've customized values in common/config/src/main/resources/storage.conf (e.g. bucket name, S3 endpoint, MinIO credentials), you also need to update the matching STORAGE_* defaults in the script's User Configuration section, or export them as environment variables. The bootstrap script does not read storage.conf directly.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+  If you have customized storage-related values in common/config/src/main/resources/storage.conf (for example, the bucket name, S3 endpoint), make sure the corresponding STORAGE_* values in bin/bootstrap-lakekeeper.sh stay in sync. 
+
+  ```bash
+  # Storage settings — must stay in sync with storage.conf
+STORAGE_ICEBERG_CATALOG_REST_URI="${STORAGE_ICEBERG_CATALOG_REST_URI:-http://localhost:8181/catalog}"
+STORAGE_ICEBERG_CATALOG_REST_WAREHOUSE_NAME="${STORAGE_ICEBERG_CATALOG_REST_WAREHOUSE_NAME:-texera}"
+STORAGE_ICEBERG_CATALOG_REST_REGION="${STORAGE_ICEBERG_CATALOG_REST_REGION:-us-west-2}"
+STORAGE_ICEBERG_CATALOG_REST_S3_BUCKET="${STORAGE_ICEBERG_CATALOG_REST_S3_BUCKET:-texera-iceberg}"
+STORAGE_S3_ENDPOINT="${STORAGE_S3_ENDPOINT:-http://localhost:9000}"
+STORAGE_S3_AUTH_USERNAME="${STORAGE_S3_AUTH_USERNAME:-texera_minio}"
+STORAGE_S3_AUTH_PASSWORD="${STORAGE_S3_AUTH_PASSWORD:-password}"
+```                                                                                                                                                                                                                                                                                                                                                                                      
                   
   ## Step 4: Run the Bootstrap Script                                                                                                           
   
