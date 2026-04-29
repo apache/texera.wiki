@@ -45,6 +45,10 @@ If either command produces output, that port is occupied by another process. You
 
 ---
 
+## Download Texera's Docker Compose
+
+https://drive.google.com/file/d/1b4aTopTvv585SoA4J94QDV5JhToyOg4L/view?usp=sharing
+
 
 ## Launch Texera
 
