@@ -263,20 +263,10 @@ This command will optimize the frontend code to make it run faster. This step wi
 Texera Agent is a LLM-based AI agent that can help end users construct workflows using natural language. To enable it, 
 see [Guide to enable Texera Agent](https://github.com/apache/texera/wiki/Guide-to-enable-the-LLM%E2%80%90based-Texera-agent)
 
-
-<summary>
-
-## 4. Email Notification (Optional)
-</summary>
-
-1. Set `smtp` in `config/src/main/resources/user-system.conf`. You need an App password if the account has 2FA.
-2. Log in to Texera with an admin account.
-3. Open the Gmail dashboard under the admin tab.
-5. Send a test email.
-
 </details>
 
 <details>
+
 <summary>
 
 ## 4. Misc
@@ -324,6 +314,12 @@ Get-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name
 ```
 
 > If you cannot change this policy (e.g., on managed devices), keep your workspace path short (e.g., `C:\src\texera`) to reduce overall path length.
+
+### Enable Email Notification
+1. Set `smtp` in `common/config/src/main/resources/user-system.conf`. You need an App password if the account has 2FA.
+2. Log in to Texera with an admin account.
+3. Open the Gmail dashboard under the admin tab.
+5. Send a test email.
 
 ### **Windows: Fix `HADOOP_HOME` errors**
 
