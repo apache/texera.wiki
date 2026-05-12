@@ -1,15 +1,15 @@
 ## 0. Requirements
 
-#### **Java 11 JDK**
+#### **JDK 17**
 
-Install `Java JDK 11 (Java Development Kit)` (recommend: `[adoptopenjdk](https://adoptium.net/installation/)`). To verify the installation, run:
+Install `Java JDK 17 (Java Development Kit)` (recommend: `[adoptopenjdk](https://adoptium.net/installation/)`). To verify the installation, run:
 ```console
 java -version
 ```
 
 Next, set `JAVA_HOME`. On macOS you can run:
 ```
-export JAVA_HOME=$(/usr/libexec/java_home -v 11)
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 ```
 On Windows, add a system environment variable called `JAVA_HOME` that points to the JDK directory.
 
