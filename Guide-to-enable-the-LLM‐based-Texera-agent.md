@@ -4,7 +4,6 @@ This guide explains how to enable the AI agent feature in Texera. For detailed e
 - Already know how to setup Texera
 - Python 3.10+
 - [bun](https://bun.com/) 1.3.13
-- (Optional if you are accessible to another LLM gateway service) API key from a supported LLM provider (e.g., Anthropic, OpenAI)
 
 ## Step 1: Install LiteLLM
 
