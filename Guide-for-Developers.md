@@ -1,4 +1,10 @@
+<details>
+
+<summary>
+
 ## 0. Requirements
+
+</summary>
 
 #### **JDK 17**
 
@@ -64,6 +70,8 @@ Verify the installation by:
 ng version
 ```
 </details>
+
+<details>
 
 <summary>
 
