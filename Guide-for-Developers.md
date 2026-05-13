@@ -45,9 +45,9 @@ sbt --version
 
 If the above command fails on Windows after installation, it is recommended to restart your computer.
 
-#### **node LTS Version > 18.x**
+#### **node LTS Version > 24.x**
 
-Install an LTS version (not the latest) of `node`. Currently, we require LTS version > 18.x. 
+Install an LTS version (not the latest) of `node`. Currently, we require LTS version > 24.x. 
 
 On Windows, install from [https://nodejs.org/en/](https://nodejs.org/en/).
 
@@ -58,11 +58,11 @@ Verify the installation by:
 node -v
 ```
 
-#### **Angular 16 Cli**
+#### **Angular 21 Cli**
 
-Install the angular 16 cli globally:
+Install the angular 21 cli globally:
 ```console
-npm install -g @angular/cli@16
+npm install -g @angular/cli@21
 ```
 
 Verify the installation by:
