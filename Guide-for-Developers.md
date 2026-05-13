@@ -284,7 +284,7 @@ see [Guide to enable Texera Agent](https://github.com/apache/texera/wiki/Guide-t
 This part is optional; you only need to do this if you are working on a specific task.
 
 ### To create a new database table and write queries using Java through Jooq
-1. Create the needed new table in MySQL and update `sql/texera_ddl.sql` to include the new table.
+1. Create the needed new table in PostgreSQL and update `sql/texera_ddl.sql` to include the new table.
 2. Run `sbt jooqGenerate` at the project root to generate the classes for the new table.
 
 Note: Jooq creates DAO for simple operations if the requested SQL query is complex, then the developer can use the generated Table classes to implement the operation
