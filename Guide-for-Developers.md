@@ -256,6 +256,12 @@ yarn run build
 This command will optimize the frontend code to make it run faster. This step will take a while. After that, start the backend engine in IntelliJ and use your browser to access `http://localhost:8080`.
 
 
+### Load example workflows and datasets
+
+By default, a default admin user (username `texera` and password `texera`) are created.
+
+To tryout Texera's core features of running workflows, upload example [datasets](https://github.com/apache/texera/tree/main/bin/single-node/examples/datasets) and [workflows](https://github.com/apache/texera/tree/main/bin/single-node/examples/workflows) to get started.
+
 </details>
 
 
