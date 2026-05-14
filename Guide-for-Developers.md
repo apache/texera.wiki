@@ -222,13 +222,12 @@ pip install -r amber/requirements.txt -r amber/operator-requirements.txt
 
 ## 2. Launch Frontend
 </summary>
-This is for developers that work on the frontend part of the project. This step is NOT needed if you develop the backend only.
+This is for developers that work on the frontend part of the project. Before you start, make sure the backend services are all running.
 
-Before you start, make sure the backend services are all running.
-
-### Install Angular CLI
+### Install Frontend Dependencies
 ```console
 cd frontend
+corepack enable
 yarn install
 ```
 
