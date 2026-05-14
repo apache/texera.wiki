@@ -8,7 +8,7 @@
 
 #### **JDK 17**
 
-Install `Java JDK 17 (Java Development Kit)` (recommend: `[adoptopenjdk](https://adoptium.net/installation/)`). To verify the installation, run:
+Install `Java JDK 17 (Java Development Kit)`. We recommend you to use [sdkman](https://sdkman.io/install) to install sbt. To verify the installation, run:
 ```console
 java -version
 ```
