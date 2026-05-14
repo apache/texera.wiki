@@ -161,9 +161,9 @@ Before you import the project, you need to have "Scala", and "SBT Executor" plug
 3. In the next window, make sure `Project JDK` is set. Click OK. 
 4. IntelliJ should import and build this Scala project. In the terminal under `texera`, run:
 ```
-sbt clean protocGenerate
+sbt clean compile
 ```
-This will generate proto-specified codes. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `texera` project and couple of sub projects: 
+This will generate proto-specified codes and jooq code. And the IntelliJ indexing should start. Wait until the indexing and importing is completed. And on the right, you can open the sbt tab and check the loaded `texera` project and couple of sub projects: 
 
 <img width="616" height="859" alt="image" src="https://github.com/user-attachments/assets/4e916543-a991-4e64-aa4f-b7775eb6b106" />
 
