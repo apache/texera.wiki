@@ -32,37 +32,48 @@ Docker Compose version v2.23.0-desktop.1
 ```
 
 
-By default, Texera services require ports **8080** and **9000** to be free. If either port is already in use, the services will fail to start.
+By default, Texera services require ports **8080**, **9000**, and **9100** to be free. If any of these ports is already in use, the services will fail to start.
 
 On macOS or Linux, run the following commands to check:
 
 ```
 lsof -i :8080
 lsof -i :9000
+lsof -i :9100
 ```
 
-If either command produces output, that port is occupied by another process. You will need to either stop that process or change Texera's port configuration. See [Advanced Settings > Run Texera on other ports](#run-texera-on-other-ports) for instructions.
+If any command produces output, that port is occupied by another process. You will need to either stop that process or change Texera's port configuration. See [Advanced Settings > Run Texera on other ports](#run-texera-on-other-ports) for instructions.
 
 ---
 
 ## Download Texera
 
-Download the [docker compose tarball](https://downloads.apache.org/incubator/texera/1.1.0-incubating/apache-texera-1.1.0-incubating-docker-compose.tar.gz) and extract it.
+Go to the [Downloads page](https://texera.apache.org/downloads/) on the Texera website, find the release with the highest version number, and click its **Artifacts** link. Download `apache-texera-<version>-incubating-docker-compose.tar.gz` from there, then extract it and enter the extracted directory:
+```bash
+tar -xzf apache-texera-<version>-incubating-docker-compose.tar.gz
+cd apache-texera-<version>-incubating-docker-compose
+```
+
+This directory is your installation folder. Its `README.md` has these instructions as they apply to that release. To verify the download, use the `.sha512` and `.asc` files next to it, as described in [Verifying Apache Software Foundation releases](https://www.apache.org/info/verification.html).
+
+> Use 1.2.1 or newer. Releases 1.1.0 and 1.2.0 no longer start, because the MinIO images they use have been removed from Docker Hub (see [Troubleshooting](#minio-images-cannot-be-pulled)).
 
 
 ## Launch Texera
 
-Enter the extracted directory and run the following command to start Texera:
+In the installation folder, run the following command to start Texera:
 ```bash
 docker compose --profile examples up
 ```
 
-This command will start docker containers that host the  Texera services, and pre-create two example workflows and datasets.
+This command will start docker containers that host the Texera services, and pre-create example workflows and datasets.
 
 If you don't want to have these examples pre-created, run the following command instead:
 ```bash
 docker compose up
 ```
+
+In a source checkout, run these commands in `bin/single-node/`. You can also run `bin/single-node.sh up` from the repo root (add `--with-examples` for the examples), which starts the same stack in the background.
 
 > If you see the error message like `unable to get image 'nginx:alpine': Cannot connect to the Docker daemon at unix:///Users/kunwoopark/.docker/run/docker.sock. Is the docker daemon running?`, please make sure Docker Desktop is installed and running
 
@@ -81,8 +92,10 @@ The system should be ready around 1.5 minutes. After seeing the following startu
 
 you can open the browser and navigate to the URL shown in the message.
 
-Input the default account `texera` with password `texera`, and then click on the `Sign In` button to login:
-<img width="1100" height="500" alt="texera-login" src="https://github.com/user-attachments/assets/84cd784a-09a8-4e56-b9f5-49b53da67914" />
+Click the `Sign in` button at the top right. Input the default account `texera` with password `texera`, and then click on the `Sign in` button to login:
+<img width="400" alt="texera-login" src="https://github.com/apache/texera/wiki/statics/images/texera-sign-in.png" />
+
+Your workflow list opens after you sign in. To run a workflow, open it and pick a computing unit from the drop-down menu next to `Share` at the top right. The first time, choose `+ Computing Unit` and click `Create`; after that, pick the unit you created. When the `Run` button turns blue, click it.
 
 
 ## Stop, Restart, and Uninstall Texera
@@ -123,9 +136,18 @@ To enable it:
 
 Once Texera is up, create a new workflow and open the Texera agent panel at the bottom right. Type a task like:
 
-> For /texera/popular-movies-of-imdb/v1/TMDb_updated.csv, visualize the top 10 most-voted movies.
+> For /dataset/texera/iris-species/v1/Iris.csv, visualize the average petal length of each species.
 
 To switch providers or add more LLMs, see [Add more LLMs or providers](#add-more-llms-or-providers).
+
+
+## Use the notebook migration tool
+
+The notebook migration tool converts a Jupyter notebook into a Texera workflow. It runs a JupyterLab server alongside Texera (published on port 9100) and embeds it in the workspace. The conversion itself is powered by an LLM, so it needs an API key exactly like [the Texera agent](#enable-the-texera-agent). Without one the tool still appears but the conversion fails with a provider auth error.
+
+The tool is enabled by default. To turn it off, set `GUI_WORKFLOW_WORKSPACE_PYTHON_NOTEBOOK_MIGRATION_ENABLED=false` in the `.env` file.
+
+Once Texera is up, go to your workflow list and click the robot button ("AI generate a workflow from a Python notebook"). Upload a `.ipynb` file and pick a model; Texera generates the workflow and opens it. In the workspace, a Jupyter button then appears in the menu bar to expand the notebook alongside the generated workflow.
 
 
 
@@ -138,11 +160,13 @@ All changes below are to the `.env` file in the installation folder, unless othe
 ### Run Texera on other ports
 By default, Texera uses:
 - Port 8080 for its web service
-- Port 9000 for its MinIO storage service
+- Port 9000 for its RustFS storage service
+- Port 9100 for the JupyterLab service used by the notebook migration tool
 
 To change these ports, open the `.env` file and update the corresponding variables:
 - For the web service port (8080): change `TEXERA_PORT=8080` to your desired port, e.g., `TEXERA_PORT=8081`.
-- For the MinIO port (9000): change `MINIO_PORT=9000` to your desired port, e.g., `MINIO_PORT=9001`.
+- For the RustFS port (9000): change `RUSTFS_PORT=9000` to your desired port, e.g., `RUSTFS_PORT=9001`.
+- For the JupyterLab port (9100): change `JUPYTER_PORT=9100` to your desired port, e.g., `JUPYTER_PORT=9101`.
 
 ### Change the locations of Texera data
 By default, Docker manages Texera's data locations. To change them to your own locations:
@@ -168,7 +192,7 @@ For example, to change the folder of storing `workflow_result_data` to `/Users/j
 If you already launched texera and want to change the data locations, existing data volumes need to be recreated and override in the next boot-up, i.e. select `y` when running `docker compose up` again:
 ```
 $ docker compose up
-? Volume "texera-single-node-release-1-1-0_workflow_result_data" exists but doesn't match configuration in compose file. Recreate (data will be lost)? (y/N)
+? Volume "texera-single-node_workflow_result_data" exists but doesn't match configuration in compose file. Recreate (data will be lost)? (y/N)
 y // answer y to this prompt
 ```
 
@@ -215,14 +239,30 @@ For the full list of supported providers and model IDs, see the [LiteLLM proxy c
 
 ### Port conflicts
 
-If Texera fails to start, a common cause is that ports 8080 or 9000 are already in use by another application. Check which ports are occupied:
+If Texera fails to start, a common cause is that ports 8080, 9000, or 9100 are already in use by another application. Check which ports are occupied:
 
 ```
 lsof -i :8080
 lsof -i :9000
+lsof -i :9100
 ```
 
 Stop the conflicting process, or change Texera's ports following the instructions in [Advanced Settings > Run Texera on other ports](#run-texera-on-other-ports).
+
+### Texera stops before it is ready
+
+On the first start, or on a slow or busy machine, some services can take longer to start than Docker Compose waits for. `docker compose up` then stops with a message like one of these:
+
+```
+service "lakekeeper-migrate" didn't complete successfully: exit 1
+dependency failed to start: container file-service is unhealthy
+```
+
+Run the same `docker compose up` command again. It keeps what has already started and starts the rest. If it keeps stopping, close other heavy applications, or give Docker more CPU and memory in Docker Desktop's settings.
+
+### MinIO images cannot be pulled
+
+If `docker compose up` stops with `pull access denied for minio/mc, repository does not exist or may require 'docker login'` (or the same for `minio/minio`), you are using a release older than 1.2.1. Those releases store files in MinIO, whose images are no longer on Docker Hub. Since 1.2.1, Texera uses RustFS instead. [Download](#download-texera) the newest release and start it from its own folder. If an older release has run on your computer before, the new one reuses its Docker volumes; see [Volume conflicts](#volume-conflicts).
 
 ### Volume conflicts
 
